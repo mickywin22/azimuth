@@ -3,7 +3,7 @@ title: Energy Supply Weekly
 type: L2-brief
 theme: energy-supply
 week: 2026-W48
-updated: 2026-11-26T00:00:00Z
+updated: 2026-11-29T00:00:00Z
 sources: [natural-gas-storage-eu, crude-oil-inventories, fuel-prices, energy-prices]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -14,74 +14,70 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > Synthesised from the week's L1 source notes under `../01 Sources/`. The `azimuth-curator`
 > fleet role evolves this single note in place each week — it deepens this brief and appends
 > a dated `## Changelog` line rather than forking a new file. Every claim links to the L1
-> note it rests on. (The 2026-11-23 → 2026-11-26 pulls brought a **full reporting week**: the road-fuel
-> panel refreshed to its 2026-11-24 fetch on the 11-24 pull, and on 11-26 EU gas storage, US crude stocks and
-> both spot crude prices all advanced to the week ending **2026-11-20**. EU gas storage **drew −24 Bcf to 3,858
-> Bcf** — the **first draw** after thirty-one straight builds. US crude **built a third week, +1.11 Mb to 418.91
-> million barrels**, so for the first common week in this run the two stockpiles **moved in opposite
-> directions**. Spot crude **split**: **Brent $93.33/barrel (+0.6% w/w)**, **WTI $87.99/barrel (−3.1% w/w)**, the
-> spread widening to ~$5.34. The road-fuel panel eased again on 37 of 43 diesel rows — German diesel
-> **€2.215/L**, E5 **€2.030/L**, **Finland** now priciest on diesel and **Malaysia** cheapest on petrol
-> ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).)
+> note it rests on. (The 2026-11-27 → 2026-11-29 pulls were a **flat cycle** — all four energy channels
+> re-pulled on each of the three days and **every value matched the 11-26 pull**, only the retrieval timestamp
+> advancing. EU gas storage **held at 3,858 Bcf** for the week ending 2026-11-20 (the −24 Bcf first draw after
+> thirty-one builds), US crude **held at 418.91 million barrels** (+1.11 Mb, the third straight build), spot crude
+> **held at Brent $93.33/barrel (+0.6% w/w)** and **WTI $87.99/barrel (−3.1% w/w)**, spread ~$5.34, and the
+> road-fuel panel **held its 2026-11-24 fetch** — 43 countries, German diesel **€2.215/L**, E5 **€2.030/L**,
+> **Finland** priciest on diesel, **Malaysia** cheapest on petrol. No new weekly reporting period landed in the
+> window ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).)
 
 ## This week at a glance
 
-- EU gas storage **drew to 3,858 Bcf** for the week ending 2026-11-20 (−24 Bcf w/w, from 3,882 Bcf) — the
-  **first withdrawal** in the feed after thirty-one straight builds, landing on the 11-26 pull
-  ([[natural-gas-storage-eu]]).
-- US crude inventories **built to 418.91 million barrels** for the week ending 2026-11-20 (+1.11 Mb w/w) —
-  the third straight build, and the smallest of the three ([[crude-oil-inventories]]).
-- Spot crude **split for the 2026-11-20 price week** — **Brent $93.33/barrel (+0.6% w/w)**, **WTI
-  $87.99/barrel (−3.1% w/w)** — after three pulls that carried the 2026-11-13 week unchanged ([[energy-prices]]).
-- The road-fuel panel **refreshed to its 2026-11-24 fetch** at **43 countries** (Zimbabwe left the payload) on
-  **10 of 11** sources (New Zealand failing) — German diesel **€2.215/L**, E5 petrol **€2.030/L**, priciest
-  **Finland** on diesel and **Norway** on petrol, cheapest **Taiwan** on diesel and **Malaysia** on petrol
-  ([[fuel-prices]]).
+- EU gas storage **held at 3,858 Bcf** for the week ending 2026-11-20 (−24 Bcf w/w, from 3,882 Bcf) — the first
+  withdrawal after thirty-one builds, **unchanged on the 11-27, 11-28 and 11-29 pulls**; no later week has
+  landed yet ([[natural-gas-storage-eu]]).
+- US crude inventories **held at 418.91 million barrels** for the week ending 2026-11-20 (+1.11 Mb w/w, the third
+  straight build) — flat against the 11-26 pull on all three days ([[crude-oil-inventories]]).
+- Spot crude **held its 2026-11-20 price week** — **Brent $93.33/barrel (+0.6% w/w)**, **WTI $87.99/barrel
+  (−3.1% w/w)** — byte-identical on all three pulls ([[energy-prices]]).
+- The road-fuel panel **held its 2026-11-24 fetch** at **43 countries** on **10 of 11** sources (New Zealand
+  failing) — German diesel **€2.215/L**, E5 petrol **€2.030/L**, priciest **Finland** on diesel and **Norway** on
+  petrol, cheapest **Taiwan** on diesel and **Malaysia** on petrol ([[fuel-prices]]).
 
 ## Storage and inventories
 
-- EU gas storage **drew to 3,858 Bcf** for the week ending 2026-11-20 (−24 Bcf w/w, from 3,882 Bcf for
-  11-13) — the **first draw** after thirty-one consecutive builds, following an add that had already slowed to
-  +20 Bcf from +61, +77 and +80 Bcf. The feed's eight-week series now runs 2026-10-02 → 2026-11-20 and records
-  **+358 Bcf** across that span (from 3,500 Bcf), all of it from the seven builds before this week
-  ([[natural-gas-storage-eu]]).
-- US crude inventories **built to 418.91 million barrels** for the week ending 2026-11-20 (+1.11 Mb w/w) — a
-  **third straight build** after +3.38 Mb for 11-13 and +4.66 Mb for 11-06, which together ended a five-week
-  draw run. Stocks sit above the 415.58 Mb recorded for 10-09 and about 5.2 Mb below the 424.13 Mb recorded
-  for 2026-10-02 ([[crude-oil-inventories]]).
-- The two stockpiles **report the same week again (2026-11-20) but now diverge** — gas −24 Bcf, crude
-  +1.11 Mb — after two common weeks in which both built ([[natural-gas-storage-eu]], [[crude-oil-inventories]]).
+- EU gas storage **held at 3,858 Bcf** for the week ending 2026-11-20 (−24 Bcf w/w, from 3,882 Bcf for 11-13) —
+  the **first draw** after thirty-one consecutive builds. The feed's eight-week series is unchanged at
+  2026-10-02 → 2026-11-20 and still records **+358 Bcf** across that span (from 3,500 Bcf), all of it from the
+  seven builds before the latest week; the three pulls in this window added no new row ([[natural-gas-storage-eu]]).
+- US crude inventories **held at 418.91 million barrels** for the week ending 2026-11-20 (+1.11 Mb w/w) — the
+  **third straight build** after +3.38 Mb for 11-13 and +4.66 Mb for 11-06. Stocks sit above the 415.58 Mb
+  recorded for 10-09 and about 5.2 Mb below the 424.13 Mb recorded for 2026-10-02; the series did not move
+  across 11-27 → 11-29 ([[crude-oil-inventories]]).
+- The two stockpiles **still report the same week (2026-11-20) and still diverge** — gas −24 Bcf, crude
+  +1.11 Mb — with neither feed carrying a later week yet ([[natural-gas-storage-eu]], [[crude-oil-inventories]]).
 
 ## Prices
 
-- The two crude benchmarks **advanced to the 2026-11-20 price week and split** — **Brent $93.33/barrel (+0.6%
-  w/w** from $92.78), its first weekly rise after two falls, and **WTI $87.99/barrel (−3.1% w/w** from $90.78), a
-  third straight fall. Both rows carry `priceSource: EIA`, `priceBasis: spot`, `frequency: weekly` and
-  `stale: false` ([[energy-prices]]).
-- The **Brent–WTI spread widened to ~$5.34**, from ~$2.00 for 11-13 — reversing three weeks of narrowing from
-  ~$15.58 for 10-30 ([[energy-prices]]).
-- The road-fuel panel **refreshed to its 2026-11-24 fetch** (previous fetch 2026-11-17), which **eased broadly
-  again**: 37 of 43 diesel rows fell week-on-week against 2 up and 4 flat (steepest falls Poland −4.51%, Czech
-  Republic −4.40%, Brazil −4.00%; the rises Finland +3.07% and Taiwan +0.31%), and petrol split the same 37 down
-  / 2 up. German diesel **€2.215/L** (−1.82% w/w) and E5 **€2.030/L** (−1.92%); Denmark's diesel **€2.3678/L**
-  (−2.88%) and Finland's **€2.5643/L** (+3.07%) ([[fuel-prices]]).
-- The panel **dropped to 43 countries** as **Zimbabwe** left the payload, still on **10 of 11** sources
-  (`allSourcesFresh: false`, `failedSources: New Zealand`). **Finland** (≈ $2.82/L) now edges **Norway** (NOK
-  27.26/L ≈ $2.80, an October monthly mean ranked against weekly prints elsewhere) as priciest on diesel, while
-  Norway stays priciest on petrol; **Taiwan** stays cheapest on diesel (≈ $0.90/L) and **Malaysia** (RON95
-  ≈ $0.90/L) takes cheapest petrol from Taiwan (≈ $0.95/L). Observation dates run 2026-07-08 → 2026-11-24, so the
-  cross-country ranking mixes print vintages ([[fuel-prices]]).
+- The two crude benchmarks **held the 2026-11-20 price week** — **Brent $93.33/barrel (+0.6% w/w** from $92.78)
+  and **WTI $87.99/barrel (−3.1% w/w** from $90.78). Both rows still carry `priceSource: EIA`,
+  `priceBasis: spot`, `frequency: weekly` and `stale: false`, and `priceAt` is unchanged on all three pulls
+  ([[energy-prices]]).
+- The **Brent–WTI spread holds at ~$5.34**, as on the 11-26 pull (it was ~$2.00 for 11-13 and ~$15.58 for 10-30)
+  ([[energy-prices]]).
+- The road-fuel panel **held its 2026-11-24 fetch** (`fetchedAt` 2026-11-24T06:01Z, previous fetch 2026-11-17),
+  which had **eased broadly**: 37 of 43 diesel rows fell week-on-week against 2 up and 4 flat. German diesel
+  **€2.215/L** (−1.82% w/w) and E5 **€2.030/L** (−1.92%); Denmark's diesel **€2.3678/L** (−2.88%) and
+  Finland's **€2.5643/L** (+3.07%). The panel did not refresh on any of the three pulls ([[fuel-prices]]).
+- The panel **stays at 43 countries** on **10 of 11** sources (`allSourcesFresh: false`, `failedSources:
+  New Zealand`). **Finland** (≈ $2.82/L) remains priciest on diesel ahead of Norway, which stays priciest on
+  petrol; **Taiwan** (≈ $0.90/L) is cheapest on diesel and **Malaysia** (RON95 ≈ $0.90/L) cheapest on petrol.
+  Observation dates run 2026-07-08 → 2026-11-24, so the cross-country ranking mixes print vintages
+  ([[fuel-prices]]).
 
 ## Reading the week
 
-- A full reporting week — EU gas storage recorded its first draw after thirty-one builds (−24 Bcf to 3,858
-  Bcf) while US crude stocks built a third week (+1.11 Mb to 418.91 Mb), so the two stockpiles diverged for the
-  first common week in this run; spot crude split (Brent $93.33 up, WTI $87.99 down, spread about $5.34), and
-  the road-fuel panel's 2026-11-24 fetch eased again on most rows. azimuth reports the recorded levels and moves
-  and takes no view on where storage or prices go next ([[natural-gas-storage-eu]], [[crude-oil-inventories]],
-  [[energy-prices]], [[fuel-prices]]).
+- A flat cycle — all four energy channels re-pulled on 11-27, 11-28 and 11-29 and matched the 11-26 pull value for
+  value. EU gas storage (3,858 Bcf, −24 Bcf), US crude stocks (418.91 Mb, +1.11 Mb), spot crude (Brent $93.33,
+  WTI $87.99, spread about $5.34) and the road-fuel panel's 2026-11-24 fetch all held; no later weekly figure
+  has been published into the feed. azimuth reports the recorded levels and moves and takes no view on where
+  storage or prices go next ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]],
+  [[fuel-prices]]).
 
 ## Changelog
+- 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls, a flat cycle. All four channels re-pulled on each day with values identical to 11-26: EU gas storage 3,858 Bcf (week ending 11-20, −24 Bcf first draw), US crude 418.91 Mb (+1.11 Mb, third build), Brent $93.33 / WTI $87.99 (spread ~$5.34), road-fuel panel still on its 2026-11-24 fetch (43 countries, German diesel €2.215/L, E5 €2.030/L). No new weekly period landed; rewrote the intro, at-a-glance, storage, price and reading sections as holds ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
 - 2026-11-27 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-23 → 2026-11-26 pulls. EU gas storage drew −24 Bcf to 3,858 Bcf (week ending 11-20) — first draw after 31 straight builds; US crude built a third week (+1.11 Mb to 418.91 Mb), so the stockpiles diverged for the first common week. Spot crude advanced to the 11-20 week and split: Brent $93.33 (+0.6%), WTI $87.99 (−3.1%), spread ~$5.34 (from ~$2.00). Road-fuel panel refreshed to its 2026-11-24 fetch: 43 countries (Zimbabwe dropped), 37 of 43 diesel rows down, German diesel €2.215/L, E5 €2.030/L; Finland now priciest diesel, Malaysia cheapest petrol ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
 - 2026-11-23 — daily-ingest synthesis (2026-W47): absorbed the 2026-11-20 → 2026-11-22 pulls, a gas-only cycle. EU gas storage built a thirty-first straight week to 3,882 Bcf (week ending 2026-11-13, +20 Bcf, the smallest add in the eight-week series; +467 Bcf across 09-25 → 11-13), landing on the 11-20 pull. US crude inventories (417.80 Mb, +3.38 Mb, same week), spot crude (Brent $92.78, WTI $90.78, spread ~$2.00) and the road-fuel panel's 2026-11-17 fetch (DE diesel €2.253/L, E5 €2.067/L) held. Both stockpiles now report 11-13 and both built. Rewrote the intro, at-a-glance, storage and reading sections ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
 - 2026-11-20 — daily-ingest synthesis (2026-W47): absorbed the 2026-11-16 → 2026-11-19 pulls, a crude-and-pump cycle. US crude inventories built a second straight week to 417.80 Mb (week ending 2026-11-13, +3.38 Mb). Spot crude advanced to the 11-13 week on the 11-19 pull and fell again: Brent $92.78 (−7.6%), WTI $90.78 (−5.4%), spread ~$2.00 (from ~$4.44). The road-fuel panel landed its 2026-11-17 fetch and eased broadly (38 of 44 diesel rows down; DE diesel €2.253/L, E5 €2.067/L); it shrank to 44 countries on 10 of 11 sources (New Zealand failed, Qatar gone), Norway now priciest and Taiwan cheapest on both grades. EU gas storage carried 3,862 Bcf (week ending 2026-11-06). Rewrote the intro, at-a-glance, storage, price and reading sections ([[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]], [[natural-gas-storage-eu]]).
