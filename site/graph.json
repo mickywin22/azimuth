@@ -631,7 +631,8 @@
         "environmental-hazards",
         "geophysical",
         "humanitarian",
-        "infrastructure-watch"
+        "infrastructure-watch",
+        "prediction-markets"
       ],
       "evidence": [
         {
@@ -701,7 +702,8 @@
       "theme": "shared",
       "themes": [
         "climate-signals",
-        "humanitarian"
+        "humanitarian",
+        "public-health"
       ],
       "evidence": [
         {
@@ -1668,7 +1670,6 @@
         "geophysical",
         "humanitarian",
         "macro-markets",
-        "prediction-markets",
         "public-health"
       ],
       "evidence": [
@@ -2856,6 +2857,13 @@
       "weight": 0
     },
     {
+      "source": "entity:venezuela",
+      "target": "brief:prediction-markets-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 0
+    },
+    {
       "source": "entity:argentina",
       "target": "brief:conflict-watch-weekly",
       "cross_theme": true,
@@ -2932,6 +2940,13 @@
       "target": "source:displacement-flows",
       "cross_theme": false,
       "rel": "named-in"
+    },
+    {
+      "source": "entity:australia",
+      "target": "brief:public-health-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 0
     },
     {
       "source": "entity:crude-oil",
@@ -4206,13 +4221,6 @@
       "target": "source:world-bank-unemployment",
       "cross_theme": false,
       "rel": "named-in"
-    },
-    {
-      "source": "entity:japan",
-      "target": "brief:prediction-markets-weekly",
-      "cross_theme": true,
-      "rel": "mentioned-in",
-      "weight": 0
     },
     {
       "source": "entity:japan",
