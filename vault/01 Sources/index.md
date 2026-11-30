@@ -2,6 +2,7 @@
 
 Machine-written verbatim transforms of the WorldMonitor API, one dated folder per daily ingest (`YYYY-MM-DD/<source_key>.md`); never hand-edited. Newest first.
 
+- [2026-11-30/](2026-11-30/) — 24 source note(s)
 - [2026-11-29/](2026-11-29/) — 24 source note(s)
 - [2026-11-28/](2026-11-28/) — 23 source note(s)
 - [2026-11-27/](2026-11-27/) — 24 source note(s)
