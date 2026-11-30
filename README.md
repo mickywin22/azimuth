@@ -128,12 +128,13 @@ pre-commit install
 
 The browsable read-only site (weekly L2 briefs → L1 sources → L3 editorial line, plus the
 cross-channel knowledge graph) builds with `python scripts/build_site.py` and is **live at
-<https://azimuth.emi-factory.dev>**, published to **Cloudflare Pages** by
-[`.github/workflows/deploy-cloudflare.yml`](.github/workflows/deploy-cloudflare.yml) on every
-push to `main` (direct upload — publishing is decoupled from repo visibility; full write-up:
-[docs/deploy-cloudflare.md](docs/deploy-cloudflare.md)). A secondary GitHub Pages lane
-([`.github/workflows/pages.yml`](.github/workflows/pages.yml)) exists but is not the
-canonical deploy.
+<https://azimuth.emi-factory.dev>**, served by **Vercel**: the full build is uploaded as
+static files (no Vercel build) by [`scripts/deploy_vercel.py`](scripts/deploy_vercel.py), checked offline
+before the upload and, with `--live-url`, swept live after it. Deploys run by hand for now;
+the deploy-on-push leg is the next step (full write-up: [docs/deploy-vercel.md](docs/deploy-vercel.md)).
+The Cloudflare Pages workflow ([docs/deploy-cloudflare.md](docs/deploy-cloudflare.md)) and the
+GitHub Pages lane ([`.github/workflows/pages.yml`](.github/workflows/pages.yml)) exist but are
+not the live host.
 
 The knowledge graph is both **visual** (`site/graph.html` — pick any two channels and
 **Trace** how they connect) and **queryable from the command line** via

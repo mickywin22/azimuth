@@ -64,6 +64,17 @@ python scripts/build_site.py --serve --port 8000   # build + serve locally
 **Layer:** Site · published by [`pages.yml`](../.github/workflows/pages.yml). See
 [site.md](site.md).
 
+### `deploy_vercel.py` — deploy the full site to Vercel
+Checks a full build offline (every menu page, brief page, the stylesheet and every same-site
+link), uploads it to Vercel as a static upload Vercel does not rebuild, reads the deployment back and,
+with `--live-url`, opens every one of those paths on the live address.
+
+```bash
+python scripts/deploy_vercel.py --site _site --dry-run          # check + stage only
+python scripts/deploy_vercel.py --site _site --live-url https://azimuth.emi-factory.dev
+```
+**Layer:** Site · credentials from the environment only. See [deploy-vercel.md](deploy-vercel.md).
+
 ### `build_graph.py` — the knowledge graph
 Builds the cross-channel knowledge graph (`site/graph.json` + the visual
 `site/graph.html`). Every edge is typed (`has-brief`, `rests-on`, `mentioned-in`,

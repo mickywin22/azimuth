@@ -34,6 +34,7 @@ and quick start; come here to go deep.
 |-----|----------------|
 | [site.md](site.md) | The public static site — build + structure. |
 | [deploy.md](deploy.md) | Deploy pipeline (GitHub Pages). |
+| [deploy-vercel.md](deploy-vercel.md) | Vercel deploy — the live host of azimuth.emi-factory.dev: the full build uploaded as static files Vercel does not rebuild, checked offline before and swept live after. |
 | [deploy-cloudflare.md](deploy-cloudflare.md) | Cloudflare Pages deploy — a public URL from a still-private repo, so the site is mobile-viewable before the public flip. |
 | [operations.md](operations.md) | On-call runbook — every scheduled job, the alarm it raises, and exactly what to do when a badge goes red. |
 | [changelog.md](changelog.md) | Notable changes, Keep-a-Changelog format. |

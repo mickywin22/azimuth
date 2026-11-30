@@ -4,6 +4,9 @@ name: Attach custom domain
 # The zone lives in the same Cloudflare account, so the domain activates once the CNAME
 # `azimuth -> azimuth.pages.dev` exists; step 2 TRIES to create it and reports honestly when
 # the token lacks Zone.DNS scope (then it is a 30-second dashboard step for the owner).
+#
+# RETIRED: azimuth.emi-factory.dev is served by Vercel (docs/deploy-vercel.md). Running this
+# would point the domain back at Cloudflare Pages, so the job is switched off (if: false).
 
 on:
   workflow_dispatch: {}
@@ -12,6 +15,7 @@ permissions: {}
 
 jobs:
   attach:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
