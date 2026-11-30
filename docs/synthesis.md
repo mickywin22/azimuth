@@ -41,11 +41,16 @@ the source-guardrail (editorial deny-list + unknown licence) and each carries a 
 3. **frontmatter-schema** — required keys present; `type: L2-brief`, `license: CC-BY-4.0`,
    `week: YYYY-Www`, ISO-Z `updated`.
 4. **evolve-not-duplicate** — a `## Changelog` with ≥1 dated line proves edit-in-place.
-5. **editorial-denylist** — NON-FACTUAL synthesis is rejected: investment-advice,
+5. **no-repeated-heading** — the same heading may not appear twice in one section (same
+   level, same text after folding case and spaces, same parent heading). `### Verdict`
+   under two different `##` sections is fine; `## Prices` twice is not. Added 2026-11-30
+   after a botched in-place edit pasted four Energy Supply sections twice and every other
+   check passed it (each copy was sourced).
+6. **editorial-denylist** — NON-FACTUAL synthesis is rejected: investment-advice,
    safety/forecast position-taking, political propaganda, opinion/advocacy phrasings
    (fact-vs-propaganda line, 2026-06-24). Sensitive TOPICS pass; only opinions about
    them are flagged.
-6. **diff-guard** — a synthesis commit may touch `vault/02 Briefs/` only; editing an L1
+7. **diff-guard** — a synthesis commit may touch `vault/02 Briefs/` only; editing an L1
    note (or anything else) fails. Runs in CI/pre-commit from the changed-path set.
 
 ## Run it

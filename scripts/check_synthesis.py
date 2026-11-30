@@ -83,7 +83,8 @@ def main() -> int:
             sources_root=sources_root,
         )
         diff_done = True  # diff guard is repo-wide; attribute it to the first brief only
-        rel = brief.relative_to(_REPO_ROOT)
+        # A --brief outside the repo (e.g. a brief pulled from git history) is shown absolute.
+        rel = brief.relative_to(_REPO_ROOT) if brief.is_relative_to(_REPO_ROOT) else brief
         if violations:
             for v in violations:
                 print(f"synthesis-lint: FAIL [{rel}] — {v}")

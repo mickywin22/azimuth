@@ -16,6 +16,7 @@ from synthesis.lint import (
     check_evolve_not_duplicate,
     check_frontmatter_schema,
     check_l1_links_exist,
+    check_no_repeated_headings,
     find_wikilinks,
     lint_brief,
     split_frontmatter,
@@ -260,3 +261,102 @@ def test_lint_brief_catches_l1_mutation_in_commit(tmp_path: Path) -> None:
     ]
     violations = lint_brief(CLEAN_BRIEF, changed_paths=paths, sources_root=sources)
     assert any("L1 source" in v for v in violations)
+
+
+# --- 6. no repeated section heading (2026-11-22: a duplicated brief passed the lint) ---
+_STORAGE_SECTION = """## Storage
+
+- EU gas storage rose to 62%, up 3 points week-on-week ([[natural-gas-storage-eu]]).
+
+"""
+
+
+def _duplicated_brief() -> str:
+    """The incident shape: a botched in-place edit pastes a whole sourced section twice."""
+    return CLEAN_BRIEF.replace(_STORAGE_SECTION, _STORAGE_SECTION + _STORAGE_SECTION, 1)
+
+
+def test_repeated_heading_clean_brief_passes() -> None:
+    _, body = split_frontmatter(CLEAN_BRIEF)
+    assert check_no_repeated_headings(body) == []
+
+
+def test_repeated_heading_blocked() -> None:
+    _, body = split_frontmatter(_duplicated_brief())
+    assert check_no_repeated_headings(body) == [
+        "repeated section heading (duplicated content?): ## Storage"
+    ]
+
+
+def test_repeated_heading_folds_case_and_spacing() -> None:
+    body = "# T\n\n## Reading  the week\n\nx\n\n## reading the WEEK ##\n\ny\n"
+    assert len(check_no_repeated_headings(body)) == 1
+
+
+def test_same_subheading_under_different_sections_is_fine() -> None:
+    # Benchmark.md shape: each compared product carries its own ### Scorecard / ### Verdict.
+    body = (
+        "# Benchmark\n\n## Forecast product\n\n### Scorecard\n\na\n\n### Verdict\n\nb\n\n"
+        "## Intelligence product\n\n### Scorecard\n\nc\n\n### Verdict\n\nd\n"
+    )
+    assert check_no_repeated_headings(body) == []
+
+
+def test_same_subheading_twice_in_one_section_blocked() -> None:
+    body = "# B\n\n## Forecast product\n\n### Verdict\n\na\n\n### Verdict\n\nb\n"
+    assert check_no_repeated_headings(body) == [
+        "repeated section heading (duplicated content?): ### Verdict"
+    ]
+
+
+def test_same_text_at_different_levels_is_fine() -> None:
+    body = "# Prices\n\n## Prices\n\nx\n"
+    assert check_no_repeated_headings(body) == []
+
+
+def test_heading_inside_code_fence_is_not_a_heading() -> None:
+    body = "# B\n\n## Storage\n\n```\n## Storage\n```\n\n~~~\n## Storage\n~~~\n"
+    assert check_no_repeated_headings(body) == []
+
+
+def test_tilde_inside_backtick_fence_does_not_close_it() -> None:
+    body = "# B\n\n## Storage\n\n```\n~~~\n## Storage\n```\n"
+    assert check_no_repeated_headings(body) == []
+
+
+def test_hash_in_heading_text_is_kept() -> None:
+    # "## C#" and "## C" are different headings; only " #" after a space is a closer.
+    assert check_no_repeated_headings("# B\n\n## C#\n\nx\n\n## C\n\ny\n") == []
+    assert len(check_no_repeated_headings("# B\n\n## C ##\n\nx\n\n## C\n\ny\n")) == 1
+
+
+def test_lint_brief_catches_duplicated_brief(tmp_path: Path) -> None:
+    sources = _write_sources(tmp_path, "natural-gas-storage-eu", "crude-oil-inventories")
+    violations = lint_brief(_duplicated_brief(), changed_paths=None, sources_root=sources)
+    # Every other clause passes the duplicate (each copy is sourced): only this one fails.
+    assert violations == ["repeated section heading (duplicated content?): ## Storage"]
+
+
+def test_cli_fails_a_duplicated_brief_outside_the_repo(tmp_path: Path) -> None:
+    import subprocess
+    import sys
+
+    brief = tmp_path / "Energy Supply Weekly.md"
+    brief.write_text(_duplicated_brief(), encoding="utf-8")
+    sources = _write_sources(tmp_path, "natural-gas-storage-eu", "crude-oil-inventories")
+    run = subprocess.run(
+        [
+            sys.executable,
+            str(REPO_ROOT / "scripts" / "check_synthesis.py"),
+            "--brief",
+            str(brief),
+            "--sources-root",
+            str(sources),
+        ],
+        capture_output=True,
+        text=True,
+        cwd=REPO_ROOT,
+    )
+    assert run.returncode == 1, run.stdout + run.stderr
+    assert "repeated section heading" in run.stdout
+    assert str(brief) in run.stdout

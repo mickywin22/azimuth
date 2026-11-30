@@ -18,7 +18,11 @@ pre-commit. The checks (all from ``docs/spec.md`` F2 + ``vault/00 Rules/``):
                            opinion/advocacy framing (``vault/00 Rules/editorial.md``,
                            2026-06-24 fact-vs-propaganda line). Sensitive TOPICS are fine;
                            only opinions/positions about them are flagged.
-  6. diff-guard          — a synthesis commit may touch ``vault/02 Briefs/`` only; any
+  6. no-repeated-heading — the same heading may not appear twice in one section (same
+                           level, same text, same parent heading). Catches a botched
+                           in-place edit that pastes sections twice (2026-11-22 Energy
+                           Supply: four sections duplicated and the old lint passed it).
+  7. diff-guard          — a synthesis commit may touch ``vault/02 Briefs/`` only; any
                            ``vault/01 Sources/`` mutation fails (the curator must never
                            edit L1). Operates on a list of changed paths (wired by the CLI).
 
@@ -56,6 +60,9 @@ _WEEK_RE = re.compile(r"^\d{4}-W\d{2}$")
 _UPDATED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 _WIKILINK_RE = re.compile(r"\[\[([^\]]+?)\]\]")
 _CHANGELOG_LINE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+# ATX heading; a closing "#" run only counts after a space (CommonMark), so "## C#" keeps its "#".
+_HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)(?:\s+#+)?\s*$")
+_FENCE_RE = re.compile(r"^\s*(`{3,}|~{3,})")
 
 # --- Editorial deny-list (vault/00 Rules/editorial.md enforcement) -------------------
 # Rewritten to the fact-vs-propaganda line (Michael 2026-06-24): the lint flags
@@ -263,6 +270,48 @@ def check_evolve_not_duplicate(body: str) -> list[str]:
     return []
 
 
+def check_no_repeated_headings(body: str) -> list[str]:
+    """No heading may repeat inside the same parent section.
+
+    Two headings are the same when they share level, text (case and spacing folded)
+    and parent heading path. So ``## Prices`` twice in one brief fails, while
+    ``### Verdict`` under two different ``##`` sections (Benchmark.md's per-product
+    blocks) is fine. Headings inside fenced code blocks are not headings.
+
+    Why: on 2026-11-22 an in-place edit anchored on the wrong ``## Changelog`` string
+    and pasted the Energy Supply brief's at-a-glance, storage, prices and reading
+    sections twice; every other clause passed it, because each copy was sourced.
+    """
+    violations: list[str] = []
+    seen: set[tuple[tuple[str, ...], int, str]] = set()
+    path: list[str] = []  # path[i] = text of the open heading at level i+1 ("" = none)
+    fence = ""  # the open fence's marker char ("`" or "~"), "" = not in a fence
+    for raw in body.splitlines():
+        f = _FENCE_RE.match(raw)
+        if f:
+            if not fence:
+                fence = f.group(1)[0]
+            elif f.group(1)[0] == fence:
+                fence = ""  # only the same marker closes the fence
+            continue
+        if fence:
+            continue
+        m = _HEADING_RE.match(raw)
+        if not m:
+            continue
+        level = len(m.group(1))
+        text = " ".join(m.group(2).lower().split())
+        parent = tuple((path + [""] * level)[: level - 1])
+        key = (parent, level, text)
+        if key in seen:
+            violations.append(
+                f"repeated section heading (duplicated content?): {'#' * level} {m.group(2).strip()}"
+            )
+        seen.add(key)
+        path = [*parent, text]
+    return violations
+
+
 def check_editorial_denylist(text: str) -> list[str]:
     violations: list[str] = []
     for label, pattern in _EDITORIAL_PATTERNS:
@@ -330,6 +379,7 @@ def lint_brief(
     violations += check_claim_sourcing(body)
     violations += check_l1_links_exist(text, sources_root)
     violations += check_evolve_not_duplicate(body)
+    violations += check_no_repeated_headings(body)
     violations += check_editorial_denylist(text)
     violations += check_no_tool_artifacts(text)
     violations += check_diff_guard(changed_paths)
