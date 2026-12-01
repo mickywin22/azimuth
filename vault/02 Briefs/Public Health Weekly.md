@@ -2,8 +2,8 @@
 title: Public Health Weekly
 type: L2-brief
 theme: public-health
-week: 2026-W48
-updated: 2026-11-29T00:00:00Z
+week: 2026-W49
+updated: 2026-11-30T00:00:00Z
 sources: [disease-outbreaks]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -15,59 +15,54 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > fleet role evolves this single note in place each cycle. azimuth reports **recorded disease
 > outbreak notifications** — the disease, the place, the case count and the alert level as the
 > reporting body published them — never a health prediction, never advice. Every claim links
-> to the L1 note it rests on. (Updated across the 2026-11-27 → 2026-11-29 ingests, measured against
-> the 2026-11-26 reading: the active slate **eased to 110 notifications** (from 114; 114 → 111 → 110 by day,
-> the 11-27 pull identical to 11-26), with the **band split at 88 watch / 20 alert / 2 warning** (from 92 / 20 / 2) —
-> the alert and warning bands held exactly, so all four exits were watch rows. **Summed cases fell to ~217,200**
-> (217,192, from 220,062, −2,870) — the exact sum of the four departed rows — and the case leaderboard is
-> unchanged, still led by the **28,151-case diphtheria alert in Nigeria**. **No notification entered** in the
-> window; four left, the largest a **2,267-case Argentina respiratory syncytial virus** watch. Measles stays the
-> largest category at **37** (from 38), diphtheria eased to **16** (from 18); by country the US holds most-cited
-> at **24**, with 4 notifications unattributed [[disease-outbreaks]].)
+> to the L1 note it rests on. (Updated from the 2026-11-30 ingest, measured against
+> the 2026-11-29 reading: the active slate **eased to 109 notifications** (from 110), with the **band split at
+> 87 watch / 20 alert / 2 warning** (from 88 / 20 / 2). The single exit was a **zero-case Ebola watch for Kenya**, so
+> **summed cases held at ~217,200** (217,192, unchanged) and the case leaderboard is unchanged, still led by the
+> **28,151-case diphtheria alert in Nigeria**. **No notification entered** and no continuing row changed its level
+> or count. Measles stays the largest category at **37**, with diphtheria and polio level at **16** and Ebola easing to
+> **6** (from 7); by country the US holds most-cited at **24**, with 4 notifications unattributed [[disease-outbreaks]].)
 
 ## This week at a glance
 
-- The WHO / CDC outbreak channel carries **110 active outbreak notifications** on the 2026-11-29 pull —
-  **88 watch / 20 alert / 2 warning** — down four from the 11-26 reading (the 11-27 pull was identical to 11-26 at 114,
-  then 111 on 11-28 and 110 on 11-29); summed case counts across the slate total **~217,200** (217,192), down
-  2,870 from 220,062 ([[disease-outbreaks]]).
+- The WHO / CDC outbreak channel carries **109 active outbreak notifications** on the 2026-11-30 pull —
+  **87 watch / 20 alert / 2 warning** — down one from the 11-29 reading (and down five from 114 on 11-26: 114 → 114 →
+  111 → 110 → 109 by day); summed case counts across the slate hold at **~217,200** (217,192), unchanged from 11-29
+  ([[disease-outbreaks]]).
 - **The methodology label is steady:** the feed's `alertLevelMethodologyVersion` field read **v2** on every pull from
-  11-26 to 11-29, and the two **`warning`** rows — the **Ebola notification for DR Congo** and the **global
+  11-26 to 11-30, and the two **`warning`** rows — the **Ebola notification for DR Congo** and the **global
   yellow-fever notification** — are unchanged. azimuth reports the band as the feed labels it and does not rank it
   against watch or alert ([[disease-outbreaks]]).
-- **Highest single case counts** are unchanged from 11-26: the **28,151-case diphtheria alert in Nigeria**
+- **Highest single case counts** are unchanged from 11-29: the **28,151-case diphtheria alert in Nigeria**
   leads, ahead of the **25,269-case** and **22,328-case** Bangladesh measles alerts, the **22,000-case
   Measles/Cholera watch in Yemen**, Bangladesh measles entries at **21,212** (watch), **19,904** (alert) and
   **19,835** (watch), and a Mexico measles watch at **13,772** ([[disease-outbreaks]]).
-- **Exits only, no entries:** the 11-27 pull added and removed nothing. On **11-28** three watch rows left — a
-  **2,267-case Argentina respiratory syncytial virus** watch, a **538-case Australia diphtheria** watch and a
-  **39-case Nigeria diphtheria** watch — and on **11-29** a **26-case Brazil measles** watch left (2,267 + 538 + 39 +
-  26 = 2,870, the whole case drop). No continuing row changed its alert level or its case count
-  ([[disease-outbreaks]]).
-- **Measles remains the largest disease category** at **37 of 110 notifications** (from 38), with
-  **diphtheria at 16** (from 18) now level with **polio at 16** (held); Ebola held at 7, hepatitis A and avian flu
-  at 5 each. **By country the United States stays most-cited at 24** (held), ahead of Nigeria (7, from 8), with
-  Bangladesh, Afghanistan, Senegal and Pakistan at 5 each, Mexico and Syria at 4; Brazil eased 5 → 4. A further **4 notifications
+- **One exit, no entries:** the 11-30 pull dropped a single **zero-case Ebola watch for Kenya** and added nothing,
+  so the case total did not move. No continuing row changed its alert level or its case count. Across the
+  11-27 → 11-30 run the slate has lost five watch rows and gained none ([[disease-outbreaks]]).
+- **Measles remains the largest disease category** at **37 of 109 notifications** (held), with
+  **diphtheria and polio level at 16** (held); Ebola eased to 6 (from 7), hepatitis A and avian flu held at 5
+  each. **By country the United States stays most-cited at 24** (held), ahead of Nigeria (7, held), with
+  Bangladesh, Afghanistan, Senegal and Pakistan at 5 each, Mexico, Syria and Brazil at 4 (held). A further **4 notifications
   carry no country attribution** (held: two yellow-fever and two hantavirus rows) — azimuth reports this as
   unattributed, not as a country ([[disease-outbreaks]]).
 
 ## Reading the week
 
-- The headcount moved 114 → 110 with the alert band (20) and warning band (2) flat — every one of the four
-  exits sat in the watch band (92 → 88) — and no notification arrived ([[disease-outbreaks]]).
-- **Summed cases fell by exactly 2,870**, the case total of the four departing rows (2,267 + 538 + 39 + 26); no
-  continuing row changed its count, so the drop is a change in what the feed lists, not a revision
-  ([[disease-outbreaks]]).
-- The **disease mix narrowed**: diphtheria lost two notifications (18 → 16) and measles one (38 → 37), while polio,
-  Ebola and avian flu held; the single respiratory syncytial virus notification is no longer on the slate
-  ([[disease-outbreaks]]).
+- The headcount moved 110 → 109 with the alert band (20) and warning band (2) flat — the one exit sat in the
+  watch band (88 → 87) — and no notification arrived ([[disease-outbreaks]]).
+- **Summed cases held at 217,192**: the departing Kenya Ebola watch carried no recorded cases and no continuing
+  row changed its count, so the case total is unchanged ([[disease-outbreaks]]).
+- The **disease mix barely moved**: Ebola lost one notification (7 → 6) while measles, diphtheria, polio,
+  hepatitis A and avian flu held ([[disease-outbreaks]]).
 - azimuth records the notifications as the reporting body published them — disease category, country of
   notification (where attributed), case count and alert level — and attaches no assessment of risk,
-  spread or response. A measles-led slate of 110 notifications with summed cases of ~217,200, topped by
-  the Nigeria diphtheria alert, is what the WHO/CDC channel carried on the 2026-11-29 pull; a notification
+  spread or response. A measles-led slate of 109 notifications with summed cases of ~217,200, topped by
+  the Nigeria diphtheria alert, is what the WHO/CDC channel carried on the 2026-11-30 pull; a notification
   leaving the slate is a change in what the feed lists, not a recorded end of an outbreak ([[disease-outbreaks]]).
 
 ## Changelog
+- 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull. Slate eased 110 → 109 (88 → 87 watch, 20 alert and 2 warning held), methodology v2 steady. One exit — a zero-case Kenya Ebola watch — and no entries or level changes, so summed cases held at 217,192. Leaderboard unchanged (Nigeria diphtheria 28,151). Measles 37, diphtheria and polio 16, Ebola 6 (from 7); US 24 most-cited, Nigeria 7, 4 unattributed ([[disease-outbreaks]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls. Slate eased 114 → 110 (92 → 88 watch, 20 alert and 2 warning held; 114 → 114 → 111 → 110 by day), methodology v2 steady. Summed cases 217,192 (−2,870, exactly the four departed rows: Argentina RSV 2,267, Australia diphtheria 538, Nigeria diphtheria 39, Brazil measles 26); no entries and no level changes. Leaderboard unchanged (Nigeria diphtheria 28,151). Measles 37, diphtheria 16 level with polio 16; US 24 most-cited, Nigeria 7, 4 unattributed ([[disease-outbreaks]]).
 - 2026-11-27 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-23 → 2026-11-26 ingests. Slate eased to 114 (from 116); alertLevelMethodologyVersion moved v1 → v2 on 11-25 and a warning band appeared, now 92 watch / 20 alert / 2 warning (Ebola DR Congo, global yellow fever). Summed cases 220,062 (−584, exactly the departed rows). 6 zero-case entries, 8 exits incl. a 393-case US measles alert; 4 level changes among continuing rows. Leaderboard unchanged (Nigeria diphtheria 28,151). Measles 38, diphtheria 18, polio 16; US 24 most-cited, 4 unattributed ([[disease-outbreaks]]).
 - 2026-11-23 — daily-ingest synthesis (2026-W47): absorbed the 2026-11-20 → 2026-11-22 pulls. Slate grew 110 → 116 (96 watch / 20 alert); summed cases 168,377 → 220,646 as a 28,151-case Nigeria diphtheria alert and a 25,269-case Bangladesh measles alert entered. Twenty in (incl. Wisconsin measles 649, Senegal diphtheria 551, four polio watches), fourteen out (incl. a 2,595-case Mozambique measles alert, five US measles rows). Leaderboard now led by the Nigeria diphtheria alert; measles 39, diphtheria 20, polio 17; US most-cited at 23, 4 unattributed. Rewrote the intro, at-a-glance and reading sections ([[disease-outbreaks]]).
