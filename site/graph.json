@@ -631,8 +631,7 @@
         "environmental-hazards",
         "geophysical",
         "humanitarian",
-        "infrastructure-watch",
-        "prediction-markets"
+        "infrastructure-watch"
       ],
       "evidence": [
         {
@@ -1623,7 +1622,6 @@
         "energy-supply",
         "geophysical",
         "humanitarian",
-        "prediction-markets",
         "public-health"
       ],
       "evidence": [
@@ -2823,13 +2821,6 @@
     {
       "source": "entity:venezuela",
       "target": "brief:infrastructure-watch-weekly",
-      "cross_theme": true,
-      "rel": "mentioned-in",
-      "weight": 0
-    },
-    {
-      "source": "entity:venezuela",
-      "target": "brief:prediction-markets-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
       "weight": 0
@@ -4096,13 +4087,6 @@
       "target": "source:displacement-flows",
       "cross_theme": false,
       "rel": "named-in"
-    },
-    {
-      "source": "entity:spain",
-      "target": "brief:prediction-markets-weekly",
-      "cross_theme": true,
-      "rel": "mentioned-in",
-      "weight": 0
     },
     {
       "source": "entity:spain",
