@@ -2,8 +2,8 @@
 title: Prediction Markets Weekly
 type: L2-brief
 theme: prediction-markets
-week: 2026-W48
-updated: 2026-11-29T00:00:00Z
+week: 2026-W49
+updated: 2026-11-30T00:00:00Z
 sources: [prediction-markets]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -17,97 +17,97 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > reports it the same way it reports a gas-storage figure or an earthquake magnitude. It is
 > **not** a forecast azimuth makes, and **not** an instruction to trade: odds are not
 > predictions, and nothing here is investment advice. azimuth reports the priced number and its
-> source, and takes no position on the underlying question. (This cycle absorbs the 2026-11-27 → 2026-11-29
-> ingests — the **50-market panel held its breadth** on every pull, its venue mix running **48 Polymarket + 2
-> Kalshi** on 11-27 and **49 + 1** on 11-28 and 11-29, and it **churned again**: **18 of the 50 books rotated out
-> and 18 new ones entered** against 11-26, 32 carrying across. The Brazil Selic, Riemann-Hypothesis, H100-rental,
-> Databricks, Hegseth, Bitcoin-$55,000-in-November, Taipei-mayoral and Texas-moratorium books left; in came books
-> on **"Netanyahu out by end of 2026?"**, **"Israel x Iran ceasefire continues through December 31?"**, a
-> **US x Iran ceasefire by November 30**, a **Bank of England** rate decision, a **5-year Treasury yield** and a
-> **Pedro Sánchez Spanish-PM** book. **"Will David Lisnard win the 2027 French presidential election?"** stays the
-> deepest book (0.219, from 0.218; ~$187.8M) — though it was absent from the 11-27 and 11-28 pulls — now followed by
-> the newly entered **Netanyahu-out** book (0.845, ~$125.9M), then the **Bitcoin-$45,000** book (0.133, ~$97.7M),
-> the **Israel–Iran ceasefire** book (0.785, ~$63.7M) and the **Iranian-blockade** book (0.130, ~$55.6M).
-> Cumulative traded volume across the 50 books **rose to ~$635.2M** (from ~$456.7M; by pull ~$272.8M → ~$353.5M →
-> ~$635.2M, the earlier pulls missing the Lisnard book and the 11-29 pull adding the Netanyahu-out book — a
-> composition effect). All numbers are venue-quoted prices recorded as observed facts, never forecasts or advice
-> [[prediction-markets]].)
+> source, and takes no position on the underlying question. (This cycle absorbs the 2026-11-30
+> ingest against the 11-29 reading — the **50-market panel held its breadth**, its venue mix moving to **48 Polymarket +
+> 2 Kalshi** (from 49 + 1), and it **churned again**: **14 of the 50 books rotated out and 14 new ones entered**, 36
+> carrying across. Out went the Swedish-PM, Spanish-PM and Sweden-coalition books, the Israel-strikes-4 and
+> US-strikes-8 books, the **US x Iran ceasefire by November 30** book (its date now reached), the Israel–Lebanon
+> 11-29 day book, Hegseth, Powell-charged, OpenAI-IPO-cap, Oklahoma-moratorium, Claude-HLE and USDT books; in came
+> an **Israel x Hamas Ceasefire Phase II** book, a **Saudi–Houthi ceasefire** book, a **Mark Rutte Ukraine visit** book,
+> three **Ornn B200/H100 compute-rental** books and a second Kalshi book (**China overtakes USA's economy by 2030**).
+> **"Will David Lisnard win the 2027 French presidential election?"** stays the deepest book (0.236, from 0.219;
+> ~$188.8M), followed by **Netanyahu-out** (0.795, from 0.845; ~$126.0M), the **Bitcoin-$45,000** book (0.134,
+> ~$99.8M), the **Israel–Iran ceasefire** book (0.755, from 0.785; ~$64.3M) and the **Iranian-blockade** book (0.128,
+> ~$55.9M). Cumulative traded volume across the 50 books **eased to ~$603.3M** (from ~$635.2M) — a composition
+> effect: the 14 departed books carried ~$43.7M and the 14 entrants ~$7.3M. All numbers are venue-quoted prices
+> recorded as observed facts, never forecasts or advice [[prediction-markets]].)
 
 ## This week at a glance
 
-- The WorldMonitor prediction-market feed **held its 50-market panel** on the 2026-11-29 pull — 49 Polymarket books
-  and 1 Kalshi book ("When will P vs NP be resolved?: Before 2027", 0.15, ~$0.26M); **18 of the 50 books
-  rotated** — 32 carried from 11-26 — and cumulative traded volume across the 50 books **rose to ~$635.2M** (from
-  ~$456.7M) ([[prediction-markets]]).
-- **"Will David Lisnard win the 2027 French presidential election?"** stays the deepest book at **~$187.8M**,
-  quoted at **0.219 (21.9% implied**, from 0.218; 24h change −0.04). The new **"Netanyahu out by end of 2026?"** book
-  enters second at **~$125.9M** (0.845, 7d change +0.40), and **"Will Bitcoin dip to $45,000 by December 31,
-  2026?"** holds third at **~$97.7M** (0.133, from 0.137). The venue's numbers are recorded as observed facts;
+- The WorldMonitor prediction-market feed **held its 50-market panel** on the 2026-11-30 pull — 48 Polymarket books
+  and 2 Kalshi books ("When will P vs NP be resolved?: Before 2027", 0.10, from 0.15, ~$0.30M; and the new "China
+  overtakes USA's economy by 2030?: By 2030", 0.13, ~$0.14M); **14 of the 50 books rotated** — 36 carried from 11-29 —
+  and cumulative traded volume across the 50 books **eased to ~$603.3M** (from ~$635.2M) ([[prediction-markets]]).
+- **"Will David Lisnard win the 2027 French presidential election?"** stays the deepest book at **~$188.8M**,
+  quoted at **0.236 (23.6% implied**, from 0.219; 24h change +0.018). **"Netanyahu out by end of 2026?"** holds
+  second at **~$126.0M** (0.795, from 0.845; 24h change −0.075), and **"Will Bitcoin dip to $45,000 by December
+  31, 2026?"** holds third at **~$99.8M** (0.134, from 0.133). The venue's numbers are recorded as observed facts;
   azimuth takes no position on the underlying questions ([[prediction-markets]]).
-- The panel **re-mixed again**: out went the Selic, Riemann-Hypothesis and AI-Millennium-Prize books, the H100-rental,
-  Databricks and Moonshot-AI books, the Hyperliquid, Hibachi and Extended-FDV launch books, the Houthi-action,
-  Israel–Hamas-ceasefire and Israel–Syria books, and the Hegseth, Bolsonaro-meeting, Venezuela-election, Taipei-mayoral,
-  Texas-moratorium and Bitcoin-$55,000 books; in came Netanyahu-out, Israel–Iran-ceasefire, US–Iran-ceasefire,
-  Israel–Lebanon-day, Sweden-coalition, Spain-PM, Bank-of-England, 5-year-Treasury, Powell-charged, Kimberly-Powell,
-  P-vs-NP, OpenAI-Millennium, OpenAI-earbuds, OpenAI-IPO-cap, H200-rental, Claude-HLE, Oklahoma-moratorium and
-  Israeli-defense-minister books ([[prediction-markets]]).
+- The panel **re-mixed again**: out went the Swedish-PM, Sweden-coalition, Spanish-PM and Sánchez-out books, the
+  Israel-strikes-4 and US-strikes-8 books, the US–Iran-ceasefire-by-November-30 and Israel–Lebanon-11-29 books, and
+  the Hegseth, Powell-charged, OpenAI-IPO-cap, Oklahoma-moratorium, Claude-HLE and USDT-market-cap books; in came
+  Israel–Hamas-Phase-II, Saudi–Houthi-ceasefire, Rutte-Ukraine-visit, three Ornn compute-rental books (B200 February,
+  B200 index, H100 December 2027), Hibachi-token, 5-year-Treasury-5.10%, open-source-Arena, Qwen-Max, Microsoft-agent,
+  Israeli finance- and national-security-minister books and the Kalshi China-economy book ([[prediction-markets]]).
 
 ## The panel
 
 - **Deepest books (by cumulative volume).** **"Will David Lisnard win the 2027 French presidential
-  election?"** (0.219, ~$187.8M) leads, then **"Netanyahu out by end of 2026?"** (0.845, ~$125.9M, new),
-  **"Will Bitcoin dip to $45,000 by December 31, 2026?"** (0.133, from 0.137; ~$97.7M), **"Israel x Iran ceasefire
-  continues through December 31?"** (0.785, ~$63.7M, new), **"US announces end of Iranian blockade by December 31,
-  2026?"** (0.130, from 0.141; ~$55.6M), **"Will Magdalena Andersson be the next Prime Minister of Sweden?"** (0.145,
-  from 0.175; ~$14.2M), **"NATO x Russia military clash by December 31, 2026?"** (0.125, flat; ~$13.9M), **"Iran
-  full airspace closure by December 31?"** (0.115, from 0.135; ~$12.3M), **"Will Pedro Sánchez be the next Prime
-  Minister of Spain?"** (0.120, ~$8.7M, new) and **"Will Israel strike 4 countries in 2026?"** (0.886, from 0.887;
-  ~$7.8M). Each figure is the venue's quoted price and recorded book size, reported as observed facts
+  election?"** (0.236, from 0.219; ~$188.8M) leads, then **"Netanyahu out by end of 2026?"** (0.795, from 0.845;
+  ~$126.0M), **"Will Bitcoin dip to $45,000 by December 31, 2026?"** (0.134, from 0.133; ~$99.8M), **"Israel x Iran
+  ceasefire continues through December 31?"** (0.755, from 0.785; ~$64.3M), **"US announces end of Iranian blockade by
+  December 31, 2026?"** (0.128, from 0.130; ~$55.9M), **"NATO x Russia military clash by December 31, 2026?"** (0.115,
+  from 0.125; ~$14.0M), **"Iran full airspace closure by December 31?"** (0.155, from 0.115; ~$12.3M), **"Will Indiana
+  enact a data center moratorium by December 31, 2027?"** (0.225, flat; ~$6.4M), **"Will Google have the best AI model
+  at the end of December 2026?"** (0.805, from 0.775; ~$5.2M) and **"AI bubble burst in 2026?"** (0.18, from 0.164;
+  ~$4.7M). Each figure is the venue's quoted price and recorded book size, reported as observed facts
   ([[prediction-markets]]).
-- **Highest-priced questions (the near-certain tail).** Ten books now sit above 0.75 (from seven): **"Will Israel
-  strike 4 countries in 2026?"** (0.886) and **"Israel military action against Lebanon on November 29?"** (0.885, new)
-  top the panel, ahead of **"Will Waymo operate in 12-15 cities on December 31 2026?"** (0.863, from 0.85), the new
-  **Sweden-coalition** book (0.862), **"US x Iran Effective Ceasefire by November 30?"** (0.85), **"Netanyahu out by
-  end of 2026?"** (0.845), **"Will the US strike 8 countries in 2026?"** (0.828, from 0.822), the new **Bank of
-  England +25 bps** book (0.795), the **Israel–Iran-ceasefire** book (0.785) and **"Will Google have the best AI
-  model at the end of December 2026?"** (0.775, flat). Only four of the ten were on the panel on 11-26. A high price
-  reads as a high venue-implied probability; it is the market's number, not azimuth's forecast
-  ([[prediction-markets]]).
-- **Biggest priced moves among the books shown.** 46 of the 50 books carry a 7d change field. On the downside the
-  **Bank of Canada no-change** book fell furthest (to 0.155, −0.44 over 7d), followed by the **Swedish-PM** book
-  (0.145, −0.37), the **AI-bubble** book (0.164, −0.3665), the **Israeli defense-minister** book (0.106, −0.3045)
-  and the **OpenAI consumer-hardware** book (0.13, −0.235). On the upside the **Sweden-coalition** book rose most
-  (0.862, +0.5555), then **Netanyahu-out** (0.845, +0.40), **US x Iran ceasefire by November 30** (0.85, +0.315),
-  **Powell-charged** (0.18, +0.17) and the **Israel–Iran-ceasefire** book (0.785, +0.125). The venue prices are
-  observed datapoints; azimuth takes no position on any of the underlying questions ([[prediction-markets]]).
-- **Thematic clusters.** Geopolitics keeps the Iran-airspace, Iranian-blockade, Israel-strikes and NATO–Russia
-  books, adds Israel–Iran-ceasefire, US–Iran-ceasefire, Netanyahu-out and an Israel–Lebanon day book, and loses the
-  Houthi-action, Israel–Hamas and Israel–Syria books; macro swaps the Brazil Selic book for Bank of England and a
-  5-year-Treasury book beside Bank of Canada and the Fed-April-2027 book; tech and AI now span OpenAI-Millennium,
-  OpenAI-hardware, earbuds, IPO-cap, H200-rental, Math-Arena, Claude-HLE and data-center-moratorium books; crypto
-  keeps the Bitcoin-$45,000 book and drops the Bitcoin-$55,000 and token-launch books. Every price is the venue's
-  ([[prediction-markets]]).
+- **Highest-priced questions (the near-certain tail).** Eight books now sit above 0.75 (from ten): the new **Ornn
+  B200 index at least $7.00 on December 31** book (0.90) and the new **Qwen Max debut score** book (0.885) top the
+  panel, ahead of **"Will Waymo operate in 12-15 cities on December 31 2026?"** (0.861, from 0.863), the new **Ornn
+  B200 February rental above $7.50** book (0.825), **"Will Google have the best AI model at the end of December
+  2026?"** (0.805, from 0.775), **Netanyahu-out** (0.795), the **Bank of England +25 bps** book (0.795, flat) and the
+  **Israel–Iran-ceasefire** book (0.755). Five of the ten 11-29 tail books left the panel (Israel-strikes-4, Israel–Lebanon
+  day, Sweden-coalition, US–Iran-ceasefire, US-strikes-8). A high price reads as a high
+  venue-implied probability; it is the market's number, not azimuth's forecast ([[prediction-markets]]).
+- **Biggest priced moves among the books shown.** 41 of the 50 books carry a 7d change field (from 46). On the
+  downside the **Bank of Canada no-change** book again fell furthest (to 0.115, −0.335 over 7d), followed by three
+  **Israeli cabinet-appointment** books — defense (0.108, −0.2985), national security (0.125, −0.29, new) and finance
+  (0.145, −0.26, new) — and the **5-year Treasury at 5.10%** book (0.105, −0.219). On the upside **Netanyahu-out**
+  rose most (0.795, +0.41), then the **Ornn B200 February rental** book (0.825, +0.095), **Israel–Hamas Phase II**
+  (0.118, +0.0925), **AI-bubble** (0.18, +0.0695) and the **Ornn B200 index** book (0.90, +0.065). On the day, the
+  Netanyahu-out book's 24h field read −0.075 and the Iran-airspace book's +0.04. The venue prices are observed
+  datapoints; azimuth takes no position on any of the underlying questions ([[prediction-markets]]).
+- **Thematic clusters.** Geopolitics keeps the Iran-airspace, Iranian-blockade, NATO–Russia, Netanyahu-out and
+  Israel–Iran-ceasefire books, adds Israel–Hamas Phase II, Saudi–Houthi and Rutte-Ukraine books and two Israeli
+  cabinet books, and loses the Israel-strikes, US-strikes, US–Iran-ceasefire and Israel–Lebanon books; national
+  politics loses the Swedish and Spanish books and keeps the French-election book; macro keeps Bank of England,
+  Bank of Canada and the 5-year-Treasury book and adds the Kalshi China-economy book; tech and AI swap Claude-HLE,
+  OpenAI-IPO-cap and the Oklahoma moratorium for compute-rental, Qwen-Max, open-source-Arena and Microsoft-agent
+  books; crypto keeps the Bitcoin-$45,000 book, drops USDT and adds a Hibachi token-launch book. Every price is the
+  venue's ([[prediction-markets]]).
 
 ## Reading the week
 
-- The cycle's story is the **panel holding its 50-market breadth while 18 books rotated**, with the venue mix at
-  49 Polymarket + 1 Kalshi and the panel-wide volume sum at about $635M — the highest of the cycle, but driven by
-  composition: the new Netanyahu-out book alone adds ~$126M and the Lisnard book (~$188M) was missing on 11-27 and
-  11-28, which is why the by-pull sum ran ~$273M → ~$354M → ~$635M. The French-election book is essentially flat
-  (0.218 → 0.219), the Bitcoin-$45,000 book eased slightly (0.137 → 0.133), the Iran-airspace book eased (0.135 →
-  0.115) and the near-certain tail grew to ten books. azimuth states what was recorded and stops there: every
-  price is the market's, not azimuth's, and the editorial line forbids reading any of them as a forecast or a
-  reason to trade ([[prediction-markets]]).
+- The cycle's story is the **panel holding its 50-market breadth while 14 books rotated**, with the venue mix at
+  48 Polymarket + 2 Kalshi and the panel-wide volume sum easing to about $603M — again a composition effect: the
+  books that left carried ~$43.7M (the Swedish-PM book alone ~$14.2M) and the entrants only ~$7.3M, while the 36
+  carried books added about $4.5M between them. The French-election book firmed (0.219 → 0.236), the Netanyahu-out
+  book eased (0.845 → 0.795), the Iran-airspace book rose (0.115 → 0.155), the Bitcoin-$45,000 book was flat (0.133 →
+  0.134) and the near-certain tail shrank to eight books, three of them new. azimuth states what was recorded and
+  stops there: every price is the market's, not azimuth's, and the editorial line forbids reading any of them as a
+  forecast or a reason to trade ([[prediction-markets]]).
 - **Breadth note (honest scope):** this brief reports the **spread** of priced questions — deepest books,
   highest-priced tail, biggest moves and thematic clusters — rather than a single contract. Where a
   question persists cycle-to-cycle (Lisnard, Bitcoin-$45,000, Iranian blockade, Iran airspace, Israel
   strikes, NATO–Russia), its price and book stay week-on-week comparable; newly-surfaced questions are reported at
   their first quoted level, and the panel-wide volume sum is only comparable when the panel's membership is, which
-  it was not this cycle — the 11-27 and 11-28 pulls, missing the deepest book, and the 11-29 pull, adding a new
-  ~$126M book, show how far a single book moves the sum ([[prediction-markets]]).
+  it was not this cycle — 14 books left and 14 entered between the 11-29 and 11-30 pulls, so most of the ~$32M
+  fall in the sum is membership, not trading ([[prediction-markets]]).
 
 
 ## Changelog
+- 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull (vs the 11-29 reading). The 50-market panel held its breadth at 48 Polymarket + 2 Kalshi (from 49 + 1) and rotated 14 books (36 carried): out went the Swedish/Spanish-PM, Israel/US-strikes, US–Iran-ceasefire-by-11-30 and Claude-HLE books among others; in came Israel–Hamas Phase II, Saudi–Houthi, Rutte-Ukraine, three Ornn compute-rental books and a Kalshi China-economy book. Lisnard stays deepest (0.236, ~$188.8M), Netanyahu-out eased to 0.795, the near-certain tail shrank to eight books, and the volume sum eased to ~$603.3M (from ~$635.2M) on composition. Rewrote the intro, at-a-glance, panel and reading sections ([[prediction-markets]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 ingests. Panel held 50 markets (48+2 Kalshi on 11-27, 49+1 on 11-28/29); 18 of 50 rotated vs 11-26 (32 carried). Lisnard book still deepest (0.219 from 0.218, ~$187.8M; absent on 11-27 and 11-28), new Netanyahu-out book second (0.845, ~$125.9M), Bitcoin-$45k third (0.133, ~$97.7M), new Israel–Iran-ceasefire book fourth (0.785, ~$63.7M). Volume sum ~$635.2M (from ~$456.7M; ~$272.8M on 11-27, ~$353.5M on 11-28 — composition effects). Near-certain tail grew to 10 books above 0.75, led by Israel-strikes-4 (0.886); largest 7d moves were Bank of Canada no-change (−0.44) and Sweden-coalition (+0.5555) ([[prediction-markets]]).
 - 2026-11-27 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-23 → 2026-11-26 ingests. Panel held 50 markets (47+3 Kalshi on 11-23, 49+1 on 11-24/25, all-Polymarket on 11-26); 21 of 50 rotated vs 11-22. Lisnard book still deepest (0.218 from 0.171, ~$185.0M; absent on 11-24), Bitcoin-$45k second (0.137, ~$96.3M), Iranian-blockade third (0.141, ~$55.4M). Volume sum ~$456.7M (from ~$429.1M; ~$249.2M on 11-24 without the Lisnard book). Near-certain tail shortened to 7 books, led by Brazil Selic (0.90); largest 7d moves were the paired Millennium-Prize books (−0.695 / +0.827) ([[prediction-markets]]).
 - 2026-11-23 — daily-ingest synthesis (2026-W47): absorbed the 2026-11-20 → 2026-11-22 pulls. The 50-market panel held, 49 Polymarket + 1 Kalshi (Mars book) on 11-20 and 11-22; 21 books rotated out and 21 in (29 carried). The Russia–Ukraine ceasefire and both Anthropic IPO-valuation books left; the NATO–Russia book returned (0.105); a Bitcoin-$45,000 book entered second (0.142, ~$94.3M). Lisnard-2027 stays deepest (0.171 from 0.186, ~$181.4M), Iranian-blockade now third (0.138 from 0.167, ~$54.6M). Ten books above 0.75 (Saudi-coalition-strike day book 0.89 tops). Panel volume rose to ~$429.1M (from ~$353.8M), a composition effect. Rewrote the intro, at-a-glance, panel and reading sections. Observed-price framing, no investment or forecast language ([[prediction-markets]]).
