@@ -2,8 +2,8 @@
 title: Orbital Watch Weekly
 type: L2-brief
 theme: orbital-watch
-week: 2026-W48
-updated: 2026-11-29T00:00:00Z
+week: 2026-W49
+updated: 2026-11-30T00:00:00Z
 sources: [orbital-satellites]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,48 +16,44 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > element sets** — a satellite's TLE-derived position, altitude, inclination and velocity are
 > observed public data (CelesTrak, from US Space Command releases) — and never speculates on
 > a satellite's mission or intent beyond the catalogue's own type label. Every claim links to
-> the L1 note it rests on. (Last pull: 2026-11-29 ingest — the tracked catalogue **held flat at 98
-> objects**, with the same operator-country and type composition it carried on 2026-11-26 (US 38 /
-> CN 30 / EU 19 / IN 7 / TR 3 / KR 1; optical 47 / military 34 / SAR 17) and the identical set of object ids
-> across every daily pull 11-27 through 11-29. **YAOGAN-4 caught up**: its element set, held at ≈ 327.1
-> (≈ 23 November) on 11-26, advanced to ≈ 330.4 on the 11-27 pull and to ≈ 331.5 on 11-28. The lagging floor
-> passed to **TERRASAR-X**, held at ≈ 329.6 (≈ 25 November) on 11-26, 11-27 and 11-28, which itself advanced to
-> ≈ 332.6 on 11-29; on 11-29 the floor is **CARTOSAT-2F** at ≈ 330.5 (≈ 26 November) and the freshest
-> element set (COSMO-SKYMED 4) sits at ≈ 333.4 (≈ 29 November). The catalogue counts, operators and type
-> labels are unchanged: a nineteenth straight honest flat cycle, reported as observed counts only
-> [[orbital-satellites]].)
+> the L1 note it rests on. (Last pull: 2026-11-30 ingest — the tracked catalogue **held flat at 98
+> objects**, with the same operator-country and type composition it carried on 2026-11-29 (US 38 /
+> CN 30 / EU 19 / IN 7 / TR 3 / KR 1; optical 47 / military 34 / SAR 17) and the identical set of object ids.
+> **CARTOSAT-2F caught up**: its element set, the lagging floor at ≈ 330.5 (≈ 26 November) on 11-29, advanced
+> with the rest of the band. On 11-30 the floor is **SKYSAT-C9** at ≈ 332.7 (≈ 28 November) and the freshest
+> element set (**ZIYUAN 1-02C**) sits at ≈ 334.6 (≈ 30 November), so the whole band now falls within about two
+> days. The catalogue counts, operators and type labels are unchanged: a twentieth straight honest flat cycle,
+> reported as observed counts only [[orbital-satellites]].)
 
 ## This week at a glance
 
-- The CelesTrak channel tracks **98 catalogued satellites** in the 11-29 pull — **unchanged** from the 98
-  in the 2026-11-26 pull, and from every daily pull in between (11-27, 11-28); 0 added, 0 removed,
-  identical object ids across all days. Each object carries a two-line element set; on 11-29 the element-set
-  epochs span roughly day-of-year 330.5–333.4 (≈ 26–29 November), CARTOSAT-2F the earliest
-  ([[orbital-satellites]]).
-- By operator country the 11-29 pull records: **the US in the lead at 38 objects**, ahead of **China
-  (30)** and the **EU (19)**, with India (7), Turkey (3) and South Korea (1) — identical to the 2026-11-26
+- The CelesTrak channel tracks **98 catalogued satellites** in the 11-30 pull — **unchanged** from the 98
+  in the 2026-11-29 pull and from every daily pull since 2026-11-26; 0 added, 0 removed, identical object ids.
+  Each object carries a two-line element set; on 11-30 the element-set epochs span roughly day-of-year
+  332.7–334.6 (≈ 28–30 November), SKYSAT-C9 the earliest ([[orbital-satellites]]).
+- By operator country the 11-30 pull records: **the US in the lead at 38 objects**, ahead of **China
+  (30)** and the **EU (19)**, with India (7), Turkey (3) and South Korea (1) — identical to the 2026-11-29
   composition, the catalogue's own attribution field reported as published ([[orbital-satellites]]).
-- By the catalogue's type label the 11-29 pull records **47 optical-imaging** objects, **34 military**
+- By the catalogue's type label the 11-30 pull records **47 optical-imaging** objects, **34 military**
   and **17 SAR** (synthetic-aperture radar) — held steady across all three type bands from 2026-11-26
-  through 11-29; the feed's classification, not azimuth's ([[orbital-satellites]]).
+  through 11-30; the feed's classification, not azimuth's ([[orbital-satellites]]).
 
 ## Reading the week
 
-- The 11-27 through 11-29 pulls form an **honest flat cycle**, the nineteenth straight: the tracked
-  catalogue held at 98 objects with the same operator-country split (US 38 / CN 30 / EU 19) and type
-  split (optical 47 / military 34 / SAR 17) it carried on 2026-11-26, and the object ids are identical
-  across every day of the cycle. Only the TLE epochs moved — the tracked band advanced from roughly
-  day-of-year 327.1–330.3 (≈ 23–26 November) on 11-26 to roughly 330.5–333.4 (≈ 26–29 November) on 11-29,
-  YAOGAN-4 rejoined it on 11-27 after four pulls as the lagging floor, and TERRASAR-X held that place at
-  ≈ 329.6 for three pulls (11-26 → 11-28) before its element set advanced on 11-29. azimuth reports the
-  catalogue's own counts, labels and epochs as published — no movement is invented where the feed shows
-  none ([[orbital-satellites]]).
+- The 11-30 pull is an **honest flat cycle**, the twentieth straight: the tracked catalogue held at 98
+  objects with the same operator-country split (US 38 / CN 30 / EU 19) and type split (optical 47 / military
+  34 / SAR 17) it carried on 2026-11-29, and the object ids are identical. Only the TLE epochs moved — the
+  tracked band advanced from roughly day-of-year 330.5–333.4 (≈ 26–29 November) on 11-29 to roughly
+  332.7–334.6 (≈ 28–30 November) on 11-30, with CARTOSAT-2F leaving the lagging-floor position it held on 11-29.
+  azimuth reports the catalogue's own counts, labels and epochs as published — no movement is invented where
+  the feed shows none ([[orbital-satellites]]).
 - With the composition unchanged, **the US leads the tracked catalogue at 38 objects**, ahead of China
   (30) and the EU (19), and optical imaging stays the largest type band at 47. These are observed
   catalogue composition counts, not a capability or intent comparison between operators
   ([[orbital-satellites]]).
 
 ## Changelog
+- 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull — a twentieth straight honest flat cycle. 98 objects, identical ids, US 38 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, optical 47 / military 34 / SAR 17. Only TLE epochs moved: band ≈ 332.7–334.6 (≈ 28–30 November), CARTOSAT-2F caught up from the 11-29 floor, SKYSAT-C9 now earliest, ZIYUAN 1-02C freshest ([[orbital-satellites]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls — a nineteenth straight flat cycle. 98 objects, identical ids on every pull, US 38 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, optical 47 / military 34 / SAR 17. YAOGAN-4's element set caught up on 11-27 (≈ 327.1 → 330.4); TERRASAR-X held ≈ 329.6 as the floor on 11-26 → 11-28 and advanced to ≈ 332.6 on 11-29, when CARTOSAT-2F became the floor at ≈ 330.5 and the freshest set reached ≈ 333.4 ([[orbital-satellites]]).
 - 2026-11-27 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-23 → 2026-11-26 pulls — an eighteenth straight flat cycle. 98 objects, identical ids on every pull, US 38 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, optical 47 / military 34 / SAR 17. TERRASAR-X's element set caught up on 11-23 (≈ 322.6 → 326.9); YAOGAN-4 is the new lagging floor, held at ≈ 327.1 on 11-23 → 11-26 while the other 97 reached ≈ 329.4–330.3 ([[orbital-satellites]]).
 - 2026-11-23 — daily-ingest flowback (2026-W47): absorbed the 2026-11-20 → 2026-11-22 pulls — a seventeenth straight honest flat cycle. Catalogue held at 98 objects with identical ids on every pull (US 38 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1; optical 47 / military 34 / SAR 17); 97 TLE epochs advanced, to day-of-year ~325.3–326.4 (≈ 21–22 November) on 11-22, while TERRASAR-X held at ≈ 322.6 (≈ 18 November) on all three pulls, a lagging floor again. Updated the intro, at-a-glance and reading sections ([[orbital-satellites]]).
