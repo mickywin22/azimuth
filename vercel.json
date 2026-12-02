@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "python3 -m venv .vbuild && .vbuild/bin/pip install --quiet --disable-pip-version-check -e '.[site,ld]'",
+  "buildCommand": ".vbuild/bin/python scripts/build_site.py --out _site && .vbuild/bin/python scripts/build_rdf.py --out _site",
+  "outputDirectory": "_site",
+  "cleanUrls": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=(), browsing-topics=()" }
+      ]
+    }
+  ]
+}

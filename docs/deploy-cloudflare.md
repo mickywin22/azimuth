@@ -95,6 +95,26 @@ so a strict `script-src` would break them. Adding a nonce- or hash-based CSP is 
 follow-up once those inline blocks are refactored — tracked, not shipped, to avoid breaking the
 live convince-me site.
 
+## Vercel git build (the successor host)
+
+The repo is public now, so the "keep the host out of the private repo" reason for *Direct
+upload* above no longer applies. The live domain moved to Vercel (project `azimuth`), and the
+root [`vercel.json`](../vercel.json) lets Vercel build the site from the repo on each push to
+`main`:
+
+- **Install:** a venv `.vbuild` with the `site` and `ld` extras.
+- **Build:** `scripts/build_site.py --out _site`, then `scripts/build_rdf.py --out _site`.
+- **Output:** `_site`. `cleanUrls` stays `false` because pages link each other by their `.html`
+  paths.
+- **Headers:** the same four as `cloudflare/_headers`.
+  [`tests/unit/test_vercel_config.py`](../tests/unit/test_vercel_config.py) fails when the two
+  drift apart.
+
+The Vercel project skips any commit without a root `vercel.json`, so no push can publish the
+site without its headers. Nothing builds from a push until the project is linked to the repo,
+and that needs the Vercel GitHub app to have access to this repo (a step the owner takes in
+GitHub).
+
 ## Related
 
 - [deploy.md](deploy.md) — the GitHub Pages path (repo-native, lights up at the public flip).

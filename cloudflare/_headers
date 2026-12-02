@@ -8,6 +8,9 @@
 # documented follow-up (see docs/deploy-cloudflare.md "Hardening"). The four headers below
 # harden the site (MIME-sniffing, clickjacking, referrer leakage, feature access) and break
 # nothing on a static read-only site.
+#
+# The root vercel.json (the Vercel git build of the site) carries the same four headers;
+# tests/unit/test_vercel_config.py fails when the two drift apart.
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
