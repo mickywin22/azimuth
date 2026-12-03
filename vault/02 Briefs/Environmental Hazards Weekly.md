@@ -3,7 +3,7 @@ title: Environmental Hazards Weekly
 type: L2-brief
 theme: environmental-hazards
 week: 2026-W49
-updated: 2026-11-30T00:00:00Z
+updated: 2026-12-03T00:00:00Z
 sources: [wildfire-detections, thermal-escalations, natural-events, radiation-observations]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,104 +16,39 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > environmental hazards — active-fire detections, clustered thermal anomalies, disaster
 > alerts and ambient-radiation readings — what the instruments recorded, never what will
 > happen, and never a position on any conflict the data sits near. Every claim links to the
-> L1 note it rests on. (This cycle absorbs the 2026-11-30 pull, compared against
-> the 2026-11-29 reading. The wildfire feed's top-N FRP cap **held** — the note carries the **top 250 detections by
-> FRP of 500 rows** (the `totalCount` field reads **1,570**, down from 2,712 on 11-29 and 3,501 on 11-26) —
-> [[wildfire-detections]]. The capped tally **stays led by Russia** and **Saudi Arabia climbed to second**: it reads
-> **Russia 100 / Saudi Arabia 68 / Other 36 / Iran 30 / Iraq 8 / Egypt 3 / Turkey 3 / Pakistan 1 / Qatar 1** (0
-> unattributed), against **Russia 96 / Other 44 / Saudi Arabia 43 / Iran 29 / Turkey 19 / Iraq 17 / China 2** on 11-29;
-> all 250 still carry an **emergency flag**, 0 a possible-explosion flag, and top-3 FRP **fell to ~70.5 / 65.2 /
-> 64.3 MW** (from ~146.8 / 124.6 / 106.5), led by a Saudi-Arabia-labelled detection near 24.1°N, 49.1°E. The
-> thermal-cluster payload **held 12 clusters**, all persistent, high-relevance and conflict-adjacent, now labelled
-> **9 Russia / 3 Iran** (from 7 Russia / 3 Iran / 2 Iraq), and the summary block's wider count **fell to 344
-> clusters with 4 spikes** (from 512 / 10); peak cluster FRP **fell to ~768 MW** while the sharpest z-score **jumped
-> to 39.09** on a ~281 MW Russia-labelled cluster [[thermal-escalations]]. The disaster slate **held at 11 events**
-> (10 Sea and Lake Ice, 1 drought) [[natural-events]]; radiation logged **one uncorroborated SPIKE at Seattle**
-> across 10 EPA stations + 1 Safecast reading [[radiation-observations]].)
+> L1 note it rests on. (This cycle absorbs the 2026-12-02 and 2026-12-03 pulls, compared against the 2026-11-30 reading; the vault holds **no 2026-12-01 folder** — ingest skipped that day — so the move is read across a two-day gap. The wildfire feed's top-N FRP cap **held** on both days — each note carries the **top 250 detections by FRP of 500 rows** (the `totalCount` field reads **1,793** on 12-02 and **1,848** on 12-03, up from 1,570 on 11-30) — [[wildfire-detections]]. The capped tally **stays led by Russia**, with Saudi Arabia second on both days: **Russia 111 / Saudi Arabia 45 / Other 41 / Iran 16 / Iraq 14 / China 11 / North Korea 9 / Ukraine 2 / Qatar 1** on 12-02, then **Russia 108 / Saudi Arabia 55 / Iraq 46 / Other 34 / Iran 7** on 12-03 (0 unattributed both days), against **Russia 100 / Saudi Arabia 68 / Other 36 / Iran 30 / Iraq 8 / Egypt 3 / Turkey 3 / Pakistan 1 / Qatar 1** on 11-30. All 250 still carry an **emergency flag**, 0 a possible-explosion flag, and top-3 FRP **rose** to **~95.4 / 91.7 / 85.5 MW** (12-02) and **~145.5 / 117.2 / 116.5 MW** (12-03) from ~70.5 / 65.2 / 64.3 MW, all six Saudi-Arabia-labelled near 24-25°N, 49°E. The thermal-cluster payload **held 12 clusters** each day, all high-relevance and conflict-adjacent; the labels moved from **9 Russia / 3 Iran** (11-30) to **9 Russia / 2 North Korea / 1 Iran** (12-02) to **8 Russia / 4 Iraq** (12-03), with **5 of the 12 flagged SPIKE on 12-02** (all Russia-labelled) and all 12 persistent again on 12-03; the summary block's wider count read **235 clusters with 5 spikes** on 12-02 and **351 with 14 spikes** on 12-03 (from 344 / 4), and peak cluster FRP read **~259 MW** then **~583 MW** (from ~768 MW), the 12-03 peak an Iraq-labelled cluster near 30.3°N, 47.4°E [[thermal-escalations]]. The disaster slate **held at 11 events** (10 Sea and Lake Ice, 1 drought) on both days [[natural-events]]; radiation **returned to no anomaly** on 12-02 and 12-03 after the Seattle SPIKE of 11-30, across 10 EPA stations + 1 Safecast reading [[radiation-observations]].)
 
 ## This week at a glance
 
-- The NASA FIRMS VIIRS feed's **top-250-by-FRP cap held at 250 detections**, out of the **500 rows** the
-  note caption records (the feed's `totalCount` field reads **1,570** on 11-30, down from 2,712 on 11-29);
-  the capped region tally now reads **Russia 100 / Saudi Arabia 68 / Other 36 / Iran 30 / Iraq 8 / Egypt 3 /
-  Turkey 3 / Pakistan 1 / Qatar 1** (0 unattributed); all 250 still carry an **emergency flag** and 0 a
-  possible-explosion flag, while the top values **fell** — top-3 FRP **~70.5 / 65.2 / 64.3 MW** (from ~146.8 /
-  124.6 / 106.5) ([[wildfire-detections]]).
-- The FIRMS thermal-escalation payload again carries **12 clusters**, all **`THERMAL_STATUS_PERSISTENT`**,
-  high-relevance and `conflict_adjacent`, labelled **9 Russia / 3 Iran** (from 7 Russia / 3 Iran / 2 Iraq), and
-  the feed's summary block keeps counting a wider set than it ships: **344 clusters** (512 on 11-29) — **147
-  conflict-adjacent, 26 high-relevance, 40 persistent, 13 elevated, 4 spike** — against the 12 rows shipped. Peak
-  cluster total-FRP **fell to ~768 MW** (from ~1,480 MW) and the sharpest z-score **rose to 39.09** (from 5.15)
-  ([[thermal-escalations]]).
-- The GDACS / NASA EONET disaster feed **held at 11 active events** (all open): **10 Sea and Lake Ice** and **1
-  drought** — the Orange northern South American entry — with no severe-storm row ([[natural-events]]).
-- Radiation **held at 10 EPA stations + 1 Safecast reading**; the feed logged **one anomaly — a Seattle SPIKE**
-  (36 nSv/h against a 29.3 baseline, z-score 3.3, single EPA RadNet source, uncorroborated, 0 elevated, 0
-  corroborated), after none on 11-29 ([[radiation-observations]]).
+- The NASA FIRMS VIIRS feed's **top-250-by-FRP cap held at 250 detections** on 12-02 and 12-03, out of the **500 rows** the note caption records (the feed's `totalCount` field reads **1,793** on 12-02 and **1,848** on 12-03, up from 1,570 on 11-30). The capped region tally reads **Russia 111 / Saudi Arabia 45 / Other 41 / Iran 16 / Iraq 14 / China 11 / North Korea 9 / Ukraine 2 / Qatar 1** on 12-02 and **Russia 108 / Saudi Arabia 55 / Iraq 46 / Other 34 / Iran 7** on 12-03 (0 unattributed); all 250 carry an **emergency flag** and 0 a possible-explosion flag, and top-3 FRP **rose** to **~145.5 / 117.2 / 116.5 MW** on 12-03 (from ~70.5 / 65.2 / 64.3 MW on 11-30) ([[wildfire-detections]]).
+- The FIRMS thermal-escalation payload again carries **12 clusters**, all `conflict_adjacent` and high-relevance: **7 persistent / 5 SPIKE** on 12-02, **12 persistent** on 12-03, labelled **8 Russia / 4 Iraq** on 12-03 (from 9 Russia / 3 Iran on 11-30). The summary block keeps counting a wider set than it ships: **351 clusters** on 12-03 (344 on 11-30; 235 on 12-02) — **180 conflict-adjacent, 31 high-relevance, 36 persistent, 19 elevated, 14 spike** — against the 12 rows shipped. Peak cluster total-FRP is **~582.7 MW** (from ~768 MW) and the sharpest z-score **6.97** (from 39.09) ([[thermal-escalations]]).
+- The GDACS / NASA EONET disaster feed **held at 11 active events** (all open) on both days: **10 Sea and Lake Ice** and **1 drought** — the Orange northern South American entry — with no severe-storm row ([[natural-events]]).
+- Radiation **held at 10 EPA stations + 1 Safecast reading** and logged **no anomaly** on 12-02 or 12-03 (0 spike, 0 elevated, 0 corroborated), after the single Seattle SPIKE on 11-30 ([[radiation-observations]]).
 
 ## Active fire — where the detections clustered
 
-- The capped detection set attributes — by each detection's own `region` field, deterministically
-  tallied — as **Russia 100 / Saudi Arabia 68 / Other 36 / Iran 30 / Iraq 8 / Egypt 3 / Turkey 3 / Pakistan 1 /
-  Qatar 1** (0 unattributed) on the 11-30 pull, against **Russia 96 / Other 44 / Saudi Arabia 43 / Iran 29 /
-  Turkey 19 / Iraq 17 / China 2** on 11-29. Saudi Arabia rose 43 → 68, Turkey fell 19 → 3 and Iraq 17 → 8, China
-  left the set, and **Egypt**, **Pakistan** and **Qatar** labels appeared. All 250 detections carried an emergency
-  flag and 0 a possible-explosion flag ([[wildfire-detections]]).
-- The **Other** label persisted, easing from 44 to **36**. azimuth reports the labels exactly as the feed
-  publishes them and does not re-attribute coordinates ([[wildfire-detections]]).
-- At the top of the capped set the strongest values **fell by about half** — top-3 fire-radiative-power values
-  of **~70.5 / 65.2 / 64.3 MW** on 11-30, the first and third Saudi-Arabia-labelled near 24.1°N, 49.1°E and
-  24.8°N, 49.2°E and the second Russia-labelled near 67.5°N, 83.2°E, from ~146.8 / 124.6 / 106.5 MW on 11-29
-  ([[wildfire-detections]]).
-- The endpoint's full set (the note caption records the **top 250 by FRP of 500 rows**) reads **1,570**
-  on 11-30 (`totalCount` field), down from 2,712 on 11-29 — the **top-N FRP cap held at 250 of 500 rows**.
-  The note's figures describe only the strongest-250 subset by fire radiative power, never the whole
-  feed; the country split above is exact for that capped set, attribution by each row's own `region`
-  field ([[wildfire-detections]]).
+- The capped detection set attributes — by each detection's own `region` field, deterministically tallied — as **Russia 111 / Saudi Arabia 45 / Other 41 / Iran 16 / Iraq 14 / China 11 / North Korea 9 / Ukraine 2 / Qatar 1** on the 12-02 pull and **Russia 108 / Saudi Arabia 55 / Iraq 46 / Other 34 / Iran 7** on 12-03 (0 unattributed both days), against **Russia 100 / Saudi Arabia 68 / Other 36 / Iran 30 / Iraq 8 / Egypt 3 / Turkey 3 / Pakistan 1 / Qatar 1** on 11-30. Russia stayed first (100 → 111 → 108); Saudi Arabia fell 68 → 45 then recovered to 55; Iraq rose 8 → 14 → **46**; Iran fell 30 → 16 → 7; China (11) and North Korea (9) labels appeared on 12-02 only, and Egypt, Turkey and Pakistan left the set. All 250 detections carried an emergency flag and 0 a possible-explosion flag on both days ([[wildfire-detections]]).
+- The **Other** label persisted: **36** on 11-30, **41** on 12-02, **34** on 12-03. azimuth reports the labels exactly as the feed publishes them and does not re-attribute coordinates ([[wildfire-detections]]).
+- At the top of the capped set the strongest values **rose** — top-3 fire-radiative-power values of **~95.4 / 91.7 / 85.5 MW** on 12-02 (all Saudi-Arabia-labelled, near 24.8°N, 49.2°E; 24.3°N, 49.1°E; 24.1°N, 49.1°E) and **~145.5 / 117.2 / 116.5 MW** on 12-03 (all Saudi-Arabia-labelled, near 24.3°N, 49.1°E; 24.1°N, 49.1°E; 25.0°N, 49.3°E), from ~70.5 / 65.2 / 64.3 MW on 11-30 ([[wildfire-detections]]).
+- The endpoint's full set (the note caption records the **top 250 by FRP of 500 rows** on both days) reads **1,793** on 12-02 and **1,848** on 12-03 (`totalCount` field), up from 1,570 on 11-30 — the **top-N FRP cap held at 250 of 500 rows**. The note's figures describe only the strongest-250 subset by fire radiative power, never the whole feed; the country split above is exact for that capped set, attribution by each row's own `region` field ([[wildfire-detections]]).
 
 ## Thermal escalations — the clustered signal
 
-- The feed still ships **12 thermal-escalation clusters** for its 24-hour window, all **12 `conflict_adjacent`,
-  12 high-relevance and 12 `THERMAL_STATUS_PERSISTENT`**, while its summary block **continues to differ from
-  the payload**: **512 clusters** on 11-29, then **344** on 11-30 — **147 conflict-adjacent, 26 high-relevance,
-  40 persistent, 13 elevated, 4 spike** (spike count 10 → 4). azimuth reports both numbers as published: the 12
-  shipped rows are the only clusters the note carries detail for ([[thermal-escalations]]).
-- The labels **moved further to Russia**: **7 Russia / 3 Iran / 2 Iraq** on 11-29 and **9 Russia / 3 Iran** on
-  11-30. Peak cluster total-FRP fell **~1,480 → ~768 MW**; the 11-30 peak is again a Russia-labelled cluster near
-  67.5°N, 83.2°E (z-score 1.75), followed by a ~337 MW Russia-labelled cluster near 60.4°N, 96.4°E. The sharpest
-  z-score rose **5.15 → 39.09**, on a ~281 MW Russia-labelled cluster near 66.3°N, 76.9°E — a large departure from
-  that cluster's own baseline, which azimuth reports as the feed scored it ([[thermal-escalations]]).
-- azimuth reports the cluster count, the country labels and the summary classification as the observed
-  feed output and takes no position on it — a thermal cluster is a measured radiance aggregate, and the
-  L2 line stops at what was detected, where, when, and how the signal classified, not what it implies
-  about the ground situation ([[thermal-escalations]]).
+- The feed still ships **12 thermal-escalation clusters** for its 24-hour window on both days, all **12 `conflict_adjacent` and 12 high-relevance**; status was **7 `THERMAL_STATUS_PERSISTENT` / 5 `THERMAL_STATUS_SPIKE`** on 12-02 and **all 12 persistent** on 12-03. Its summary block **continues to differ from the payload**: **344 clusters** on 11-30, **235** on 12-02 (**110 conflict-adjacent, 12 high-relevance, 18 persistent, 4 elevated, 5 spike**) and **351** on 12-03 (**180 conflict-adjacent, 31 high-relevance, 36 persistent, 19 elevated, 14 spike**; spike count 4 → 5 → 14). azimuth reports both numbers as published: the 12 shipped rows are the only clusters the note carries detail for ([[thermal-escalations]]).
+- The labels **moved from Russia/Iran toward Iraq and North Korea**: **9 Russia / 3 Iran** on 11-30, **9 Russia / 2 North Korea / 1 Iran** on 12-02, **8 Russia / 4 Iraq** on 12-03. The 12-02 SPIKE rows were all Russia-labelled (five clusters, total FRP ~259 / ~212 / ~187 / ~53 / ~21 MW); peak cluster total-FRP read **~768 MW** on 11-30, **~259 MW** on 12-02 (Russia, near 60.4°N, 96.3°E) and **~583 MW** on 12-03 (Iraq, near 30.3°N, 47.4°E, z-score 6.97, followed by a ~575 MW Iraq-labelled cluster near 30.8°N, 47.3°E). The sharpest z-score fell **39.09 → 7.11 → 6.97**; the 12-02 maximum was a ~22 MW North Korea-labelled cluster near 39.7°N, 127.4°E, and the 12-03 maximum is the Iraq-labelled peak above, as the feed scored it ([[thermal-escalations]]).
+- azimuth reports the cluster count, the country labels and the summary classification as the observed feed output and takes no position on it — a thermal cluster is a measured radiance aggregate, and the L2 line stops at what was detected, where, when, and how the signal classified, not what it implies about the ground situation ([[thermal-escalations]]).
 
 ## Disaster alerts and radiation
 
-- The GDACS/EONET disaster slate **held at 11 active events** on the 11-30 pull (all open), the same slate as
-  11-29: **Sea and Lake Ice at 10** and a single **drought** entry (Orange, northern South America); the storm
-  category still reads zero since Tropical Cyclone Xavier left on 11-28. azimuth records the count and category
-  slate as the observed feed state ([[natural-events]]).
-- Radiation logged **one anomaly on 11-30 — a Seattle SPIKE** (36 nSv/h against a 29.3 baseline, z-score 3.3,
-  single EPA RadNet source, uncorroborated) — after none on 11-29 and the San Francisco spike of 11-28, across
-  **10 EPA RadNet US stations + 1 Safecast reading** (0 elevated, 0 corroborated; 2 low-confidence readings, 1
-  converted from CPM). azimuth reports the readings and their own severity labels as the feed published them,
-  and draws no conclusion beyond the recorded values ([[radiation-observations]]).
+- The GDACS/EONET disaster slate **held at 11 active events** on both the 12-02 and 12-03 pulls (all open), the same slate as 11-30: **Sea and Lake Ice at 10** and a single **drought** entry (Orange, northern South America); the storm category still reads zero. azimuth records the count and category slate as the observed feed state ([[natural-events]]).
+- Radiation logged **no anomaly on 12-02 or 12-03** (anomaly, spike, elevated and corroborated counts all 0) after the Seattle SPIKE on 11-30 (36 nSv/h against a 29.3 baseline, uncorroborated); the Seattle reading was 27 nSv/h on 12-02 and 28 nSv/h on 12-03. Coverage held at **10 EPA RadNet US stations + 1 Safecast reading** (2 low-confidence readings, 1 converted from CPM). azimuth reports the readings and their own severity labels as the feed published them, and draws no conclusion beyond the recorded values ([[radiation-observations]]).
 
 ## Reading the week
 
-- The 2026-11-30 pull shows **the volume indicators easing sharply while the labels stay north and east**: the
-  top-N FRP cap held (top 250 by FRP of 500 rows, `totalCount` 1,570, down from 2,712), the capped tally led by
-  **Russia 100** with **Saudi Arabia 68** now second, and the top FRP down to **~70.5 MW** ([[wildfire-detections]]).
-  The thermal payload kept its 12 persistent, conflict-adjacent clusters, now 9 Russia-labelled, with a lower
-  peak (~768 MW) but a far sharper top z-score (39.09), while its summary block fell to 344 clusters
-  ([[thermal-escalations]]). The disaster slate held at 11 ([[natural-events]]), and radiation printed a single
-  uncorroborated Seattle spike ([[radiation-observations]]). azimuth records the detections, the cluster
-  statuses, the alert categories and the sensor values, links each to its L1 note, and stops there — what the
-  satellites and stations measured, not what may follow ([[wildfire-detections]], [[thermal-escalations]],
-  [[natural-events]], [[radiation-observations]]).
+- The 2026-12-02 and 2026-12-03 pulls (no 12-01 ingest exists) show **fire volume and intensity firming while the thermal labels shift toward Iraq**: the top-N FRP cap held (top 250 by FRP of 500 rows, `totalCount` 1,793 then 1,848, up from 1,570), the capped tally led by **Russia 108** on 12-03 with **Saudi Arabia 55** second and **Iraq 46** (from 8) third, and the top FRP up to **~145.5 MW** ([[wildfire-detections]]). The thermal payload kept 12 clusters, with a 5-spike set on 12-02 and 12 persistent again on 12-03 labelled 8 Russia / 4 Iraq, a lower peak (~583 MW) and a lower top z-score (6.97), while its summary block read 351 clusters with 14 spikes ([[thermal-escalations]]). The disaster slate held at 11 ([[natural-events]]), and radiation returned to no anomaly ([[radiation-observations]]). azimuth records the detections, the cluster statuses, the alert categories and the sensor values, links each to its L1 note, and stops there — what the satellites and stations measured, not what may follow ([[wildfire-detections]], [[thermal-escalations]], [[natural-events]], [[radiation-observations]]).
 
 ## Changelog
+- 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 2026-12-02 and 2026-12-03 pulls (vs 11-30; no 2026-12-01 ingest exists). FIRMS cap held at top 250 by FRP of 500 rows; totalCount 1,570 → 1,793 → 1,848. Capped tally Russia 111 / Saudi Arabia 45 / Other 41 / Iran 16 / Iraq 14 / China 11 / North Korea 9 / Ukraine 2 / Qatar 1 (12-02), then Russia 108 / Saudi Arabia 55 / Iraq 46 / Other 34 / Iran 7 (12-03), 0 unattributed; all 250 emergency-flagged, 0 possible-explosion; top-3 FRP rose to ~145.5 / 117.2 / 116.5 MW. Thermal: 12 conflict-adjacent clusters, 7 persistent / 5 spike on 12-02 then 12 persistent on 12-03, labels 9 Russia / 2 North Korea / 1 Iran then 8 Russia / 4 Iraq; summary 344 → 235 → 351 clusters (spikes 4 → 5 → 14); peak ~768 → ~259 → ~583 MW. Disaster slate held at 11 events; radiation no anomaly on either day after the 11-30 Seattle spike ([[wildfire-detections]], [[thermal-escalations]], [[natural-events]], [[radiation-observations]]).
 - 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull (vs 11-29). FIRMS cap held at top 250 by FRP of 500 rows; totalCount 2,712 → 1,570. Capped tally Russia 100 / Saudi Arabia 68 / Other 36 / Iran 30 / Iraq 8 / Egypt 3 / Turkey 3 / Pakistan 1 / Qatar 1 (0 unattributed); all 250 emergency-flagged, 0 possible-explosion; top-3 FRP fell to ~70.5 / 65.2 / 64.3 MW. Thermal: 12 persistent conflict-adjacent clusters, 9 Russia / 3 Iran; summary 512 → 344 clusters (4 spikes); peak FRP ~1,480 → ~768 MW; sharpest z-score 5.15 → 39.09 (Russia-labelled ~281 MW cluster). Disaster slate held at 11 (10 ice, 1 drought). Radiation: one uncorroborated Seattle SPIKE (36 nSv/h vs 29.3, z 3.3) ([[wildfire-detections]], [[thermal-escalations]], [[natural-events]], [[radiation-observations]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls (11-29 vs the 11-26 baseline). Wildfire cap held (top 250 by FRP of 500 rows; totalCount 3,501 → 3,092 → 3,085 → 2,712); capped tally moved off the Gulf to Russia 96 / Other 44 / Saudi Arabia 43 / Iran 29 / Turkey 19 / Iraq 17 / China 2 (from Iran 119 / Iraq 47 / Turkey 44 / Other 19); UAE and Israel/Gaza labels appeared on 11-27/11-28 only; top-3 FRP ~146.8 / 124.6 / 106.5 MW (11-28 peak ~152.5 MW). Thermal payload held 12 persistent conflict-adjacent clusters, now 7 Russia / 3 Iran / 2 Iraq; summary block 573 → 532 → 527 → 512 clusters (10 spike on 11-29); peak cluster ~1,480 MW, sharpest z 5.15 (from 11.34). Disasters fell 16 → 11 (Xavier out 11-28; droughts 4 → 1 and Sea and Lake Ice 11 → 10 on 11-29); radiation one uncorroborated San Francisco SPIKE on 11-28, none otherwise ([[wildfire-detections]], [[thermal-escalations]], [[natural-events]], [[radiation-observations]]).
 - 2026-11-27 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-23 → 2026-11-26 pulls. Wildfire cap held (top 250 by FRP of 500 rows; totalCount 3,779 → 3,183 → 3,471 → 3,501, from 4,153); the feed's region field gained Iraq and Other labels from 11-25, capped tally now Iran 119 / Iraq 47 / Turkey 44 / Other 19 / Saudi Arabia 7 / Russia 5 / China 3 / Syria 2 / Ukraine 2 / North Korea 1 / Qatar 1; top-3 FRP rose to ~102.8 / 102.8 / 100.3 MW. Thermal payload held 12 persistent conflict-adjacent clusters (7 Iran / 5 Iraq) but the summary block widened to 631 then 573 clusters (13 spike) from 11-25 — both reported as published; peak cluster ~1,394 MW, z 11.34. Disasters eased to 16 (Akvan row left, Xavier remains); radiation 0 anomalies on every pull ([[wildfire-detections]], [[thermal-escalations]], [[natural-events]], [[radiation-observations]]).
