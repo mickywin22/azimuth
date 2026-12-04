@@ -3,7 +3,7 @@ title: Benchmark — Facts vs Forecast vs Intelligence
 type: L2-brief
 theme: cross-theme
 week: 2026-W49
-updated: 2026-12-03T04:00:00Z
+updated: 2026-12-04T04:00:00Z
 sources: [crude-oil-inventories, earthquakes, energy-prices, natural-gas-storage-eu]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources; the forecast/intelligence columns quote WorldMonitor as the COMPARED product, not an azimuth channel
@@ -11,7 +11,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 # Benchmark — azimuth vs a forecast vs an intelligence feed
 
-> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-03T07:00:32Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
+> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-04T14:41:54Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
 
 ## EU / global energy supply security
 
@@ -19,23 +19,23 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### azimuth — observed facts (EU gas storage + US crude inventories + Energy prices)
 
-- EU gas storage stands at 3,858 Bcf (-24 Bcf w/w) as of 2026-11-20 — an observed reading ([[natural-gas-storage-eu]])
-- US crude inventories built +1 to 419 Mb (EIA week of 2026-11-20) — an observed reading ([[crude-oil-inventories]])
-- Spot crude as reported: WTI $87.99/bbl (-3.1 w/w), Brent $93.33/bbl (+0.6 w/w) — the observed price tape ([[energy-prices]])
+- EU gas storage stands at 3,834 Bcf (-24 Bcf w/w) as of 2026-11-27 — an observed reading ([[natural-gas-storage-eu]])
+- US crude inventories built +3 to 422 Mb (EIA week of 2026-11-27) — an observed reading ([[crude-oil-inventories]])
+- Spot crude as reported: WTI $82.78/bbl (-5.9 w/w), Brent $95.43/bbl (+2.3 w/w) — the observed price tape ([[energy-prices]])
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **63% probability** over 30d that “Energy repricing risk from Iran security escalation state” — confidence 75%, trend stable.
+> Assigns a **63% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-03T07:00:32Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-04T14:41:54Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 63% probability and 78% state confirmation signal that energy repricing is the dominant transmission path, with 7 urgent critical signals reinforcing the channel, but the 75% confidence level caps decisive action.
+> The 54% pressure and 76% state confirmation signal that energy repricing is structurally tied to Red Sea disruption, with the strongest transmission path running through energy supply shock across 1 edge toward Energy, indicating a concentrated risk channel.
 >
-> Actor lens: Commodity traders: Price whether stress in Iran becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-03T07:00:32Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-04T14:41:54Z*
 
 ### Scorecard
 
@@ -58,22 +58,22 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### azimuth — observed facts (Energy prices + US crude inventories)
 
-- WTI crude as reported: $87.99/bbl (-3.1 w/w) — the observed energy-cost input to inflation, not a forecast of it ([[energy-prices]])
-- US crude stocks +1 (week of 2026-11-20) — the observed physical balance behind the cost line, every figure clickable ([[crude-oil-inventories]])
+- WTI crude as reported: $82.78/bbl (-5.9 w/w) — the observed energy-cost input to inflation, not a forecast of it ([[energy-prices]])
+- US crude stocks +3 (week of 2026-11-27) — the observed physical balance behind the cost line, every figure clickable ([[crude-oil-inventories]])
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **52% probability** over 7d that “Supply chain disruption: Strait of Hormuz” — confidence 25%, trend stable.
+> Assigns a **63% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-03T07:00:32Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-04T14:41:54Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> Strait of Hormuz disruption detected is setting the strategic baseline, and the current 53% probability implies a live but not settled risk path.
+> The 54% pressure and 76% state confirmation signal that energy repricing is structurally tied to Red Sea disruption, with the strongest transmission path running through energy supply shock across 1 edge toward Energy, indicating a concentrated risk channel.
 >
-> Actor lens: Shipping operators: Keep critical flows through Strait of Hormuz functioning over the 7d. Adjust routing and contingency plans around Strait of Hormuz.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-03T07:00:32Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-04T14:41:54Z*
 
 ### Scorecard
 
@@ -285,3 +285,4 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - 2026-11-30 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-11-30 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-02 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-02 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-03 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-03 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
+- 2026-12-04 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-04 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
