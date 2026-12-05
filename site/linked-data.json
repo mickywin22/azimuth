@@ -4,8 +4,8 @@
   "ontology_iri": "https://mickywin22.github.io/azimuth/ontology",
   "data_base": "https://mickywin22.github.io/azimuth/data/",
   "counts": {
-    "subjects": 3525,
-    "data_triples": 28261,
+    "subjects": 3547,
+    "data_triples": 28437,
     "schema_triples": 75,
     "classes": 3,
     "properties": 10,
@@ -18,7 +18,7 @@
       "class": "L1-source",
       "label": "L1 source note",
       "comment": "A dated, raw open-data source note \u2014 Layer 1 (raw source Claude reads, never edits).",
-      "subjects": 3508,
+      "subjects": 3530,
       "concepts": 24
     },
     {
@@ -147,7 +147,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-04T04:00:00Z",
+          "value": "2026-12-05T04:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -1364,8 +1364,8 @@
       "id": "key:climate-anomalies",
       "class": "L1-source",
       "label": "climate-anomalies",
-      "path": "01 Sources/2026-12-04/climate-anomalies.md",
-      "page": "sources/2026-12-04/climate-anomalies.html",
+      "path": "01 Sources/2026-12-05/climate-anomalies.md",
+      "page": "sources/2026-12-05/climate-anomalies.html",
       "facts": [
         {
           "pred": "source",
@@ -1388,7 +1388,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1405,9 +1405,9 @@
         }
       ],
       "series": {
-        "instances": 158,
+        "instances": 159,
         "first": "2026-06-24",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1432,8 +1432,8 @@
       "id": "key:co2-monitoring",
       "class": "L1-source",
       "label": "co2-monitoring",
-      "path": "01 Sources/2026-12-04/co2-monitoring.md",
-      "page": "sources/2026-12-04/co2-monitoring.html",
+      "path": "01 Sources/2026-12-05/co2-monitoring.md",
+      "page": "sources/2026-12-05/co2-monitoring.html",
       "facts": [
         {
           "pred": "source",
@@ -1456,7 +1456,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1473,9 +1473,9 @@
         }
       ],
       "series": {
-        "instances": 158,
+        "instances": 159,
         "first": "2026-06-24",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1508,8 +1508,8 @@
       "id": "key:conflict-events-ucdp",
       "class": "L1-source",
       "label": "conflict-events-ucdp",
-      "path": "01 Sources/2026-12-04/conflict-events-ucdp.md",
-      "page": "sources/2026-12-04/conflict-events-ucdp.html",
+      "path": "01 Sources/2026-12-05/conflict-events-ucdp.md",
+      "page": "sources/2026-12-05/conflict-events-ucdp.html",
       "facts": [
         {
           "pred": "source",
@@ -1532,7 +1532,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1549,9 +1549,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1584,8 +1584,8 @@
       "id": "key:crude-oil-inventories",
       "class": "L1-source",
       "label": "crude-oil-inventories",
-      "path": "01 Sources/2026-12-04/crude-oil-inventories.md",
-      "page": "sources/2026-12-04/crude-oil-inventories.html",
+      "path": "01 Sources/2026-12-05/crude-oil-inventories.md",
+      "page": "sources/2026-12-05/crude-oil-inventories.html",
       "facts": [
         {
           "pred": "source",
@@ -1608,7 +1608,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1625,9 +1625,9 @@
         }
       ],
       "series": {
-        "instances": 162,
+        "instances": 163,
         "first": "2026-06-15",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1668,8 +1668,8 @@
       "id": "key:crypto-quotes",
       "class": "L1-source",
       "label": "crypto-quotes",
-      "path": "01 Sources/2026-12-04/crypto-quotes.md",
-      "page": "sources/2026-12-04/crypto-quotes.html",
+      "path": "01 Sources/2026-12-05/crypto-quotes.md",
+      "page": "sources/2026-12-05/crypto-quotes.html",
       "facts": [
         {
           "pred": "source",
@@ -1692,7 +1692,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1709,9 +1709,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1744,8 +1744,8 @@
       "id": "key:cyber-threats",
       "class": "L1-source",
       "label": "cyber-threats",
-      "path": "01 Sources/2026-12-04/cyber-threats.md",
-      "page": "sources/2026-12-04/cyber-threats.html",
+      "path": "01 Sources/2026-12-05/cyber-threats.md",
+      "page": "sources/2026-12-05/cyber-threats.html",
       "facts": [
         {
           "pred": "source",
@@ -1768,7 +1768,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1785,9 +1785,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1812,8 +1812,8 @@
       "id": "key:disease-outbreaks",
       "class": "L1-source",
       "label": "disease-outbreaks",
-      "path": "01 Sources/2026-12-04/disease-outbreaks.md",
-      "page": "sources/2026-12-04/disease-outbreaks.html",
+      "path": "01 Sources/2026-12-05/disease-outbreaks.md",
+      "page": "sources/2026-12-05/disease-outbreaks.html",
       "facts": [
         {
           "pred": "source",
@@ -1836,7 +1836,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1853,9 +1853,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1888,8 +1888,8 @@
       "id": "key:displacement-flows",
       "class": "L1-source",
       "label": "displacement-flows",
-      "path": "01 Sources/2026-12-04/displacement-flows.md",
-      "page": "sources/2026-12-04/displacement-flows.html",
+      "path": "01 Sources/2026-12-05/displacement-flows.md",
+      "page": "sources/2026-12-05/displacement-flows.html",
       "facts": [
         {
           "pred": "source",
@@ -1912,7 +1912,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -1929,9 +1929,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -1964,8 +1964,8 @@
       "id": "key:earthquakes",
       "class": "L1-source",
       "label": "earthquakes",
-      "path": "01 Sources/2026-12-04/earthquakes.md",
-      "page": "sources/2026-12-04/earthquakes.html",
+      "path": "01 Sources/2026-12-05/earthquakes.md",
+      "page": "sources/2026-12-05/earthquakes.html",
       "facts": [
         {
           "pred": "source",
@@ -1988,7 +1988,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2005,9 +2005,9 @@
         }
       ],
       "series": {
-        "instances": 161,
+        "instances": 162,
         "first": "2026-06-16",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2048,8 +2048,8 @@
       "id": "key:energy-prices",
       "class": "L1-source",
       "label": "energy-prices",
-      "path": "01 Sources/2026-12-04/energy-prices.md",
-      "page": "sources/2026-12-04/energy-prices.html",
+      "path": "01 Sources/2026-12-05/energy-prices.md",
+      "page": "sources/2026-12-05/energy-prices.html",
       "facts": [
         {
           "pred": "source",
@@ -2072,7 +2072,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2089,9 +2089,9 @@
         }
       ],
       "series": {
-        "instances": 162,
+        "instances": 163,
         "first": "2026-06-15",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2132,8 +2132,8 @@
       "id": "key:fuel-prices",
       "class": "L1-source",
       "label": "fuel-prices",
-      "path": "01 Sources/2026-12-04/fuel-prices.md",
-      "page": "sources/2026-12-04/fuel-prices.html",
+      "path": "01 Sources/2026-12-05/fuel-prices.md",
+      "page": "sources/2026-12-05/fuel-prices.html",
       "facts": [
         {
           "pred": "source",
@@ -2156,7 +2156,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2173,9 +2173,9 @@
         }
       ],
       "series": {
-        "instances": 162,
+        "instances": 163,
         "first": "2026-06-15",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2208,8 +2208,8 @@
       "id": "key:internet-outages",
       "class": "L1-source",
       "label": "internet-outages",
-      "path": "01 Sources/2026-12-04/internet-outages.md",
-      "page": "sources/2026-12-04/internet-outages.html",
+      "path": "01 Sources/2026-12-05/internet-outages.md",
+      "page": "sources/2026-12-05/internet-outages.html",
       "facts": [
         {
           "pred": "source",
@@ -2232,7 +2232,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2249,9 +2249,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2276,8 +2276,8 @@
       "id": "key:natural-events",
       "class": "L1-source",
       "label": "natural-events",
-      "path": "01 Sources/2026-12-04/natural-events.md",
-      "page": "sources/2026-12-04/natural-events.html",
+      "path": "01 Sources/2026-12-05/natural-events.md",
+      "page": "sources/2026-12-05/natural-events.html",
       "facts": [
         {
           "pred": "source",
@@ -2300,7 +2300,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2317,9 +2317,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2352,8 +2352,8 @@
       "id": "key:natural-gas-storage-eu",
       "class": "L1-source",
       "label": "natural-gas-storage-eu",
-      "path": "01 Sources/2026-12-04/natural-gas-storage-eu.md",
-      "page": "sources/2026-12-04/natural-gas-storage-eu.html",
+      "path": "01 Sources/2026-12-05/natural-gas-storage-eu.md",
+      "page": "sources/2026-12-05/natural-gas-storage-eu.html",
       "facts": [
         {
           "pred": "source",
@@ -2376,7 +2376,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2393,9 +2393,9 @@
         }
       ],
       "series": {
-        "instances": 162,
+        "instances": 163,
         "first": "2026-06-15",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2436,8 +2436,8 @@
       "id": "key:orbital-satellites",
       "class": "L1-source",
       "label": "orbital-satellites",
-      "path": "01 Sources/2026-12-04/orbital-satellites.md",
-      "page": "sources/2026-12-04/orbital-satellites.html",
+      "path": "01 Sources/2026-12-05/orbital-satellites.md",
+      "page": "sources/2026-12-05/orbital-satellites.html",
       "facts": [
         {
           "pred": "source",
@@ -2460,7 +2460,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2477,9 +2477,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2504,8 +2504,8 @@
       "id": "key:prediction-markets",
       "class": "L1-source",
       "label": "prediction-markets",
-      "path": "01 Sources/2026-12-04/prediction-markets.md",
-      "page": "sources/2026-12-04/prediction-markets.html",
+      "path": "01 Sources/2026-12-05/prediction-markets.md",
+      "page": "sources/2026-12-05/prediction-markets.html",
       "facts": [
         {
           "pred": "source",
@@ -2528,7 +2528,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2545,9 +2545,9 @@
         }
       ],
       "series": {
-        "instances": 160,
+        "instances": 161,
         "first": "2026-06-18",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2572,8 +2572,8 @@
       "id": "key:radiation-observations",
       "class": "L1-source",
       "label": "radiation-observations",
-      "path": "01 Sources/2026-12-04/radiation-observations.md",
-      "page": "sources/2026-12-04/radiation-observations.html",
+      "path": "01 Sources/2026-12-05/radiation-observations.md",
+      "page": "sources/2026-12-05/radiation-observations.html",
       "facts": [
         {
           "pred": "source",
@@ -2596,7 +2596,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2613,9 +2613,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2648,8 +2648,8 @@
       "id": "key:sea-ice-extent",
       "class": "L1-source",
       "label": "sea-ice-extent",
-      "path": "01 Sources/2026-12-04/sea-ice-extent.md",
-      "page": "sources/2026-12-04/sea-ice-extent.html",
+      "path": "01 Sources/2026-12-05/sea-ice-extent.md",
+      "page": "sources/2026-12-05/sea-ice-extent.html",
       "facts": [
         {
           "pred": "source",
@@ -2672,7 +2672,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2689,9 +2689,9 @@
         }
       ],
       "series": {
-        "instances": 158,
+        "instances": 159,
         "first": "2026-06-24",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2716,8 +2716,8 @@
       "id": "key:thermal-escalations",
       "class": "L1-source",
       "label": "thermal-escalations",
-      "path": "01 Sources/2026-12-04/thermal-escalations.md",
-      "page": "sources/2026-12-04/thermal-escalations.html",
+      "path": "01 Sources/2026-12-05/thermal-escalations.md",
+      "page": "sources/2026-12-05/thermal-escalations.html",
       "facts": [
         {
           "pred": "source",
@@ -2740,7 +2740,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2757,9 +2757,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2792,8 +2792,8 @@
       "id": "key:wildfire-detections",
       "class": "L1-source",
       "label": "wildfire-detections",
-      "path": "01 Sources/2026-12-04/wildfire-detections.md",
-      "page": "sources/2026-12-04/wildfire-detections.html",
+      "path": "01 Sources/2026-12-05/wildfire-detections.md",
+      "page": "sources/2026-12-05/wildfire-detections.html",
       "facts": [
         {
           "pred": "source",
@@ -2816,7 +2816,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2833,9 +2833,9 @@
         }
       ],
       "series": {
-        "instances": 157,
+        "instances": 158,
         "first": "2026-06-25",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -2868,8 +2868,8 @@
       "id": "key:world-bank-cpi",
       "class": "L1-source",
       "label": "world-bank-cpi",
-      "path": "01 Sources/2026-12-04/world-bank-cpi.md",
-      "page": "sources/2026-12-04/world-bank-cpi.html",
+      "path": "01 Sources/2026-12-05/world-bank-cpi.md",
+      "page": "sources/2026-12-05/world-bank-cpi.html",
       "facts": [
         {
           "pred": "source",
@@ -2892,7 +2892,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -2909,9 +2909,9 @@
         }
       ],
       "series": {
-        "instances": 101,
+        "instances": 102,
         "first": "2026-08-14",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
@@ -3080,8 +3080,8 @@
       "id": "key:world-bank-unemployment",
       "class": "L1-source",
       "label": "world-bank-unemployment",
-      "path": "01 Sources/2026-12-04/world-bank-unemployment.md",
-      "page": "sources/2026-12-04/world-bank-unemployment.html",
+      "path": "01 Sources/2026-12-05/world-bank-unemployment.md",
+      "page": "sources/2026-12-05/world-bank-unemployment.html",
       "facts": [
         {
           "pred": "source",
@@ -3104,7 +3104,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-04T14:41:44Z",
+          "value": "2026-12-05T15:30:03Z",
           "datatype": "dateTime"
         },
         {
@@ -3121,9 +3121,9 @@
         }
       ],
       "series": {
-        "instances": 102,
+        "instances": 103,
         "first": "2026-08-14",
-        "last": "2026-12-04"
+        "last": "2026-12-05"
       },
       "edges": [
         {
