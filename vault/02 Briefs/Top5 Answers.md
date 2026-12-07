@@ -3,7 +3,7 @@ title: Top5 Answers
 type: L2-brief
 theme: cross-theme
 week: 2026-W49
-updated: 2026-12-03T04:00:00Z
+updated: 2026-12-06T04:00:00Z
 sources: [co2-monitoring, conflict-events-ucdp, crude-oil-inventories, crypto-quotes, disease-outbreaks, displacement-flows, earthquakes, energy-prices, fuel-prices, natural-events, natural-gas-storage-eu, radiation-observations, thermal-escalations, wildfire-detections, world-bank-cpi, world-bank-gdp, world-bank-unemployment]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -18,23 +18,23 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > **Channels:** EU gas storage + US crude inventories + Energy prices · **Serves:** Energy / policy desk — a one-glance supply-health read across the physical balances and the price tape.
 
 - **Verdict — the data leans fragile, not well-supplied.** Storage is drawing down — the physical buffer Europe leans on is shrinking, not filling, only partly offset by a US crude build; that is the fragile side of the read; azimuth states what the feeds show, not a safety call ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]])
-- **EU gas storage is building** — 3,858 Bcf as of 2026-11-20, -24 Bcf week-on-week ([[natural-gas-storage-eu]])
-- **US crude inventories built** +1 (EIA week of 2026-11-20) to 419 — the 3rd straight weekly build, adding to the physical buffer ([[crude-oil-inventories]])
-- **Spot crude eased** this week — WTI $87.99/bbl (-3.1), Brent $93.33/bbl (+0.6) on the reported week-on-week change, so the price tape is not signalling scarcity ([[energy-prices]])
+- **EU gas storage is building** — 3,834 Bcf as of 2026-11-27, -24 Bcf week-on-week, extending the injection run to 2 straight weeks ([[natural-gas-storage-eu]])
+- **US crude inventories built** +3 (EIA week of 2026-11-27) to 422 — the 4th straight weekly build, adding to the physical buffer ([[crude-oil-inventories]])
+- **Spot crude eased** this week — WTI $82.78/bbl (-5.9), Brent $95.43/bbl (+2.3) on the reported week-on-week change, so the price tape is not signalling scarcity ([[energy-prices]])
 
 ## Q2 — Did supply or demand move energy prices this week?
 
 > **Channels:** US crude inventories + Energy prices · **Serves:** Economist / market analyst — separating a supply story from a demand story without a paywalled terminal.
 
 - **Verdict — supply drove the tape.** A build and a lower price line up: a coherent supply-loosening week ([[crude-oil-inventories]], [[energy-prices]])
-- **Supply side:** US crude stocks loosened — +1 week of 2026-11-20. A build normally argues for SOFTER prices ([[crude-oil-inventories]])
-- **Price side:** WTI $87.99/bbl fell (-3.1 reported w/w) — the actual tape, against what the inventory build implied ([[energy-prices]])
+- **Supply side:** US crude stocks loosened — +3 week of 2026-11-27. A build normally argues for SOFTER prices ([[crude-oil-inventories]])
+- **Price side:** WTI $82.78/bbl fell (-5.9 reported w/w) — the actual tape, against what the inventory build implied ([[energy-prices]])
 
 ## Q3 — Did any major earthquake this week put energy infrastructure or population centres at risk?
 
 > **Channels:** Geophysical + Energy supply · **Serves:** Risk & humanitarian desk — a fast, non-alarmist read of whether a seismic week actually touched the energy map.
 
-- **Largest recorded event:** M7.4 295 km ESE of Attu Station, Alaska — one of 55 events at or above M5 USGS logged this week ([[earthquakes]])
+- **Largest recorded event:** M7.4 295 km ESE of Attu Station, Alaska — one of 45 events at or above M5 USGS logged this week ([[earthquakes]])
 - **No observed reach into energy infrastructure.** The week's quakes cluster away from the physical energy-supply core (US crude inventories, EU gas storage) and from the fuel-reporting countries — the data shows seismicity and the energy balances did not intersect this week ([[earthquakes]], [[crude-oil-inventories]])
 - azimuth reports what USGS RECORDED, never what may happen next — a sourced 'no significant overlap' is the honest, efficient answer when that is what the week's data shows ([[earthquakes]])
 
@@ -42,16 +42,16 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 > **Channels:** Energy + Climate signals · **Serves:** Journalist / newsroom editor — the lede plus its connective tissue, ranked by a transparent rule, not vibes.
 
-- **Biggest move: WTI Crude Oil, -3.4% week-on-week** — the largest swing across the quantitative energy series this week ([[energy-prices]])
+- **Biggest move: WTI Crude Oil, -6.7% week-on-week** — the largest swing across the quantitative energy series this week ([[energy-prices]])
 - **What it connects to:** the move sits inside the inventories-vs-price loop — US crude stocks built while spot prices eased, so the headline swing reflects supply-side repricing rippling from the spot tape into the physical balances and on to pump prices ([[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]])
-- **The slow-moving record:** atmospheric CO2 stands at 431.02 ppm (Mauna Loa, 2.84 ppm/yr) — not a weekly 'shift' but the baseline every energy story is told against; the demonstrator flags it as a different time-scale, not the week's headline ([[co2-monitoring]])
+- **The slow-moving record:** atmospheric CO2 stands at 430.63 ppm (Mauna Loa, 2.84 ppm/yr) — not a weekly 'shift' but the baseline every energy story is told against; the demonstrator flags it as a different time-scale, not the week's headline ([[co2-monitoring]])
 
 ## Q5 — Show me everything that connects a given region or commodity across the data.
 
 > **Channels:** Energy supply + Geophysical + Climate signals · **Serves:** Researcher / analyst — the cross-channel graph for one subject, every edge clickable to its L1 note.
 
-- **Commodity spine — crude oil ties three feeds together:** the physical balance (+1 EIA stocks, 2026-11-20); the spot price (WTI $87.99/bbl); the pump (downstream fuel-price panel). One commodity, traced from the ground to the pump across separate L1 feeds ([[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]])
-- **Papua New Guinea** surfaces under 4 channels this week (conflict-watch + Energy supply + Geophysical + humanitarian) — a co-occurrence in the open data, reported as a link, not a cause ([[conflict-events-ucdp]], [[crude-oil-inventories]], [[displacement-flows]], [[earthquakes]], [[energy-prices]], [[fuel-prices]], [[natural-gas-storage-eu]])
+- **Commodity spine — crude oil ties three feeds together:** the physical balance (+3 EIA stocks, 2026-11-27); the spot price (WTI $82.78/bbl); the pump (downstream fuel-price panel). One commodity, traced from the ground to the pump across separate L1 feeds ([[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]])
+- **Papua New Guinea** surfaces under 3 channels this week (conflict-watch + Energy supply + humanitarian) — a co-occurrence in the open data, reported as a link, not a cause ([[conflict-events-ucdp]], [[crude-oil-inventories]], [[displacement-flows]], [[energy-prices]], [[fuel-prices]], [[natural-gas-storage-eu]])
 - **United Kingdom** surfaces under 4 channels this week (Energy supply + humanitarian + macro-markets + public-health) — a co-occurrence in the open data, reported as a link, not a cause ([[crude-oil-inventories]], [[crypto-quotes]], [[disease-outbreaks]], [[displacement-flows]], [[energy-prices]], [[fuel-prices]], [[natural-gas-storage-eu]], [[world-bank-cpi]], [[world-bank-gdp]], [[world-bank-unemployment]])
 - **United States** surfaces under 6 channels this week (conflict-watch + Energy supply + environmental-hazards + humanitarian + macro-markets + public-health) — a co-occurrence in the open data, reported as a link, not a cause ([[conflict-events-ucdp]], [[crude-oil-inventories]], [[crypto-quotes]], [[disease-outbreaks]], [[displacement-flows]], [[energy-prices]], [[fuel-prices]], [[natural-events]], [[natural-gas-storage-eu]], [[radiation-observations]], [[thermal-escalations]], [[wildfire-detections]], [[world-bank-cpi]], [[world-bank-gdp]], [[world-bank-unemployment]])
 - **Netherlands** surfaces under 2 channels this week (Energy supply + humanitarian) — a co-occurrence in the open data, reported as a link, not a cause ([[crude-oil-inventories]], [[displacement-flows]], [[energy-prices]], [[fuel-prices]], [[natural-gas-storage-eu]])
@@ -106,3 +106,4 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - 2026-11-29 — regenerated TOP5 demonstrator answers from the 2026-11-29 live bundle (2026-W48); 5 cross-channel answers, every claim L1-sourced.
 - 2026-11-30 — regenerated TOP5 demonstrator answers from the 2026-11-30 live bundle (2026-W49); 5 cross-channel answers, every claim L1-sourced.
 - 2026-12-03 — regenerated TOP5 demonstrator answers from the 2026-12-03 live bundle (2026-W49); 5 cross-channel answers, every claim L1-sourced.
+- 2026-12-06 — regenerated TOP5 demonstrator answers from the 2026-12-06 live bundle (2026-W49); 5 cross-channel answers, every claim L1-sourced.
