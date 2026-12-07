@@ -3,7 +3,7 @@ title: Conflict Watch Weekly
 type: L2-brief
 theme: conflict-watch
 week: 2026-W49
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-06T00:00:00Z
 sources: [conflict-events-ucdp]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,7 +16,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > events** — who, where, when, and the source's own fatality estimate — and never assigns
 > blame, takes a side, or predicts escalation: an event record is an observed fact, an opinion
 > about it is not surfaced (the editorial line). Every claim links to the L1 note it rests on.
-> Last pull: **2026-12-03**. The catalogue **held flat** across the 2026-11-23 → 2026-12-03 pulls, ten in a row (the 12-02 and 12-03 pulls added two more; there is no 2026-12-01 pull, ingest skipped that day): all ten match
+> Last pull: **2026-12-06**. The catalogue **held flat** across the 2026-11-23 → 2026-12-06 pulls, thirteen in a row (the 12-04, 12-05 and 12-06 pulls added three more to the ten read on 12-03; there is no 2026-12-01 pull, ingest skipped that day): all thirteen match
 > the catalogue that **rolled forward** on the **2026-11-21** pull row for row (same 2,918 events, same
 > `candidateVersion` 26.0.10). As of that roll the count rose to **2,918 events** (from 2,514) and
 > the published window advanced to **2025-12-22 → 2026-11-06** (from → 2026-10-04): the **September 2026
@@ -31,7 +31,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 - The channel is the **UCDP** (Uppsala Conflict Data Program) georeferenced event feed — a
   research-grade dataset published with a verification lag, not a breaking-news wire. The catalogue
-  rolled forward on 2026-11-21 and on the 12-03 pull still reads **2,918 events**, published window
+  rolled forward on 2026-11-21 and on the 12-06 pull still reads **2,918 events**, published window
   **2025-12-22 → 2026-11-06**, summed best-estimate fatalities **15,246**. The brief describes the
   most recent *published* conflict record, and says so; the newest rows describe October 2026 — a month that
   ended three weeks before the 11-21 roll and four before the 11-30 pull, which is the normal rhythm of a verification-lagged feed
@@ -41,7 +41,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
   country tallies below compare an October catalogue with a September one; they are not a running total
   ([[conflict-events-ucdp]]).
 - **Per-row location fields.** Each event carries `locationName` (a place label, e.g. "Pokrovsk
-  direction") and `hasPreciseLocation` (true/false). On the 12-03 pull **1,478 of 2,918** rows are flagged
+  direction") and `hasPreciseLocation` (true/false). On the 12-06 pull **1,478 of 2,918** rows are flagged
   precise and 1,440 are not — the largest record (id 648947) is labelled "Ukraine" with
   `hasPreciseLocation: false`, i.e. a country-level placement ([[conflict-events-ucdp]]).
 - The feed's **`candidateVersion` field moved to 26.0.10** on the 11-21 pull, after holding at 26.0.9 since
@@ -50,8 +50,8 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ## This window at a glance
 
-- **2026-12-03 pull: 2,918 events over 2025-12-22 → 2026-11-06**, unchanged on all ten pulls since
-  2026-11-23 (11-30 reading: the same 2,918 and 15,246; 12-02 and 12-03 identical to it); the window last rolled forward a month on the 11-21 pull ([[conflict-events-ucdp]]).
+- **2026-12-06 pull: 2,918 events over 2025-12-22 → 2026-11-06**, unchanged on all thirteen pulls since
+  2026-11-23 (12-03 reading: the same 2,918 and 15,246; 12-04, 12-05 and 12-06 identical to it); the window last rolled forward a month on the 11-21 pull ([[conflict-events-ucdp]]).
 - The 2,918 recorded events carry a summed best-estimate of **15,246 fatalities** (UCDP's `deathsBest`
   field — the source's own estimate, reported as published), from 16,261. The largest single record is the
   Government of Russia (Soviet Union) vs Government of Ukraine state-based dyad for October (id 648947,
@@ -66,9 +66,9 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - The violence-type split moved to **1,806 state-based / 791 non-state / 321 one-sided** of the 2,918
   events (from 1,573 / 651 / 290) ([[conflict-events-ucdp]]).
 
-## Move since prior reading (2026-11-30 → 2026-12-03)
+## Move since prior reading (2026-12-03 → 2026-12-06)
 
-- **No change.** The 12-02 and 12-03 pulls (like the 11-23 → 11-30 pulls before them; no 12-01 pull exists, ingest skipped that day) carry the identical catalogue — 2,918 events,
+- **No change.** The 12-04, 12-05 and 12-06 pulls (like the 11-23 → 12-03 pulls before them; no 12-01 pull exists, ingest skipped that day; all three days are present) carry the identical catalogue — 2,918 events,
   window 2025-12-22 → 2026-11-06, summed deathsBest 15,246, `candidateVersion` 26.0.10 — so every count,
   country tally and largest record below stands as of the 11-21 roll. A flat run between monthly rolls is the
   feed's normal rhythm ([[conflict-events-ucdp]]).
@@ -92,14 +92,15 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 ## Reading the window
 
 - Read as a record, not a forecast: the catalogue now shows UCDP's published October 2026 month next to its
-  carried December 2025 tranche. The roll arrived thirty-one days after the previous one and has held for eleven
-  further pulls (through 12-03); azimuth draws no inference about when the next lands. Roughly half the rows (1,440 of 2,918) are placed at a coarser
+  carried December 2025 tranche. The roll arrived thirty-one days after the previous one and has held for fourteen
+  further pulls (through 12-06); azimuth draws no inference about when the next lands. Roughly half the rows (1,440 of 2,918) are placed at a coarser
   than exact location. The catalogue's weight stays concentrated in Ukraine (450 events, 6,656 summed
   deathsBest), while Yemen's (North Yemen) summed estimate roughly halved month on month and Nigeria and
   Sudan rose. azimuth reports the recorded events, the parties as UCDP names them, and the source's own
   fatality estimates — and stops there ([[conflict-events-ucdp]]).
 
 ## Changelog
+- 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls — a flat hold, all three present. Each carries the 12-03 catalogue row for row (2,918 events, window 2025-12-22 → 2026-11-06, summed deathsBest 15,246, candidateVersion 26.0.10, 1,478 rows precise, split 1,806 / 791 / 321, Ukraine 450 events and 6,656 deathsBest, largest id 648947 at 5,640); only retrieval timestamps differ. Updated the last-pull date, hold count (thirteen pulls since 11-23) and move window ([[conflict-events-ucdp]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls — a flat hold; no 12-01 pull exists (ingest skipped that day). Both carry the 11-30 catalogue row for row (2,918 events, window 2025-12-22 → 2026-11-06, summed deathsBest 15,246, candidateVersion 26.0.10, 1,478 rows precise, split 1,806 / 791 / 321, Ukraine 450 events and 6,656 deathsBest, largest id 648947 at 5,640); only retrieval timestamps differ. Updated the last-pull date, hold count (ten pulls since 11-23) and move window ([[conflict-events-ucdp]]).
 - 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull — a flat hold. It carries the 2026-11-21 roll catalogue row for row against the 11-29 reading (2,918 events, window 2025-12-22 → 2026-11-06, summed deathsBest 15,246, candidateVersion 26.0.10, 1,478 rows precise); only the retrieval timestamp differs. Updated the last-pull date, hold count (eight pulls since 11-23) and move window; every tally stands as of the 11-21 roll ([[conflict-events-ucdp]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls — a flat hold. All three carry the 2026-11-21 roll catalogue row for row against the 11-26 reading (2,918 events, window 2025-12-22 → 2026-11-06, summed deathsBest 15,246, candidateVersion 26.0.10, 1,478 rows precise); only the retrieval timestamps differ. Updated the last-pull date, hold count and move window; every tally stands as of the 11-21 roll ([[conflict-events-ucdp]]).
