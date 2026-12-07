@@ -3,7 +3,7 @@ title: Orbital Watch Weekly
 type: L2-brief
 theme: orbital-watch
 week: 2026-W49
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-06T00:00:00Z
 sources: [orbital-satellites]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,52 +16,51 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > element sets** — a satellite's TLE-derived position, altitude, inclination and velocity are
 > observed public data (CelesTrak, from US Space Command releases) — and never speculates on
 > a satellite's mission or intent beyond the catalogue's own type label. Every claim links to
-> the L1 note it rests on. (Last pull: 2026-12-03 ingest — the tracked catalogue **rose from 98 to 115 objects**, the first change
-> in count since the roster settled at 98 in September: **+17 added, 0 removed**, all 17 attributed to the
-> **US** and all labelled **military** by the catalogue, so the US count moves 38 → 55 and the military
-> band 34 → 51 while China 30 / EU 19 / IN 7 / TR 3 / KR 1 and optical 47 / SAR 17 are untouched. The 12-02
-> pull sat at 98 objects, flat against 11-30 (the twenty-first straight flat cycle); there is **no
-> 2026-12-01 pull** — ingest skipped that day. Reported as observed counts and labels only, with no reading of
-> why the entries appeared [[orbital-satellites]].)
+> the L1 note it rests on. (Last pull: 2026-12-06 ingest — the tracked catalogue **held at 115 objects on all
+> three new pulls (12-04, 12-05, 12-06)**, flat against the 12-03 reading where it rose from 98 to 115: **0 added,
+> 0 removed** on each day, object ids identical to 12-03, US 55 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and
+> military 51 / optical 47 / SAR 17 unchanged. Only the TLE epochs advanced; **USA 271 held its ≈ 330.47 element
+> set (≈ 26 November) as the lagging floor on every pull**. Reported as observed counts and labels only, with no
+> reading of why the entries appeared or stayed [[orbital-satellites]].)
 
 ## This week at a glance
 
-- The CelesTrak channel tracks **115 catalogued satellites** in the 12-03 pull, **up 17** from the 98 in the
-  12-02 and 11-30 pulls; 17 new object ids (e.g. USA 271, USA 324, USA 325, USA 115, USA 176), 0 removed, and
-  the original 98 ids all remain. 12-02 itself was flat at 98 with identical ids to 11-30. The 12-01 pull does
-  not exist (no ingest that day) ([[orbital-satellites]]).
-- By operator country the 12-03 pull records: **the US at 55 objects** (38 → 55, +17), still ahead of
-  **China (30)** and the **EU (19)**, with India (7), Turkey (3) and South Korea (1) unchanged. The 12-02 and
-  11-30 pulls carried the 38 / 30 / 19 / 7 / 3 / 1 split; the catalogue's own attribution field, as published
+- The CelesTrak channel tracks **115 catalogued satellites** in the 12-04, 12-05 and 12-06 pulls, **unchanged**
+  from the 115 recorded on 12-03 (itself +17 on the 98 of 12-02); no object was added or removed on any of the
+  three days and the id set is identical to 12-03, so the 12-03 expansion has now held for four consecutive pulls
   ([[orbital-satellites]]).
-- By the catalogue's type label the 12-03 pull records **47 optical-imaging** objects (unchanged), **51
-  military** (34 → 51, +17) and **17 SAR** (unchanged); the feed's classification, not azimuth's
+- By operator country the 12-06 pull records: **the US at 55 objects**, ahead of **China (30)** and the **EU
+  (19)**, with India (7), Turkey (3) and South Korea (1); the split is identical on 12-04 and 12-05 and equals
+  the 12-03 reading, the catalogue's own attribution field, as published ([[orbital-satellites]]).
+- By the catalogue's type label the 12-06 pull records **51 military**, **47 optical-imaging** and **17 SAR**,
+  identical on all three new days and on 12-03; the feed's classification, not azimuth's
   ([[orbital-satellites]]).
-- Element-set epochs (day-of-year, 2026): the 11-30 band ran ≈ 332.7–334.6 (≈ 28–30 November); the 12-02 band
-  ≈ 333.3–335.7 (SKYSAT-C1 earliest, PLEIADES NEO 4 freshest); on 12-03 the 98 original objects span ≈
-  336.2–337.0 (≈ 2–3 December; GAOFEN-12 01 earliest, GAOFEN-9 01 freshest), while the 17 added objects carry
-  epochs from ≈ 330.5 (USA 271, ≈ 26 November) to ≈ 336.9 ([[orbital-satellites]]).
+- Element-set epochs (day-of-year, 2026): the newest element set was ≈ 338.33 on 12-04 (CARTOSAT-2B), ≈ 339.34
+  on 12-05 (SAR-LUPE 2) and ≈ 340.38 on 12-06 (CARTOSAT-2F), from ≈ 337.01 (GAOFEN-9 01) on 12-03. The oldest
+  element set is USA 271 at ≈ 330.47 (≈ 26 November) on every pull since 12-03, with USA 325 (≈ 334.45) and
+  USA 324 (≈ 334.46) next oldest each day; the third-oldest on 12-06 is PRAETORIAN SDA_613 at ≈ 337.74
+  ([[orbital-satellites]]).
 
 ## Reading the week
 
-- The 12-02 pull is an **honest flat cycle** (the twenty-first): 98 objects, US 38 / CN 30 / EU 19 /
-  IN 7 / TR 3 / KR 1, optical 47 / military 34 / SAR 17, identical object ids to 11-30; only the TLE epochs
-  advanced. Because no 12-01 pull exists, the 11-30 → 12-02 comparison spans two calendar days
+- The 12-04, 12-05 and 12-06 pulls are **honest flat cycles after the 12-03 step**: 115 objects, US 55 / CN 30 /
+  EU 19 / IN 7 / TR 3 / KR 1, military 51 / optical 47 / SAR 17, with no id added or dropped against 12-03. The
+  17 USA-series additions that appeared on 12-03 (for example USA 271, USA 324, USA 325) are still present;
+  the feed does not say whether they reflect an upstream catalogue expansion, and azimuth infers no launch,
+  reclassification, mission or intent ([[orbital-satellites]]).
+- With the composition unchanged, **the US lead stays at 55 objects** against China (30) and the EU (19), and the
+  military label (51) remains the largest type band, ahead of optical (47). These are observed catalogue
+  composition counts, not a capability or intent comparison between operators ([[orbital-satellites]]).
+- Epochs show the roster being refreshed unevenly: most element sets advance by roughly a day per pull, but
+  USA 271 carries the same ≈ 330.47 set on all four pulls from 12-03 to 12-06 (a multi-day lagging floor of
+  about 10 days against the 12-06 newest set), and SENTINEL-6B held ≈ 337.90 on both 12-04 and 12-05 before
+  moving to ≈ 339.85 on 12-06. The data records the staleness only and gives no reason for it
   ([[orbital-satellites]]).
-- The 12-03 pull **breaks the flat run**: the catalogue grew 98 → 115 with 17 additions, every one
-  attributed to the US and labelled military by the feed, with names in the USA-numbered series (for example
-  USA 115 and USA 157 with their MILSTAR designations in the catalogue's own name field, USA 176 with DSP 22).
-  Nothing was removed and no other country or type band moved. azimuth records that the entries are present
-  and does not infer a launch, a reclassification or any mission or intent; whether the additions reflect a
-  catalogue expansion upstream is not stated by the feed ([[orbital-satellites]]).
-- With the larger US count, **the US lead widens to 55 objects** against China (30) and the EU (19), and the
-  military band (51) now exceeds the optical band (47) as the largest type label, where optical had been the
-  largest at 47 against military 34. These are observed catalogue composition counts, not a capability or
-  intent comparison between operators ([[orbital-satellites]]).
-- All 98 original objects carry refreshed element sets on 12-03 (epochs ≈ 336.2–337.0), so the lagging
-  floor of the older band moves up from SKYSAT-C1 (≈ 333.3 on 12-02) to GAOFEN-12 01 ([[orbital-satellites]]).
+- The ingest ran on each of 12-04, 12-05 and 12-06, so unlike the 12-01 gap there is no missing day in this
+  window ([[orbital-satellites]]).
 
 ## Changelog
+- 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls — three flat cycles after the 12-03 step. 115 objects on every pull, 0 added / 0 removed, ids identical to 12-03; US 55 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, military 51 / optical 47 / SAR 17 unchanged. Newest element set advanced ≈ 338.33 → 339.34 → 340.38 (from ≈ 337.01 on 12-03) while USA 271 stayed the lagging floor at ≈ 330.47 on every pull; observed counts only ([[orbital-satellites]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls (no 12-01 pull exists; ingest skipped that day) — 12-02 a twenty-first flat cycle at 98 objects, then 12-03 broke the run: 98 → 115 objects (+17 added, 0 removed), all US-attributed and military-labelled, so US 38 → 55, military 34 → 51; CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and optical 47 / SAR 17 unchanged; observed counts only ([[orbital-satellites]]).
 - 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull — a twentieth straight honest flat cycle. 98 objects, identical ids, US 38 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, optical 47 / military 34 / SAR 17. Only TLE epochs moved: band ≈ 332.7–334.6 (≈ 28–30 November), CARTOSAT-2F caught up from the 11-29 floor, SKYSAT-C9 now earliest, ZIYUAN 1-02C freshest ([[orbital-satellites]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls — a nineteenth straight flat cycle. 98 objects, identical ids on every pull, US 38 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, optical 47 / military 34 / SAR 17. YAOGAN-4's element set caught up on 11-27 (≈ 327.1 → 330.4); TERRASAR-X held ≈ 329.6 as the floor on 11-26 → 11-28 and advanced to ≈ 332.6 on 11-29, when CARTOSAT-2F became the floor at ≈ 330.5 and the freshest set reached ≈ 333.4 ([[orbital-satellites]]).
