@@ -3,7 +3,7 @@ title: Infrastructure Watch Weekly
 type: L2-brief
 theme: infrastructure-watch
 week: 2026-W49
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-06T00:00:00Z
 sources: [internet-outages]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,59 +16,69 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > infrastructure disruption events** — an internet outage is an observed network measurement
 > (Cloudflare Radar), with the cause category the source itself assigns — and takes no
 > position on any actor involved. Every claim links to the L1 note it rests on. This cycle
-> absorbs the 2026-12-02 and 2026-12-03 pulls (there is no 2026-12-01 folder — ingest skipped
-> that day): a **flat cycle**. The outage set **held at 4 records** — no record entered, none left; the four rows
-> (Côte d'Ivoire cf-1754, Pakistan cf-1751, Ukraine cf-1748, Dominican Republic cf-1747) are field-for-field
-> identical to the 2026-11-30 pull, and only the retrieval timestamps moved (11-30 18:59Z → 12-02 02:05Z →
-> 12-03 06:59Z). **All four rows carry a recorded end time**, and **every country still carries exactly one
-> row**. Cause split holds at **2 power-outage / 1 technical-problem / 1 unknown** across **4 countries**,
-> severity at **2 TOTAL / 1 MAJOR / 1 PARTIAL**; the maintenance, military-action, government-directed and
-> natural-disaster categories still have no row ([[internet-outages]]). (Pull date of current cycle: 2026-12-03.)
+> absorbs the 2026-12-04, 12-05 and 12-06 pulls, and the window **moved twice**. The 12-04 pull held the 12-03
+> reading's four records unchanged. On **12-05 the window eased 4 → 3**: the Dominican Republic's network fault
+> (cf-1747, the oldest row, detected 2026-11-06) left, and the Pakistan row's source cause label changed from
+> `UNKNOWN` to `TECHNICAL_PROBLEM`. On **12-06 it rose back 3 → 4**: **French Polynesia** (cf-1758, a nationwide TOTAL
+> power outage across the island of Tahiti, detected 2026-12-03 20:15 UTC, recorded end 23:30 UTC, about 3.25 hours)
+> entered. Versus the 12-03 reading the cause split is now **3 power-outage / 1 technical-problem / 0 unknown**
+> (from 2 / 1 / 1), severity **3 TOTAL / 1 MAJOR / 0 PARTIAL** (from 2 / 1 / 1) and scope **3 nationwide / 1 regional /
+> 0 network** (from 2 / 1 / 1), across **4 countries** with one row each; all four rows carry a recorded end time
+> ([[internet-outages]]). (Pull date of current cycle: 2026-12-06.)
 
 ## This week at a glance
 
-- The Cloudflare Radar channel records **4 outage records** in its rolling window on 12-02 and again on 12-03 —
-  **2 nationwide**, **1 regional** and **1 network-level** in scope; severity **2 TOTAL / 1 MAJOR / 1
-  PARTIAL**; all unchanged from 11-30. By the source's own cause category: **2 power-outage**, **1
-  technical-problem** and **1 unknown** ([[internet-outages]]).
-- **Four countries, one record each**: **Pakistan**'s nationwide disruption (cause unknown, description
-  citing a submarine-cable fault), two power-outages (**Côte d'Ivoire**, **Ukraine**) and the **Dominican
-  Republic**'s network fault (technical-problem) ([[internet-outages]]).
-- **No row entered or left** between the 11-30 pull and the 12-03 pull; the feed looks unchanged upstream, and
-  the only differences are the retrieval times ([[internet-outages]]).
+- The Cloudflare Radar channel records **4 outage records** on the 12-06 pull (4 on 12-04, 3 on 12-05, 4 on 12-03):
+  **3 nationwide** and **1 regional**; severity **3 TOTAL / 1 MAJOR**; by the source's own cause category **3
+  power-outage** (French Polynesia, Côte d'Ivoire, Ukraine) and **1 technical-problem** (Pakistan)
+  ([[internet-outages]]).
+- **One row entered and one left across the three pulls.** The Dominican Republic row (cf-1747, technical-problem,
+  Claro Dominicana AS6400, 2026-11-06 16:45 → 18:45 UTC, PARTIAL) was present on 12-04 and absent from 12-05; the
+  French Polynesia row (cf-1758) first appears on 12-06 even though its detection time (2026-12-03 20:15 UTC)
+  predates the 12-04 and 12-05 pulls — azimuth reports which rows each pull returned, not why a row appeared
+  when it did ([[internet-outages]]).
+- **Four countries, one record each**: **French Polynesia** (power-outage, nationwide TOTAL), **Côte d'Ivoire**
+  (power-outage), **Pakistan** (nationwide TOTAL, now labelled technical-problem) and **Ukraine** (power-outage,
+  regional MAJOR) ([[internet-outages]]).
 
 ## Honest scope
 
 - **The feed is a rolling window of recent outage records, not a live-outage board.** Each row carries
-  the source's `detectedAt` and `endedAt` times; on the 12-03 pull all four rows have a recorded end. The
-  oldest detection now dates to 2026-11-06 (Dominican Republic) and the newest to 2026-11-23 (Côte d'Ivoire); Peru's
-  2026-11-01 row left on the 11-30 pull with nothing replacing it, and no row has left since. There is no 12-01 pull, so the 11-30 → 12-02 gap is two days wide. azimuth reports which rows the source returns, not an inferred
+  the source's `detectedAt` and `endedAt` times; on the 12-06 pull all four rows have a recorded end. The
+  oldest detection now dates to 2026-11-08 (Ukraine) and the newest to 2026-12-03 (French Polynesia). The
+  Dominican Republic's 2026-11-06 row left on the 12-05 pull with nothing replacing it that day, and no row has been
+  seen to leave since. There is no 12-01 pull. azimuth reports which rows the source returns, not an inferred
   cut-off date ([[internet-outages]]).
-- **Cause label and description can differ.** The Pakistan row's cause field reads `UNKNOWN` while its
-  free-text description names a SEA-ME-WE 5 cable fault; azimuth reports both as published and counts the
-  row under the source's own category (unknown), not under cable-cut ([[internet-outages]]).
+- **Cause label and description can differ, and a label can change between pulls.** The Pakistan row's cause field
+  read `UNKNOWN` through the 12-04 pull and `TECHNICAL_PROBLEM` from the 12-05 pull on, while its free-text
+  description (a SEA-ME-WE 5 cable fault) stayed the same; azimuth reports the label as the source currently
+  publishes it and counts the row under that category, not under cable-cut ([[internet-outages]]).
+- **Row coordinates can drift between pulls.** On 12-06 the Côte d'Ivoire row's location reads 7.62, -5.56 (7.54,
+  -5.55 on 12-03) and Pakistan's 29.94, 69.28 (30.38, 69.35) with the same record ids and times; countries are taken
+  from each row's own `country` field, never from the coordinates ([[internet-outages]]).
 - The theme registry lists a second channel (IMF PortWatch chokepoint status) that remains unsurfaced:
-  no chokepoint-status L1 note has been committed to date (none through the 2026-12-03 ingest); this
+  no chokepoint-status L1 note has been committed to date (none through the 2026-12-06 ingest); this
   brief scopes to the live internet-outage channel and widens when the second channel lands
   ([[internet-outages]]).
 
 ## Reading the week
 
-- **A flat cycle: nothing left and nothing entered.** The window holds the same 4 records it held on the 11-30
-  pull; Côte d'Ivoire's nationwide disruption (detected 2026-11-23 15:30 UTC, TOTAL, about 3.25 hours) is the
-  newest, while Pakistan's 2026-11-18 disruption keeps the window's longest recorded duration at about 43.5 hours
-  ([[internet-outages]]).
-- **Power-outage stays the largest cause, at two records** — Côte d'Ivoire (nationwide, TOTAL; a high-voltage
-  grid incident around Abidjan, per the source) and Ukraine (regional, MAJOR; 2026-11-08, Dnipropetrovsk Oblast,
-  the source's description attributing it to Russian strikes on energy infrastructure). azimuth records the cause
-  categories and the descriptions as the source publishes them and takes no position on them
-  ([[internet-outages]]).
-- **The Dominican Republic's network fault carried** — Claro Dominicana (AS6400), 2026-11-06 16:45 →
-  18:45 UTC, PARTIAL — still the window's only technical-problem row ([[internet-outages]]).
+- **The window rotated at both ends.** The oldest record went (Dominican Republic, 12-05) and a newer one entered
+  (French Polynesia, 12-06); Côte d'Ivoire's nationwide disruption (detected 2026-11-23 15:30 UTC, TOTAL, about 3.25
+  hours) is unchanged, and Pakistan's 2026-11-18 disruption keeps the window's longest recorded duration at about 43.5
+  hours ([[internet-outages]]).
+- **Power-outage is now three of four records** — French Polynesia (nationwide, TOTAL; a power outage across Tahiti
+  affecting all major providers, per the source), Côte d'Ivoire (nationwide, TOTAL; a high-voltage grid incident
+  around Abidjan) and Ukraine (regional, MAJOR; 2026-11-08, Dnipropetrovsk Oblast, the source's description attributing
+  it to Russian strikes on energy infrastructure). azimuth records the cause categories and the descriptions as the
+  source publishes them and takes no position on them ([[internet-outages]]).
+- **No network-scope or PARTIAL row remains** after the Dominican Republic row left, so the only technical-problem
+  record is Pakistan's cable-fault row ([[internet-outages]]).
 - azimuth reports the measurements and the source's cause labels, and stops there
   ([[internet-outages]]).
 
 ## Changelog
+- 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls. 12-04 held 4 records; on 12-05 the window eased 4 → 3 (Dominican Republic cf-1747 left) and Pakistan's cause label changed UNKNOWN → TECHNICAL_PROBLEM; on 12-06 it rose 3 → 4 as French Polynesia cf-1758 (nationwide TOTAL power outage, Tahiti, 2026-12-03 20:15 → 23:30 UTC) entered. Cause split now 3 power-outage / 1 technical-problem; severity 3 TOTAL / 1 MAJOR; scope 3 nationwide / 1 regional; all rows carry an end time. Chokepoint-status L1 still not surfaced ([[internet-outages]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls (no 2026-12-01 folder; ingest skipped that day). Flat cycle: window held at 4 records, no row entered or left, all four rows field-identical to the 11-30 pull (only retrieval times moved). Cause split 2 power-outage / 1 technical-problem / 1 unknown across 4 countries; severity 2 TOTAL / 1 MAJOR / 1 PARTIAL; scope 2 nationwide / 1 regional / 1 network; all rows carry an end time. Chokepoint-status L1 still not surfaced ([[internet-outages]]).
 - 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull. Window eased 5 → 4 records (Peru's regional MAJOR power outage, detected 2026-11-01, left; nothing entered). Cause split now 2 power-outage / 1 technical-problem / 1 unknown across 4 countries; severity 2 TOTAL / 1 MAJOR / 1 PARTIAL; scope 2 nationwide / 1 regional / 1 network. All rows carry an end time; Pakistan keeps the longest duration (~43.5 h); oldest row now the Dominican Republic (2026-11-06). Chokepoint channel still unsurfaced ([[internet-outages]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 pulls. Window eased 6 → 5 records on 11-27 (Guyana's nationwide TOTAL power outage, detected 2026-10-30, left; nothing entered) and held at 5 on 11-28 and 11-29. Cause split now 3 power-outage / 1 technical-problem / 1 unknown across 5 countries; severity 2 TOTAL / 2 MAJOR / 1 PARTIAL; scope 2 nationwide / 2 regional / 1 network. All rows carry an end time; Pakistan keeps the longest duration (~43.5 h). Chokepoint channel still unsurfaced ([[internet-outages]]).
