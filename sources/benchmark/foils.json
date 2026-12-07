@@ -2,50 +2,34 @@
   "$note": "Captured snapshot of the COMPARED forecast/intelligence product for the azimuth benchmark (synthesis/benchmark.py). Quoted by product + capture date; NOT surfaced as an azimuth channel and NOT an L1 source. Refresh with pull_benchmark_foils.py.",
   "endpoint": "/api/forecast/v1/get-forecasts",
   "attribution": "WorldMonitor (api.worldmonitor.app) — model-generated forecast/assessment product",
-  "feed_generated_at": 1796569354379,
+  "feed_generated_at": 1796670188473,
   "feed_degraded": false,
-  "captured_at": "2026-12-06T15:33:18Z",
+  "captured_at": "2026-12-07T19:04:12Z",
   "n_forecasts_seen": 5,
   "topics": {
     "energy-supply": {
       "foil": {
-        "id": "fc-market-3b03eb86",
+        "id": "fc-market-328e501f",
         "domain": "market",
-        "region": "Middle East",
-        "title": "Oil price impact from Strait of Hormuz disruption",
-        "probability": 0.6,
-        "prior_probability": 0.6,
-        "confidence": 0.583,
+        "region": "Pakistan",
+        "title": "Energy repricing risk from Pakistan security escalation state",
+        "probability": 0.616,
+        "prior_probability": 0.616,
+        "confidence": 0.75,
         "time_horizon": "30d",
         "trend": "stable",
         "projections": {},
-        "scenario_short": "Oil price impact from Strait of Hormuz disruption has a 60% probability over 30 days, driven by critical risk levels and an oil sensitivity of 0.8.",
-        "perspective_strategic": "The critical Strait of Hormuz risk and oil sensitivity of 0.8 signal that any disruption will have significant market impact, with 4 headlines mentioning the Middle East providing thin but consistent coverage.",
-        "perspective_contrarian": "The 58% confidence level and lack of directly matched reporting on Middle East could allow containment to succeed, with actors stabilizing the system unless Strait of Hormuz risk persists for another cycle.",
-        "actor_lens": "Commodity traders: Price whether stress in Middle East becomes durable over the 30d. Rebalance positions if the probability path moves away from 60%.",
-        "top_signal": "Strait of Hormuz risk: critical"
+        "scenario_short": "Energy repricing risk from Pakistan security escalation will remain at 62% over the next 30 days, driven by a 56% pressure and 78% state confirmation, with 6 urgent critical signals reinforcing energy pressure.",
+        "perspective_strategic": "The 56% pressure and 78% state confirmation indicate a strong structural link between Pakistan security escalation and energy repricing, with 6 urgent critical signals reinforcing the path.",
+        "perspective_contrarian": "The absence of directly matched headlines and the simulated contrarian branch projecting 51% indicate that without new public reporting, the system could drift toward stabilization, as actors lack confirmation of the risk.",
+        "actor_lens": "Commodity traders: Price whether stress in Pakistan becomes durable over the 30d. Rebalance positions if the probability path moves away from 62%.",
+        "top_signal": "Pakistan security escalation state is feeding energy repricing through energy supply shock, with 56% pressure and 78% state confirmation"
       },
       "absence_reason": null
     },
     "supply-chain-inflation": {
-      "foil": {
-        "id": "fc-supply_chain-e4c82377",
-        "domain": "supply_chain",
-        "region": "Strait of Hormuz",
-        "title": "Supply chain disruption: Strait of Hormuz",
-        "probability": 0.525,
-        "prior_probability": 0.525,
-        "confidence": 0.25,
-        "time_horizon": "7d",
-        "trend": "stable",
-        "projections": {},
-        "scenario_short": "Supply chain disruption at the Strait of Hormuz has a 53% probability over 7 days, driven by detected disruption and potential spillover into market via supply shortage pricing.",
-        "perspective_strategic": "The detected disruption at Strait of Hormuz and 21% spillover pressure into market signal a moderate risk, but the absence of directly matched headlines and 25% confidence level indicate thin source diversity.",
-        "perspective_contrarian": "The 25% confidence level and lack of directly matched headlines allow for reversal if containment efforts succeed, with actors stabilizing the system unless Strait of Hormuz disruption persists for another cycle.",
-        "actor_lens": "Shipping operators: Keep critical flows through Strait of Hormuz functioning over the 7d. Adjust routing and contingency plans around Strait of Hormuz.",
-        "top_signal": "Strait of Hormuz disruption detected"
-      },
-      "absence_reason": null
+      "foil": null,
+      "absence_reason": "No maritime/inflation forecast in the feed this cycle — azimuth reports the observed energy-price facts it can see, not a disruption probability."
     },
     "seismic-infrastructure": {
       "foil": null,
