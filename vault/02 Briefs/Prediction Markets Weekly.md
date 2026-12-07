@@ -84,7 +84,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - The cycle's story is again a **panel that holds 50 books while its membership turns over every day** (21, 15, 16
   books), so the volume sum (~$438M → ~$486M → ~$285M → ~$301M) tracks which deep books are listed, not trading: the
   Lisnard book (~$193M) left by 12-05 and Netanyahu-out (~$126M) returned from 12-04. Among books present on both
-  12-03 and 12-06, the Israel–Iran-ceasefire book is unchanged-to-higher (0.785 → 0.785), NATO–Russia higher (0.105 →
+  12-03 and 12-06, the Israel–Iran-ceasefire book is unchanged (0.785 → 0.785), NATO–Russia higher (0.105 →
   0.11), Google lower (0.87 → 0.835) and US x Iran Effective Ceasefire higher (0.807 → 0.844). azimuth states what was
   recorded and stops there: every price is the market's, not azimuth's, and the editorial line forbids reading any of
   them as a forecast or a reason to trade ([[prediction-markets]]).
