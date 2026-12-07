@@ -3,7 +3,7 @@ title: Geophysical Weekly
 type: L2-brief
 theme: geophysical
 week: 2026-W49
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-06T00:00:00Z
 sources: [earthquakes]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -14,79 +14,83 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > Synthesised from the week's L1 source notes under `../01 Sources/`. The `azimuth-curator`
 > fleet role evolves this single note in place each week. azimuth reports **observed**
 > seismicity from the USGS feed — what was recorded, never what will happen. Every claim
-> links to the L1 note it rests on. (This cycle absorbs the 2026-12-02 and 2026-12-03 pulls; there is no
-> 2026-12-01 pull, so the move is read against 2026-11-30: the rolling window went **99 → 103 → 122 M4.5+**, the M5+
-> band **49 → 46 → 55**, and **M6+ eased from five to four** as the **M6.4 Mauritius - Reunion region** aged out,
-> leaving the **M7.4 295 km ESE of Attu Station, Alaska** (10 km, 2026-11-30) still the strongest. **Alaska stays
-> first and grew, 20 → 26 → 33**, and **Indonesia 15 → 16 → 19**, with its Tobelo cluster at 10; the largest new
-> events are an **M5.6 southeast of Easter Island** and a **M5.4 192 km NW of Tobelo** ([[earthquakes]]).)
+> links to the L1 note it rests on. (This cycle absorbs the 2026-12-04, 2026-12-05 and 2026-12-06 pulls, read
+> against 2026-12-03: the rolling window went **122 → 130 → 132 → 127 M4.5+**, the M5+ band **55 → 55 → 55 → 45**,
+> and **M6+ ran 4 → 4 → 5 → 5** as an **M6.4 Fiji region** (571 km, 2026-12-04) and an **M6.1 southern East Pacific
+> Rise** (2026-12-05) entered while the **M6.7 near Yelizovo, Russia** aged out. The **M7.4 295 km ESE of Attu
+> Station, Alaska** (10 km, 2026-11-30) is still the strongest. **Alaska stays first and edged up, 33 → 36 → 36 →
+> 37**, **Russia reached 11**, and **Indonesia fell 19 → 17 → 14 → 9** as the Tobelo cluster aged off
+> ([[earthquakes]]).)
 
 ## This week at a glance
 
-- The USGS feed recorded **122** magnitude-4.5-or-greater earthquakes in the rolling window retrieved
-  2026-12-03 (events 2026-11-26 → 2026-12-03), of which **55 reached M5+** and **four reached M6+**, the strongest
-  still the **M7.4** — against **103 (46 M5+, 4 M6+)** on the 2026-12-02 pull and **99 (49 M5+, 5 M6+)** on
-  2026-11-30. 2026-12-01 has no pull, so 2026-11-30 → 2026-12-02 spans two days (18 events entered, 14 aged off),
-  then 28 entered and 9 aged off into 2026-12-03 ([[earthquakes]]).
-- The M6+ band **lost one and gained none**: the **M6.4 Mauritius - Reunion region** (10 km, 2026-11-24) aged out of
-  the 2026-12-02 pull, leaving the **M7.4**, the **M6.8 4 km ESE of Nueva Palestina, Mexico** (138.6 km, 2026-11-30),
-  the **M6.7 62 km NNW of Yelizovo, Russia** (191 km, 2026-11-28) and the **M6.0 287 km ESE of Attu Station**
-  (10 km, 2026-11-30); that roster is unchanged on 2026-12-03 ([[earthquakes]]).
-- **Alaska leads at 33** (from 20 on 2026-11-30 and 26 on 2026-12-02), **Indonesia is second at 19** (from 15),
-  **Russia** is up to **9** (from 3), **Vanuatu** **8** (from 6), **Tonga** **6** (from 3) and **New Zealand** down
-  to **5** (from 9) ([[earthquakes]]).
+- The USGS feed recorded **127** magnitude-4.5-or-greater earthquakes in the rolling window retrieved
+  2026-12-06 (events 2026-11-29 → 2026-12-06), of which **45 reached M5+** and **five reached M6+**, the strongest
+  still the **M7.4** — against **132 (55 M5+, 5 M6+)** on 2026-12-05, **130 (55, 4)** on 2026-12-04 and **122
+  (55 M5+, 4 M6+)** on 2026-12-03. Entries and age-offs by pull: 20 entered and 12 aged off into 2026-12-04, 12
+  and 10 into 2026-12-05, then 18 entered and 23 aged off into 2026-12-06 ([[earthquakes]]).
+- The M6+ band **gained two and lost one**: an **M6.4 Fiji region** (571 km, 2026-12-04 22:15 UTC) and an **M6.1
+  southern East Pacific Rise** (10 km, 2026-12-05 05:49 UTC) entered, and the **M6.7 62 km NNW of Yelizovo,
+  Russia** (191 km, 2026-11-28) aged out of the 2026-12-05 pull. The 2026-12-06 roster is the **M7.4**, the **M6.8 4 km
+  ESE of Nueva Palestina, Mexico** (138.6 km), the **M6.4**, the **M6.1** and the **M6.0 287 km ESE of Attu
+  Station** (10 km) ([[earthquakes]]).
+- **Alaska leads at 37** (from 33 on 2026-12-03; 36 on 12-04 and 12-05), **Russia is second at 11** (from 9; 8 and
+  10 in between), **Indonesia is third at 9** (from 19, via 17 and 14), then **Tonga 6**, the **northern
+  Mid-Atlantic Ridge 5**, **Vanuatu 5** (from 8) and **Timor Leste 4** and **Solomon Islands 4**
+  ([[earthquakes]]).
 
 ## Largest events
 
 - The **M7.4 295 km ESE of Attu Station, Alaska** (10 km, 2026-11-30 03:07 UTC) remains the window's strongest,
-  ahead of the **M6.8 near Nueva Palestina, Mexico** (138.6 km, 2026-11-30 13:36 UTC), the **M6.7 near Yelizovo,
-  Russia** (191 km, 2026-11-28 13:15 UTC) and the **M6.0 287 km ESE of Attu Station** (10 km, 2026-11-30 03:12 UTC).
-  The Mauritius - Reunion M6.4 and the **M5.9 Balleny Islands region** (2026-11-25) are no longer in the window
-  ([[earthquakes]]).
-- The largest fresh entry is an **M5.6 southeast of Easter Island** (10 km, 2026-12-03 02:57 UTC), followed by an
-  **M5.4 192 km NW of Tobelo, Indonesia** (10 km, 2026-12-02 20:07 UTC), an **M5.3 71 km N of Isangel, Vanuatu**
-  (243.2 km, 2026-12-02), an **M5.3 in the Prince Edward Islands region** (10 km, dated 2026-11-29 but first listed
-  on the 2026-12-03 pull) and M5.2 shocks 171 km NW of Tobelo, 40 km SSE of Severo-Kuril'sk (Russia, 72.1 km) and
-  33 km WSW of Nanwalek, Alaska (69.7 km) ([[earthquakes]]).
-- Between 2026-11-30 and 2026-12-02 the new M5+ entries were an **M5.2 269 km ESE of Attu Station** (10 km, 2026-11-30
-  20:24 UTC), an **M5.0 south of the Fiji Islands** (576.4 km, 2026-12-01 09:26 UTC) and an **M5.0 in the South
-  Sandwich Islands region** (123.0 km, 2026-11-30) ([[earthquakes]]).
+  ahead of the **M6.8 near Nueva Palestina, Mexico** (138.6 km, 2026-11-30 13:36 UTC), the **M6.4 Fiji region**
+  (571 km, 2026-12-04 22:15 UTC), the **M6.1 southern East Pacific Rise** (10 km, 2026-12-05 05:49 UTC) and the
+  **M6.0 287 km ESE of Attu Station** (10 km, 2026-11-30 03:12 UTC). The Yelizovo M6.7 (2026-11-28) is no longer in
+  the window ([[earthquakes]]).
+- The largest M5+ entries since 2026-12-03 were an **M5.7 262 km WSW of Adak, Alaska** (18.0 km, 2026-12-03 10:59
+  UTC, on the 12-04 pull), an **M5.6 in the D'Entrecasteaux Islands region** (10 km, 2026-12-06 12:21 UTC) and an
+  **M5.6 108 km NNE of Bangkalan, Indonesia** (588.7 km, 2026-12-06 06:03 UTC), then M5.4 shocks 121 km S of
+  Unalaska, Alaska (17.5 km, 2026-12-04) and 21 km ESE of Tosya, Turkey (10 km, 2026-12-03), and M5.3 shocks near Lata
+  (Solomon Islands, 2026-12-04) and Ende (Indonesia, 2026-12-03) ([[earthquakes]]).
+- Other new M5+ entries were an **M5.1 west of Macquarie Island** (10 km, 2026-12-04), an **M5.0 near Tonosí,
+  Panama** (10 km, 2026-12-03), an **M5.0 in the Prince Edward Islands region** (10 km, 2026-12-04) and an **M5.2
+  249 km ESE of Tadine, New Caledonia** (10 km, 2026-12-06 12:47 UTC). The M5.6 southeast of Easter Island (2026-12-03 02:57 UTC)
+  is still in the window on 12-06 ([[earthquakes]]).
 
 ## Where the activity clustered
 
-- **The Aleutian sequence still leads and has grown past the one day**: Attu-referenced shocks rose **18 → 22 → 23**
-  (238–296 km ESE, nine of them M5+, 20 at 10 km or shallower), the latest dated 2026-12-02 02:15 UTC, and Alaska's
-  total reached **33** with **ten** non-Attu shocks (Adak, the Rat Islands, Nanwalek, Karluk, Chickaloon and Point
-  MacKenzie); **26 of the 33** sit at 15 km or shallower ([[earthquakes]]).
-- **Indonesia** is at **19 events** (from 15), with the **Tobelo cluster at ten** shocks (from eight; M4.5–M5.4)
-  plus Taliwang, Pariaman, Ternate and Gorontalo shocks ([[earthquakes]]).
-- **Russia rose to nine** (from three) as a Kuril Islands string entered — two near Severo-Kuril'sk, two near Kuril'sk
-  and one near Tyrma, on top of the Yelizovo, Shikotan and Vilyuchinsk shocks ([[earthquakes]]).
-- The offshore **Hicks Bay, New Zealand cluster fell from eight to four** shocks as older ones aged off, taking
-  **New Zealand from 9 to 5**; **Vanuatu** (8), **Tonga** (6), **Chile** (3) and **Argentina** (3) follow
+- **The Aleutian sequence still leads but has stopped adding**: Attu-referenced shocks read **23 → 24 → 24 → 25**
+  (nine of them M5+ on 12-06, 21 at 10 km or shallower), the latest dated 2026-12-03 21:37 UTC, and Alaska's total
+  reached **37**, **28 of them at 15 km or shallower** and **14 at M5+**, with 12 non-Attu shocks (Adak, Unalaska,
+  the Rat Islands, Nanwalek, Karluk, Chickaloon and Point MacKenzie) ([[earthquakes]]).
+- **Russia** is up to **11** (from 9; 8 on 12-04, 10 on 12-05) on the Kuril string — **Severo-Kuril'sk** (an M5.2
+  and several M4.5–M4.8), **Kuril'sk** (an M5.1 and an M4.6), **Ozernovskiy**, **Mil'kovo**, **Tyrma**, **Shikotan**
+  and **Yelizovo** (now an M4.5 only) ([[earthquakes]]).
+- **Indonesia** shrank **19 → 17 → 14 → 9** as the **Tobelo cluster aged off, ten → nine → eight → two** shocks, leaving
+  the M5.4 192 km NW of Tobelo, the M5.2 171 km NW of Tobelo, the M5.3 near Ende and the new deep M5.6 near
+  Bangkalan among the nine ([[earthquakes]]).
+- Smaller clusters: **Vanuatu 8 → 7 → 7 → 5**, **Tonga 6** throughout, **New Zealand 5 → 6 → 5 → 2**, **northern Mid-Atlantic Ridge 3 → 7 → 5 → 5**, **Timor Leste 4** and **Solomon Islands 4** on 12-06
   ([[earthquakes]]).
 
 ## Depth profile
 
-- The shallow share **rose in count and held near half**: **62 of the 122 events sit at or below 15 km** on
-  2026-12-03 (**56 of 103** on 2026-12-02, **54 of 99** on 2026-11-30) ([[earthquakes]]).
-- The deep end **moved**: the **M5.0 south of the Fiji Islands** (576.4 km, 2026-12-01) is now the deepest focus,
-  ahead of the **M5.2 265 km WNW of Houma, Tonga** (493.9 km) — the 2026-11-30 deepest — the **M5.3 near Isangel,
-  Vanuatu** (243.2 km, fresh on 2026-12-03) and the **M4.5 131 km WNW of Neiafu, Tonga** (271.6 km). The Mexico M6.8
-  (138.6 km) and Russia M6.7 (191 km) sit at intermediate depth ([[earthquakes]]).
+- The shallow share **rose to about three-fifths**: **72 of the 127 events sit at or below 15 km** on 2026-12-06
+  (**74 of 132** on 12-05, **74 of 130** on 12-04, from **62 of 122** on 12-03) ([[earthquakes]]).
+- The deep end **moved to the Fiji / Java Sea region**: the **M5.6 108 km NNE of Bangkalan, Indonesia** (588.7 km,
+  2026-12-06) is now the deepest focus, ahead of an **M4.8 Fiji region** (587.5 km), the **M5.0 south of the Fiji
+  Islands** (576.4 km, 2026-12-01) and the **M6.4 Fiji region** (571 km, 2026-12-04). The Tonga M5.2 near Houma
+  (493.9 km) has aged out. The Mexico M6.8 (138.6 km) sits at intermediate depth ([[earthquakes]]).
 
 ## Reading the week
 
-- The window rose from **99** (2026-11-30) to **103** (2026-12-02) and **122** (2026-12-03) M4.5+, the M5+ band
-  moving 49 → 46 → 55 while M6+ eased to four with the Mauritius - Reunion M6.4 aging off; the strongest event is
-  unchanged. The 2026-12-03 gain comes mostly from events dated 2026-12-02 (25 listed, against one on the earlier
-  pull, which was retrieved at 02:05 UTC), among them the Kuril, Tobelo and Aleutian shocks, while the
-  2026-11-30 Attu sequence carries at 23 shocks. There is no 2026-12-01 pull, so activity that day is only visible
-  through the later windows (nine events dated 2026-12-01 appear in both). azimuth records what the instruments
-  measured — magnitude, location, depth, time — and stops there, making no forecast of what comes next
+- The window ran **122** (2026-12-03), **130** (12-04), **132** (12-05) and **127** (12-06) M4.5+, with the M5+ band
+  flat at 55 for three pulls and then dropping to 45 on 12-06 as 23 events aged off against 18 that entered; M6+ rose
+  from four to five with the Fiji and East Pacific Rise entries, while the strongest event is unchanged. All three
+  pulls are present, so there is no gap this cycle. azimuth records what the instruments measured —
+  magnitude, location, depth, time — and stops there, making no forecast of what comes next
   ([[earthquakes]]).
 
 ## Changelog
+- 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 2026-12-04 → 2026-12-06 USGS pulls (vs 12-03); the rolling window ran 122 → 130 → 132 → 127 M4.5+, M5+ 55 → 55 → 55 → 45, M6+ 4 → 4 → 5 → 5 (M6.4 Fiji region at 571 km and M6.1 southern East Pacific Rise entered, M6.7 near Yelizovo aged out); strongest still the M7.4 near Attu Station, Alaska. Alaska 33 → 36 → 36 → 37, Russia 9 → 11 (Kuril string), Indonesia 19 → 9 as the Tobelo cluster aged off (10 → 2); shallow 72 of 127, deepest now an M5.6 near Bangkalan, Indonesia (588.7 km). Observed-only framing held ([[earthquakes]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 USGS pulls (no 12-01 pull exists); the rolling window rose 99 → 103 → 122 M4.5+ against 2026-11-30, M5+ 49 → 46 → 55, M6+ eased 5 → 4 as the M6.4 Mauritius - Reunion region aged out, strongest still the M7.4 near Attu Station, Alaska. Alaska 20 → 33, Indonesia 15 → 19 (Tobelo 8 → 10), Russia 3 → 9 on a Kuril string, New Zealand 9 → 5; new largest entry M5.6 southeast of Easter Island; shallow 62 of 122, deepest now M5.0 south of the Fiji Islands (576.4 km). Observed-only framing held ([[earthquakes]]).
 - 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 USGS pull; the rolling window to 2026-11-30 rose to 99 M4.5+ (from 85), M5+ 49 (from 38), M6+ 5 (from 3). New strongest a shallow M7.4 295 km ESE of Attu Station, Alaska (10 km, 2026-11-30) with 18 Attu-referenced shocks that day (nine Aleutian M5+, incl. an M6.0); a separate M6.8 4 km ESE of Nueva Palestina, Mexico (138.6 km) entered; the M6.5 Vanuatu region aged off. Alaska now leads at 20, Indonesia 15, New Zealand 9; shallow share 54/99 (from 35/85); deepest now 493.9 km near Houma, Tonga as the 11-23 Vanuatu-region deep sequence aged off. Observed-only framing held ([[earthquakes]]).
 - 2026-11-30 — daily-ingest synthesis (2026-W48): absorbed the 2026-11-27 → 2026-11-29 USGS pulls; the rolling window to 2026-11-29 ran 88 → 79 → 77 → 85 M4.5+ by pull (low 77 on 11-28, rebound to 85) and M5+ 35 → 32 → 29 → 38, while M6+ eased to 3 as the M6.8 Lospalos and M6.7 Carhuamayo shocks aged off. New strongest M6.7 62 km NNW of Yelizovo, Russia (188.4 km, listed 191 km on 11-29, 2026-11-28); M6.5 Vanuatu region and M6.4 Mauritius - Reunion carry. Indonesia up to 18 (nine-shock Tobelo cluster), New Zealand 8 (Hicks Bay cluster grown to eight shocks, M5.5 on 11-28); shallow share 35/85 (from 40/88); deepest unchanged at 651.7 km Vanuatu region. Observed-only framing held ([[earthquakes]]).
