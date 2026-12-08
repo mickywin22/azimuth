@@ -3,7 +3,7 @@ title: Benchmark — Facts vs Forecast vs Intelligence
 type: L2-brief
 theme: cross-theme
 week: 2026-W50
-updated: 2026-12-07T04:00:00Z
+updated: 2026-12-08T04:00:00Z
 sources: [crude-oil-inventories, earthquakes, energy-prices, natural-gas-storage-eu]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources; the forecast/intelligence columns quote WorldMonitor as the COMPARED product, not an azimuth channel
@@ -11,7 +11,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 # Benchmark — azimuth vs a forecast vs an intelligence feed
 
-> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-07T19:04:12Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
+> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-08T18:09:13Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
 
 ## EU / global energy supply security
 
@@ -25,17 +25,17 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **62% probability** over 30d that “Energy repricing risk from Pakistan security escalation state” — confidence 75%, trend stable.
+> Assigns a **68% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-07T19:04:12Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-08T18:09:13Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 56% pressure and 78% state confirmation indicate a strong structural link between Pakistan security escalation and energy repricing, with 6 urgent critical signals reinforcing the path.
+> The 68% pressure and 76% state confirmation indicate a durable energy supply shock transmission path, with 7 urgent critical signals reinforcing the pressure, suggesting the disruption is structurally embedded rather than transient.
 >
-> Actor lens: Commodity traders: Price whether stress in Pakistan becomes durable over the 30d. Rebalance positions if the probability path moves away from 62%.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 68%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-07T19:04:12Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-08T18:09:13Z*
 
 ### Scorecard
 
@@ -63,26 +63,32 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### FORECAST product — model projection (compared)
 
-> No maritime/inflation forecast in the feed this cycle — azimuth reports the observed energy-price facts it can see, not a disruption probability.
+> Assigns a **68% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
+>
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-08T18:09:13Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> No maritime/inflation forecast in the feed this cycle — azimuth reports the observed energy-price facts it can see, not a disruption probability.
+> The 68% pressure and 76% state confirmation indicate a durable energy supply shock transmission path, with 7 urgent critical signals reinforcing the pressure, suggesting the disruption is structurally embedded rather than transient.
+>
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 68%.
+>
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-08T18:09:13Z*
 
 ### Scorecard
 
 | Dimension | azimuth | Forecast | Intelligence |
 | --- | --- | --- | --- |
-| Every claim sourced? ✅ | Yes — each claim links to its L1 note | — | — |
-| Observed vs predicted? ✅ | Observed — reports what already happened | — | — |
-| Neutral vs takes a position? ✅ | Neutral — states the signal, takes no side | — | — |
-| Reproducible / regenerable? ✅ | Yes — rerun the open-data pipeline, same result | — | — |
-| Free + open-licensed? ✅ | Yes — CC-BY-4.0, public-domain sources | — | — |
-| Forward-looking coverage? | No — azimuth is a rear/now view, not a crystal ball | — | — |
+| Every claim sourced? ✅ | Yes — each claim links to its L1 note | No — the probability is asserted, not sourced | No — the assessment is asserted, not sourced |
+| Observed vs predicted? ✅ | Observed — reports what already happened | Predicted — a probability over a horizon | Assessed — an analyst judgement |
+| Neutral vs takes a position? ✅ | Neutral — states the signal, takes no side | Takes a position — it is a forward call | Takes a position — actor lenses imply action |
+| Reproducible / regenerable? ✅ | Yes — rerun the open-data pipeline, same result | No — a model output you cannot rebuild | No — a judgement you cannot rebuild |
+| Free + open-licensed? ✅ | Yes — CC-BY-4.0, public-domain sources | Compared product (proprietary model output) | Compared product (proprietary model output) |
+| Forward-looking coverage? | No — azimuth is a rear/now view, not a crystal ball | Yes — this is its job: it looks ahead | Yes — it offers a forward assessment |
 
 ### Verdict
 
-- **Trust test:** no maritime/inflation forecast this cycle — azimuth reports the observed energy-price facts, not a disruption probability it cannot source ([[energy-prices]])
+- **Trust test:** the forecast assigns a probability to a maritime-disruption / inflation path; azimuth does not predict the disruption — it surfaces the observed energy-cost facts it CAN see, each linked to source. Read the forecast for the forward call; read azimuth for the verifiable, neutral baseline it is told against ([[energy-prices]], [[crude-oil-inventories]])
 
 ## A seismic event near infrastructure
 
@@ -283,3 +289,4 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - 2026-12-05 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-05 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-06 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-06 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-07 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-07 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
+- 2026-12-08 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-08 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.

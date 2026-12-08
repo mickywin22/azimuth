@@ -2,34 +2,50 @@
   "$note": "Captured snapshot of the COMPARED forecast/intelligence product for the azimuth benchmark (synthesis/benchmark.py). Quoted by product + capture date; NOT surfaced as an azimuth channel and NOT an L1 source. Refresh with pull_benchmark_foils.py.",
   "endpoint": "/api/forecast/v1/get-forecasts",
   "attribution": "WorldMonitor (api.worldmonitor.app) — model-generated forecast/assessment product",
-  "feed_generated_at": 1796670188473,
+  "feed_generated_at": 1796753072833,
   "feed_degraded": false,
-  "captured_at": "2026-12-07T19:04:12Z",
-  "n_forecasts_seen": 5,
+  "captured_at": "2026-12-08T18:09:13Z",
+  "n_forecasts_seen": 8,
   "topics": {
     "energy-supply": {
       "foil": {
-        "id": "fc-market-328e501f",
+        "id": "fc-market-3f4aec15",
         "domain": "market",
-        "region": "Pakistan",
-        "title": "Energy repricing risk from Pakistan security escalation state",
-        "probability": 0.616,
-        "prior_probability": 0.616,
+        "region": "Red Sea",
+        "title": "Energy repricing risk from Red Sea maritime disruption state",
+        "probability": 0.679,
+        "prior_probability": 0.678,
         "confidence": 0.75,
         "time_horizon": "30d",
         "trend": "stable",
         "projections": {},
-        "scenario_short": "Energy repricing risk from Pakistan security escalation will remain at 62% over the next 30 days, driven by a 56% pressure and 78% state confirmation, with 6 urgent critical signals reinforcing energy pressure.",
-        "perspective_strategic": "The 56% pressure and 78% state confirmation indicate a strong structural link between Pakistan security escalation and energy repricing, with 6 urgent critical signals reinforcing the path.",
-        "perspective_contrarian": "The absence of directly matched headlines and the simulated contrarian branch projecting 51% indicate that without new public reporting, the system could drift toward stabilization, as actors lack confirmation of the risk.",
-        "actor_lens": "Commodity traders: Price whether stress in Pakistan becomes durable over the 30d. Rebalance positions if the probability path moves away from 62%.",
-        "top_signal": "Pakistan security escalation state is feeding energy repricing through energy supply shock, with 56% pressure and 78% state confirmation"
+        "scenario_short": "Red Sea maritime disruption state will sustain energy repricing over the next 30 days, driven by 68% pressure and 76% state confirmation from the energy supply shock transmission path, with 7 urgent critical signals...",
+        "perspective_strategic": "The 68% pressure and 76% state confirmation indicate a durable energy supply shock transmission path, with 7 urgent critical signals reinforcing the pressure, suggesting the disruption is structurally embedded rather than transient.",
+        "perspective_contrarian": "The 75% confidence level still leaves room for reversal, and the UK receiving its first gas shipment since the Iran war (headline) suggests alternative supply routes may be stabilizing, potentially reducing the repricing pressure below the 68% baseline.",
+        "actor_lens": "Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 68%.",
+        "top_signal": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 68% pressure and 76% state confirmation"
       },
       "absence_reason": null
     },
     "supply-chain-inflation": {
-      "foil": null,
-      "absence_reason": "No maritime/inflation forecast in the feed this cycle — azimuth reports the observed energy-price facts it can see, not a disruption probability."
+      "foil": {
+        "id": "fc-market-3f4aec15",
+        "domain": "market",
+        "region": "Red Sea",
+        "title": "Energy repricing risk from Red Sea maritime disruption state",
+        "probability": 0.679,
+        "prior_probability": 0.678,
+        "confidence": 0.75,
+        "time_horizon": "30d",
+        "trend": "stable",
+        "projections": {},
+        "scenario_short": "Red Sea maritime disruption state will sustain energy repricing over the next 30 days, driven by 68% pressure and 76% state confirmation from the energy supply shock transmission path, with 7 urgent critical signals...",
+        "perspective_strategic": "The 68% pressure and 76% state confirmation indicate a durable energy supply shock transmission path, with 7 urgent critical signals reinforcing the pressure, suggesting the disruption is structurally embedded rather than transient.",
+        "perspective_contrarian": "The 75% confidence level still leaves room for reversal, and the UK receiving its first gas shipment since the Iran war (headline) suggests alternative supply routes may be stabilizing, potentially reducing the repricing pressure below the 68% baseline.",
+        "actor_lens": "Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 68%.",
+        "top_signal": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 68% pressure and 76% state confirmation"
+      },
+      "absence_reason": null
     },
     "seismic-infrastructure": {
       "foil": null,
