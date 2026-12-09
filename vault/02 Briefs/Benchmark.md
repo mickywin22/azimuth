@@ -3,7 +3,7 @@ title: Benchmark — Facts vs Forecast vs Intelligence
 type: L2-brief
 theme: cross-theme
 week: 2026-W50
-updated: 2026-12-08T04:00:00Z
+updated: 2026-12-09T04:00:00Z
 sources: [crude-oil-inventories, earthquakes, energy-prices, natural-gas-storage-eu]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources; the forecast/intelligence columns quote WorldMonitor as the COMPARED product, not an azimuth channel
@@ -11,7 +11,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 # Benchmark — azimuth vs a forecast vs an intelligence feed
 
-> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-08T18:09:13Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
+> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-09T20:42:04Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
 
 ## EU / global energy supply security
 
@@ -20,22 +20,22 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 ### azimuth — observed facts (EU gas storage + US crude inventories + Energy prices)
 
 - EU gas storage stands at 3,834 Bcf (-24 Bcf w/w) as of 2026-11-27 — an observed reading ([[natural-gas-storage-eu]])
-- US crude inventories built +3 to 422 Mb (EIA week of 2026-11-27) — an observed reading ([[crude-oil-inventories]])
-- Spot crude as reported: WTI $82.78/bbl (-5.9 w/w), Brent $95.43/bbl (+2.3 w/w) — the observed price tape ([[energy-prices]])
+- US crude inventories built +2 to 425 Mb (EIA week of 2026-12-04) — an observed reading ([[crude-oil-inventories]])
+- Spot crude as reported: WTI $85.35/bbl (+3.1 w/w), Brent $99.13/bbl (+3.9 w/w) — the observed price tape ([[energy-prices]])
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **68% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
+> Assigns a **60% probability** over 30d that “Oil price impact from Strait of Hormuz disruption” — confidence 58%, trend falling.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-08T18:09:13Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-09T20:42:04Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 68% pressure and 76% state confirmation indicate a durable energy supply shock transmission path, with 7 urgent critical signals reinforcing the pressure, suggesting the disruption is structurally embedded rather than transient.
+> The critical Strait of Hormuz risk and oil sensitivity of 0.8 indicate a high but falling disruption baseline, with the Houthi attack on Saudi infrastructure and Iran's gas shortages signaling potential supply chain pressures that could reinforce the current path.
 >
-> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 68%.
+> Actor lens: Commodity traders: Price whether stress in Middle East becomes durable over the 30d. Rebalance positions if the probability path moves away from 60%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-08T18:09:13Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-09T20:42:04Z*
 
 ### Scorecard
 
@@ -58,22 +58,22 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### azimuth — observed facts (Energy prices + US crude inventories)
 
-- WTI crude as reported: $82.78/bbl (-5.9 w/w) — the observed energy-cost input to inflation, not a forecast of it ([[energy-prices]])
-- US crude stocks +3 (week of 2026-11-27) — the observed physical balance behind the cost line, every figure clickable ([[crude-oil-inventories]])
+- WTI crude as reported: $85.35/bbl (+3.1 w/w) — the observed energy-cost input to inflation, not a forecast of it ([[energy-prices]])
+- US crude stocks +2 (week of 2026-12-04) — the observed physical balance behind the cost line, every figure clickable ([[crude-oil-inventories]])
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **68% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
+> Assigns a **52% probability** over 7d that “Supply chain disruption: Strait of Hormuz” — confidence 25%, trend falling.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-08T18:09:13Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-09T20:42:04Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 68% pressure and 76% state confirmation indicate a durable energy supply shock transmission path, with 7 urgent critical signals reinforcing the pressure, suggesting the disruption is structurally embedded rather than transient.
+> Strait of Hormuz disruption detected is setting the strategic baseline, and the current 53% probability implies a live but not settled risk path.
 >
-> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 68%.
+> Actor lens: Shipping operators: Keep critical flows through Strait of Hormuz functioning over the 7d. Adjust routing and contingency plans around Strait of Hormuz.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-08T18:09:13Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-09T20:42:04Z*
 
 ### Scorecard
 
@@ -96,7 +96,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### azimuth — observed facts (Geophysical)
 
-- Largest recorded event this week: M6.4 Fiji region — one of 33 events at or above M5 USGS logged, an observed record ([[earthquakes]])
+- Largest recorded event this week: M6.4 Fiji region — one of 26 events at or above M5 USGS logged, an observed record ([[earthquakes]])
 - azimuth reports what USGS RECORDED, never what may happen next — a sourced, neutral record of seismicity, regenerable from the open USGS feed ([[earthquakes]])
 
 ### FORECAST product — model projection (compared)
@@ -290,3 +290,4 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - 2026-12-06 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-06 live bundle (2026-W49); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-07 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-07 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-08 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-08 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
+- 2026-12-09 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-09 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
