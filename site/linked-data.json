@@ -5,12 +5,12 @@
   "data_base": "https://mickywin22.github.io/azimuth/data/",
   "counts": {
     "subjects": 3660,
-    "data_triples": 29340,
+    "data_triples": 29339,
     "schema_triples": 75,
     "classes": 3,
     "properties": 10,
     "concepts_shown": 41,
-    "restsOn_edges": 66,
+    "restsOn_edges": 65,
     "bridges": 23
   },
   "census": [
@@ -777,14 +777,6 @@
           "dir": "out",
           "target": "key:world-bank-unemployment",
           "targetLabel": "world-bank-unemployment",
-          "targetClass": "L1-source"
-        },
-        {
-          "pred": "restsOn",
-          "label": "rests on",
-          "dir": "out",
-          "target": "key:world-bank-indicators",
-          "targetLabel": "world-bank-indicators",
           "targetClass": "L1-source"
         }
       ]
@@ -3041,16 +3033,7 @@
         "first": "2026-06-25",
         "last": "2026-08-01"
       },
-      "edges": [
-        {
-          "pred": "restsOn",
-          "label": "feeds",
-          "dir": "in",
-          "target": "brief:macro-markets-weekly",
-          "targetLabel": "Macro & Markets Weekly",
-          "targetClass": "L2-brief"
-        }
-      ]
+      "edges": []
     },
     {
       "id": "key:world-bank-unemployment",

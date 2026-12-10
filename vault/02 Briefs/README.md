@@ -15,7 +15,7 @@ weekly (see its `## Changelog`). All content is CC-BY-4.0; see `../../CREDITS.md
 | [Geophysical Weekly](<Geophysical Weekly.md>) | geophysical | 2026-W50 | 2026-12-10T00:00:00Z | [earthquakes] |
 | [Humanitarian Watch Weekly](<Humanitarian Watch Weekly.md>) | humanitarian | 2026-W50 | 2026-12-10T00:00:00Z | [displacement-flows] |
 | [Infrastructure Watch Weekly](<Infrastructure Watch Weekly.md>) | infrastructure-watch | 2026-W50 | 2026-12-10T00:00:00Z | [internet-outages] |
-| [Macro & Markets Weekly](<Macro & Markets Weekly.md>) | macro-markets | 2026-W50 | 2026-12-10T00:00:00Z | [crypto-quotes, world-bank-gdp, world-bank-cpi, world-bank-unemployment, world-bank-indicators] |
+| [Macro & Markets Weekly](<Macro & Markets Weekly.md>) | macro-markets | 2026-W50 | 2026-12-10T00:00:00Z | [crypto-quotes, world-bank-gdp, world-bank-cpi, world-bank-unemployment] |
 | [Orbital Watch Weekly](<Orbital Watch Weekly.md>) | orbital-watch | 2026-W50 | 2026-12-10T00:00:00Z | [orbital-satellites] |
 | [Prediction Markets Weekly](<Prediction Markets Weekly.md>) | prediction-markets | 2026-W50 | 2026-12-10T00:00:00Z | [prediction-markets] |
 | [Public Health Weekly](<Public Health Weekly.md>) | public-health | 2026-W50 | 2026-12-10T00:00:00Z | [disease-outbreaks] |

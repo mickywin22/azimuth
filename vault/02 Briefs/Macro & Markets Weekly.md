@@ -4,7 +4,7 @@ type: L2-brief
 theme: macro-markets
 week: 2026-W50
 updated: 2026-12-10T00:00:00Z
-sources: [crypto-quotes, world-bank-gdp, world-bank-cpi, world-bank-unemployment, world-bank-indicators]
+sources: [crypto-quotes, world-bank-gdp, world-bank-cpi, world-bank-unemployment]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
 ---
@@ -65,13 +65,13 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 - The macro-markets theme registers several channels; **the crypto-quotes channel and the World
   Bank Open Data direct channel (GDP / CPI / unemployment) both carry data**, the latter across
-  seven reporting economies. The older `world-bank-indicators` endpoint went parameter-gated and returns
-  no payload (no note on any of 12-07 to 12-10), so the direct World Bank Open Data pulls (`world-bank-gdp`, `world-bank-cpi`,
+  seven reporting economies. The older `world-bank-indicators` endpoint went parameter-gated, returned
+  no payload and was retired from the registry on 2026-08-14 (no daily note is expected), so the direct World Bank Open Data pulls (`world-bank-gdp`, `world-bank-cpi`,
   `world-bank-unemployment`) remain the live macro-indicator source. Not every leg lands every day:
   this cycle GDP and CPI landed on 12-07, 12-08 and 12-09 but **not on 12-10**, unemployment landed on all four days,
   and every pull that landed matches the 12-06 values. The tariff and
   consumer-price channels are not yet surfaced upstream. This brief scopes to the live channels and widens as the
-  others land ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]], [[world-bank-indicators]]).
+  others land ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 - The crypto feed's own `change7d` field reads **0** for every asset on every pull, so the moves in this brief are
   computed from the dated L1 prices (12-06 → 12-07 → 12-08 → 12-09 → 12-10), not taken from a feed-supplied weekly figure.
   The pulls were retrieved at 15:33Z (12-06), 19:04Z (12-07), 18:08Z (12-08), 20:41Z (12-09) and 22:27Z (12-10), so each step
@@ -95,6 +95,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
   values and attaches no projection ([[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 
 ## Changelog
+- 2026-12-11 — source-list correction: dropped the retired `world-bank-indicators` channel from `sources:` (surfaced:false since 2026-08-14) so the curator no longer expects its daily note; the 12-10 GDP/CPI gap was a World Bank API read timeout, now retried by the ingest.
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls (read vs the 12-06 reading). Crypto drifted then fell: Bitcoin $46,483 → $47,531 → $47,275 → $49,652 → $47,395 (+1.96% net vs 12-06; high on 12-09, −4.55% on 12-10), Ethereum $1,461.44 (+1.72%), Dogecoin −3.82% net; 12-07 4 up / 6 down, 12-08 5 up / 5 down, 12-09 6 up / 4 down, 12-10 all 10 lower; net 4 up / 6 down (TRON +2.89%, Solana −4.83%); feed 24h field 5/5, 5/5, 6/4, 0/10. World Bank GDP, CPI and unemployment values unchanged; GDP and CPI have no 12-10 note, world-bank-indicators no note on any day ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls (read vs the 12-03 reading). Crypto fell on 12-04 and 12-05 (all 10 lower both pulls) then rebounded on 12-06 (all 10 higher) — Bitcoin $56,932 → $51,451 → $42,725 → $46,483 (−18.35% vs 12-03), Ethereum $1,436.77 (−9.92%), Dogecoin −22.86% on 12-05 and +15.02% on 12-06; feed 24h field 0 up / 10 down, 0 up / 10 down, 10 up / 0 down. World Bank GDP landed 12-04 and 12-06 (absent 12-05), CPI and unemployment on all three days (unemployment back after its 12-03 absence), every value unchanged ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls (no 12-01 folder; read vs 11-30). Crypto bounced on 12-02 (Bitcoin $59,699, +2.27%; 6 of 10 up) then fell on 12-03 with all 10 lower — Bitcoin $56,932 (−4.63% on the day, −2.47% vs 11-30), Ethereum $1,594.97, Solana $67.72 (−6.19%, steepest); feed 24h field 6 up / 4 down on 12-02, 0 up / 10 down on 12-03. World Bank GDP and CPI re-pulled both days and unemployment on 12-02 only (absent 12-03), every value unchanged ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
