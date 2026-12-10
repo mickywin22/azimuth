@@ -2,8 +2,8 @@
 title: Energy Supply Weekly
 type: L2-brief
 theme: energy-supply
-week: 2026-W49
-updated: 2026-12-06T00:00:00Z
+week: 2026-W50
+updated: 2026-12-10T00:00:00Z
 sources: [natural-gas-storage-eu, crude-oil-inventories, fuel-prices, energy-prices]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -14,69 +14,81 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > Synthesised from the week's L1 source notes under `../01 Sources/`. The `azimuth-curator`
 > fleet role evolves this single note in place each week — it deepens this brief and appends
 > a dated `## Changelog` line rather than forking a new file. Every claim links to the L1
-> note it rests on. (The 2026-12-04, 2026-12-05 and 2026-12-06 pulls were **three new weekly prints plus a held
-> road-fuel panel**. EU gas storage **fell to 3,834 Bcf** for the week ending 2026-11-27 (−24 Bcf, a second straight
-> draw, from 3,858 Bcf). US crude **rose to 422.19 million barrels** (+3.29 Mb, a fourth straight build, from
-> 418.91 Mb). Spot crude moved to the 2026-11-27 price week: **Brent $95.43/barrel (+2.3% w/w, from $93.33)**
-> and **WTI $82.78/barrel (−5.9% w/w, from $87.99)**, so the spread widened to ~$12.65 (was ~$5.34). The
-> road-fuel panel **held** its 2026-12-01 fetch on all three days
+> note it rests on. (The 2026-12-07, 2026-12-08, 2026-12-09 and 2026-12-10 pulls, read against 2026-12-06, were
+> **three new weekly prints plus a refreshed road-fuel panel**. EU gas storage **fell to 3,811 Bcf** for the week
+> ending 2026-12-04 (−23 Bcf, a third straight draw, from 3,834 Bcf). US crude **rose to 424.56 million barrels**
+> (+2.36 Mb, a fifth straight build, from 422.19 Mb). Spot crude moved to the 2026-12-04 price week: **Brent
+> $99.13/barrel (+3.9% w/w, from $95.43)** and **WTI $85.35/barrel (+3.1% w/w, from $82.78)**, so the spread
+> widened to ~$13.78 (was ~$12.65). The road-fuel panel advanced to a **2026-12-08 fetch** (was 2026-12-01), with
+> German diesel **€2.105/L (−1.52% w/w)**. Crude and spot prices first printed on the 12-09 pull, gas on the 12-10
+> pull, and the pump panel on the 12-08 pull
 > ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).)
 
 ## This week at a glance
 
-- EU gas storage **fell to 3,834 Bcf** for the week ending 2026-11-27 (−24 Bcf w/w, from 3,858 Bcf) — the
-  **second consecutive draw**, after the 11-20 first draw that ended thirty-one builds; the new row is on the 12-04,
-  12-05 and 12-06 pulls alike ([[natural-gas-storage-eu]]).
-- US crude inventories **rose to 422.19 million barrels** for the week ending 2026-11-27 (+3.29 Mb w/w, from
-  418.91 Mb) — the **fourth straight build**, identical on all three new pulls ([[crude-oil-inventories]]).
-- Spot crude **moved to the 2026-11-27 price week** — **Brent $95.43/barrel (+2.3% w/w)**, **WTI $82.78/barrel
-  (−5.9% w/w)**, `stale: false`; the Brent–WTI spread is ~$12.65, up from ~$5.34 on the 12-03 reading
+- EU gas storage **fell to 3,811 Bcf** for the week ending 2026-12-04 (−23 Bcf w/w, from 3,834 Bcf) — the
+  **third consecutive draw** since the 11-20 first draw; the 12-07, 12-08 and 12-09 pulls still carried the
+  11-27 week (3,834 Bcf) and the new row first appears on the 12-10 pull ([[natural-gas-storage-eu]]).
+- US crude inventories **rose to 424.555 million barrels** for the week ending 2026-12-04 (+2.36 Mb w/w, from
+  422.19 Mb) — the **fifth straight build**, first seen on the 12-09 pull and identical on 12-10
+  ([[crude-oil-inventories]]).
+- Spot crude **moved to the 2026-12-04 price week** — **Brent $99.13/barrel (+3.9% w/w)**, **WTI $85.35/barrel
+  (+3.1% w/w)**, `stale: false`, first seen on the 12-09 pull; the Brent–WTI spread is ~$13.78, up from ~$12.65
   ([[energy-prices]]).
-- The road-fuel panel **held**: fetched 2026-12-01, **48 countries** on **12 of 13** sources (Brazil failing),
-  German diesel **€2.125/L**, E5 **€1.964/L**, **Norway** priciest and **Qatar** cheapest on both fuels — value-identical
-  on 12-04, 12-05 and 12-06 ([[fuel-prices]]).
+- The road-fuel panel **refreshed**: fetched 2026-12-08 (was 2026-12-01), **48 countries** on **12 of 13** sources
+  (failing source now Spain-Minetur, was Brazil), German diesel **€2.105/L**, E5 **€1.927/L**, **Norway** priciest and
+  **Qatar** cheapest on both fuels — first seen on the 12-08 pull and value-identical on 12-09 and 12-10
+  ([[fuel-prices]]).
 
 ## Storage and inventories
 
-- EU gas storage **fell to 3,834 Bcf** for the week ending 2026-11-27 (−24 Bcf w/w, from 3,858 Bcf for 11-20) —
-  the **second straight draw** after the 11-13 peak of 3,882 Bcf (−48 Bcf from that peak across two weeks). The
-  eight-week window now runs 2026-10-09 → 2026-11-27 (the 10-02 row at 3,500 Bcf rolled off), +267 Bcf across the
-  span from 3,567 Bcf ([[natural-gas-storage-eu]]).
-- US crude inventories **rose to 422.19 million barrels** for the week ending 2026-11-27 (+3.29 Mb w/w) — the
-  **fourth straight build** after +1.11 Mb (11-20), +3.38 Mb (11-13) and +4.66 Mb (11-06), together +12.43 Mb above
-  the 409.76 Mb recorded for 10-30. Stocks sit above the 415.58 Mb recorded for 10-09, the oldest row in the
-  window now that 10-02 (424.13 Mb) has rolled off ([[crude-oil-inventories]]).
-- The two stockpiles **still report the same week (2026-11-27) and still diverge** — gas −24 Bcf, crude
-  +3.29 Mb — for the second week running ([[natural-gas-storage-eu]], [[crude-oil-inventories]]).
+- EU gas storage **fell to 3,811 Bcf** for the week ending 2026-12-04 (−23 Bcf w/w, from 3,834 Bcf for 11-27) —
+  the **third straight draw** after the 11-13 peak of 3,882 Bcf (−71 Bcf from that peak across three weeks). The
+  eight-week window now runs 2026-10-16 → 2026-12-04 (the 10-09 row at 3,567 Bcf rolled off), +167 Bcf across the
+  span from 3,644 Bcf. The 12-07, 12-08 and 12-09 pulls all carried the 11-27 week as latest
+  ([[natural-gas-storage-eu]]).
+- US crude inventories **rose to 424.555 million barrels** for the week ending 2026-12-04 (+2.36 Mb w/w) — the
+  **fifth straight build** after +3.29 Mb (11-27), +1.11 Mb (11-20), +3.38 Mb (11-13) and +4.66 Mb (11-06), together
+  +14.80 Mb above the 409.76 Mb recorded for 10-30. Stocks sit above every other row in the window, whose oldest row
+  is now 10-16 (412.52 Mb) after 10-09 (415.58 Mb) rolled off ([[crude-oil-inventories]]).
+- The two stockpiles **now report the same week (2026-12-04) again and still diverge** — gas −23 Bcf, crude
+  +2.36 Mb — for the third week running; for the 12-09 pull alone crude was on 12-04 while gas was still on 11-27
+  ([[natural-gas-storage-eu]], [[crude-oil-inventories]]).
 
 ## Prices
 
-- The two crude benchmarks **moved to the 2026-11-27 price week** — **Brent $95.43/barrel (+2.3% w/w, from
-  $93.33)** and **WTI $82.78/barrel (−5.9% w/w, from $87.99)**. Both rows carry `priceSource: EIA`,
-  `priceBasis: spot`, `frequency: weekly` and `stale: false`; `priceAt` advanced from 2026-11-20 to 2026-11-27
-  and is identical on the 12-04, 12-05 and 12-06 pulls ([[energy-prices]]).
-- The **Brent–WTI spread widened to ~$12.65** (from ~$5.34 on the 12-03 pull): Brent up $2.10, WTI down
-  $5.21 against the prior price week ([[energy-prices]]).
-- The road-fuel panel **held** its `fetchedAt` 2026-12-01T06:04Z fetch on all three new pulls, so the week-on-week
-  comparison is unchanged: **37 of 42** diesel rows with a comparison fell, 3 rose and 2 were flat (38 of 42 fell
-  on petrol). German diesel **€2.125/L** (−5.02% w/w) and E5 **€1.964/L** (−4.21%); Finland's diesel
-  **€2.3931/L** (−7.61%); Denmark's **€2.3413/L** (−2.10%) ([[fuel-prices]]).
-- The panel stays at **48 countries** on **12 of 13** sources, with `allSourcesFresh: false` and
-  `failedSources: Brazil`. **Norway** (≈ $2.78/L diesel) is priciest on both diesel and petrol; **Qatar**
-  (≈ $0.56/L diesel, ≈ $0.58/L petrol) is cheapest on both. Observation dates run 2026-07-08 → 2026-12-01, so the
-  cross-country ranking mixes print vintages (Qatar's row is dated 2026-11-01, Norway's monthly mean 2026-10-01)
+- The two crude benchmarks **moved to the 2026-12-04 price week** — **Brent $99.13/barrel (+3.9% w/w, from
+  $95.43)** and **WTI $85.35/barrel (+3.1% w/w, from $82.78)**. Both rows carry `priceSource: EIA`,
+  `priceBasis: spot`, `frequency: weekly` and `stale: false`; `priceAt` advanced from 2026-11-27 to 2026-12-04
+  on the 12-09 pull (the 12-07 and 12-08 pulls still showed 11-27) and is identical on 12-10 ([[energy-prices]]).
+- The **Brent–WTI spread widened to ~$13.78** (from ~$12.65): Brent up $3.70, WTI up $2.57 against the prior price
+  week ([[energy-prices]]).
+- The road-fuel panel **advanced to a `fetchedAt` 2026-12-08T06:00Z fetch** (prior 2026-12-01), first seen on the
+  12-08 pull. Of rows with a comparison, **42 of 46** diesel rows fell, 1 rose and 3 were flat (was 37 of 42 down);
+  **36 of 45** petrol rows fell, 6 rose and 3 were flat (was 38 of 42 down). German diesel **€2.105/L** (−1.52% w/w)
+  and E5 **€1.927/L** (−2.45%); Finland's diesel **€2.3509/L** (−2.34%); Denmark's **€2.3014/L** (−2.28%). Largest
+  diesel fall Papua New Guinea −8.37%, largest diesel rise Zambia +9.47%; largest petrol rise Bulgaria +6.48%
   ([[fuel-prices]]).
+- The panel stays at **48 countries** on **12 of 13** sources, with `allSourcesFresh: false`; `failedSources` is now
+  **Spain-Minetur** (was Brazil). **Norway** (≈ $2.75/L diesel, $2.59/L petrol) is priciest on both; **Qatar**
+  (≈ $0.56/L diesel, ≈ $0.58/L petrol, unchanged row dated 2026-11-01) is cheapest on both. Observation dates run
+  2026-07-08 → 2026-12-08, so the cross-country ranking mixes print vintages (Norway's monthly mean is dated
+  2026-10-01) ([[fuel-prices]]).
 
 ## Reading the week
 
-- Two stock feeds and the spot-crude feed all advanced to the 2026-11-27 week in the 12-04 pull and then held
-  through 12-06; the road-fuel panel did not refresh. Gas storage drew again (3,834 Bcf, −24 Bcf), crude stocks
-  built again (422.19 Mb, +3.29 Mb), and spot crude split — Brent $95.43 (+2.3%), WTI $82.78 (−5.9%) — widening the
-  spread to about $12.65. No later weekly figure is published upstream yet. azimuth reports the recorded levels and
-  moves and takes no view on where storage or prices go next
+- The crude-stock and spot-crude feeds advanced to the 2026-12-04 week on the 12-09 pull, gas storage followed on
+  the 12-10 pull, and the road-fuel panel refreshed on 12-08. Gas storage drew again (3,811 Bcf, −23 Bcf), crude
+  stocks built again (424.56 Mb, +2.36 Mb), and both spot benchmarks rose — Brent $99.13 (+3.9%), WTI $85.35
+  (+3.1%) — widening the spread to about $13.78. Pump prices mostly eased on the 12-08 fetch. No later weekly figure
+  is published upstream yet. azimuth reports the recorded levels and moves and takes no view on where storage or
+  prices go next
   ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
+- Data note: all four sources have an L1 note on each of 2026-12-07, 12-08, 12-09 and 12-10; no day is missing
+  ([[fuel-prices]], [[energy-prices]]).
 
 ## Changelog
+- 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 2026-12-07 → 2026-12-10 pulls. New weekly prints for the week ending 2026-12-04: US crude 424.555 Mb (+2.36 Mb, fifth straight build) and spot Brent $99.13 (+3.9% w/w) / WTI $85.35 (+3.1% w/w), spread ~$13.78 (was ~$12.65), both first seen 12-09; EU gas storage 3,811 Bcf (−23 Bcf, third straight draw), first seen 12-10. Road-fuel panel refreshed to a 2026-12-08 fetch (48 countries, 12 of 13 sources, failing source Spain-Minetur): German diesel €2.105/L (−1.52% w/w), E5 €1.927/L (−2.45%), 42 of 46 diesel rows down ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 2026-12-04 → 2026-12-06 pulls. New weekly prints for the week ending 2026-11-27, first seen 12-04 and held through 12-06: EU gas storage 3,834 Bcf (−24 Bcf, second straight draw), US crude 422.19 Mb (+3.29 Mb, fourth straight build), Brent $95.43 (+2.3% w/w) / WTI $82.78 (−5.9% w/w), spread ~$12.65 (was ~$5.34). Road-fuel panel unchanged on its 2026-12-01 fetch (48 countries, 12 of 13 sources) ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 2026-12-02 and 2026-12-03 pulls (no 2026-12-01 L1 folder; ingest skipped that day). EU gas storage 3,858 Bcf (week ending 11-20, −24 Bcf), US crude 418.91 Mb (+1.11 Mb) and Brent $93.33 / WTI $87.99 (spread ~$5.34) all held value-identical to 11-30. The road-fuel panel refreshed to a 2026-12-01 fetch: 48 countries (was 43) on 12 of 13 sources (Brazil failing), German diesel €2.125/L (was €2.215), E5 €1.964/L (was €2.030), Norway priciest and Qatar cheapest on both fuels ([[fuel-prices]], [[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]]).
 - 2026-12-02 — daily-ingest synthesis (2026-W49): absorbed the 2026-11-30 pull, still flat. All four channels re-pulled with values identical to 11-26: EU gas storage 3,858 Bcf (week ending 11-20, −24 Bcf), US crude 418.91 Mb (+1.11 Mb), Brent $93.33 / WTI $87.99 (spread ~$5.34), road-fuel panel still on its 2026-11-24 fetch. No new weekly period landed; widened the flat-cycle window to 11-27 → 11-30 ([[natural-gas-storage-eu]], [[crude-oil-inventories]], [[energy-prices]], [[fuel-prices]]).
