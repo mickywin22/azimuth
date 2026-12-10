@@ -13,6 +13,7 @@ Pure stdlib (urllib) — no third-party HTTP dependency.
 from __future__ import annotations
 
 import json
+import time
 import urllib.error
 import urllib.request
 from http.cookiejar import CookieJar
@@ -21,12 +22,22 @@ from typing import TYPE_CHECKING
 from ingest import worldbank as wb
 
 if TYPE_CHECKING:
+    from collections.abc import Callable
     from datetime import datetime
 
 DEFAULT_BASE_URL = "https://api.worldmonitor.app"
 SESSION_PATH = "/api/wm-session"
 DEFAULT_TIMEOUT = 30.0
 DEFAULT_USER_AGENT = "azimuth-ingest/0.1 (+https://github.com/mickywin22/azimuth)"
+
+# World Bank retry (W50, 2026-12-11): api.worldbank.org intermittently stalls a read past the
+# 30 s timeout from the GitHub runner. One-shot GETs dropped world-bank-unemployment on
+# 2026-12-03, world-bank-gdp on 12-05 and world-bank-gdp + world-bank-cpi on 12-10, each a
+# single "The read operation timed out". A transient failure (timeout, connection error, HTTP
+# 5xx or 429) now retries; a 4xx client error is a real defect and fails at once.
+WB_MAX_ATTEMPTS = 3
+WB_RETRY_BACKOFF: tuple[float, ...] = (5.0, 15.0)  # sleep before attempt 2, attempt 3
+_WB_RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
 
 
 class FetchError(RuntimeError):
@@ -93,21 +104,40 @@ class WorldBankFetcher:
         timeout: float = DEFAULT_TIMEOUT,
         user_agent: str = DEFAULT_USER_AGENT,
         now: datetime | None = None,
+        max_attempts: int = WB_MAX_ATTEMPTS,
+        sleep: Callable[[float], None] = time.sleep,
     ) -> None:
         self._timeout = timeout
         self._user_agent = user_agent
         self._now = now
+        self._max_attempts = max(1, max_attempts)
+        self._sleep = sleep
+
+    @staticmethod
+    def _is_transient(exc: BaseException) -> bool:
+        """A timeout, a connection error, or HTTP 5xx/429 is worth a retry; a 4xx is not."""
+        if isinstance(exc, urllib.error.HTTPError):
+            return exc.code in _WB_RETRY_STATUS
+        return isinstance(exc, (urllib.error.URLError, TimeoutError, ConnectionError))
 
     def _request(self, url: str) -> bytes:
-        req = urllib.request.Request(url, method="GET")
-        req.add_header("User-Agent", self._user_agent)
-        req.add_header("Accept", "application/json")
-        try:
-            with urllib.request.urlopen(req, timeout=self._timeout) as resp:
-                data: bytes = resp.read()
-                return data
-        except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
-            raise FetchError(f"GET {url} failed: {exc}") from exc
+        last: BaseException | None = None
+        for attempt in range(self._max_attempts):
+            if attempt:
+                delay = WB_RETRY_BACKOFF[min(attempt - 1, len(WB_RETRY_BACKOFF) - 1)]
+                self._sleep(delay)
+            req = urllib.request.Request(url, method="GET")
+            req.add_header("User-Agent", self._user_agent)
+            req.add_header("Accept", "application/json")
+            try:
+                with urllib.request.urlopen(req, timeout=self._timeout) as resp:
+                    data: bytes = resp.read()
+                    return data
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+                if not self._is_transient(exc):
+                    raise FetchError(f"GET {url} failed: {exc}") from exc
+                last = exc
+        raise FetchError(f"GET {url} failed after {self._max_attempts} attempts: {last}") from last
 
     def fetch(self, endpoint: str) -> object:
         """Build the WB URL for a ``worldbank:<CODE>`` endpoint, GET it, return flat rows."""

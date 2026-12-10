@@ -13,7 +13,14 @@ from datetime import UTC, datetime
 import pytest
 
 from ingest import worldbank as wb
-from ingest.http import CompositeFetcher, FetchError, HttpFetcher, WorldBankFetcher
+from ingest.http import (
+    WB_MAX_ATTEMPTS,
+    WB_RETRY_BACKOFF,
+    CompositeFetcher,
+    FetchError,
+    HttpFetcher,
+    WorldBankFetcher,
+)
 
 FIXED = datetime(2026, 8, 14, 3, 0, 0, tzinfo=UTC)
 
@@ -205,3 +212,81 @@ def test_worldbank_fetcher_wires_build_and_transform(monkeypatch: pytest.MonkeyP
 def test_worldbank_fetcher_rejects_bad_endpoint() -> None:
     with pytest.raises(FetchError, match="bad world-bank endpoint"):
         WorldBankFetcher().fetch("worldbank:")
+
+
+# --- WorldBankFetcher retry (W50: api.worldbank.org read timeouts dropped notes) ---------
+# The daily ingest lost world-bank-unemployment on 2026-12-03, world-bank-gdp on 12-05 and
+# world-bank-gdp + world-bank-cpi on 12-10: each a single "The read operation timed out" on a
+# one-shot GET. A transient timeout / 5xx / 429 now retries; a 4xx client error never does.
+class _FakeResp:
+    def __init__(self, body: bytes) -> None:
+        self._body = body
+
+    def read(self) -> bytes:
+        return self._body
+
+    def __enter__(self) -> _FakeResp:
+        return self
+
+    def __exit__(self, *exc: object) -> None:
+        return None
+
+
+def _scripted_urlopen(monkeypatch: pytest.MonkeyPatch, script: list[object]) -> list[str]:
+    """Patch urlopen to raise/return each scripted item in turn; return the URLs it saw."""
+    import ingest.http as http_mod
+
+    calls: list[str] = []
+
+    def fake_urlopen(req: object, timeout: float = 0.0) -> _FakeResp:
+        calls.append(getattr(req, "full_url", ""))
+        item = script[len(calls) - 1]
+        if isinstance(item, BaseException):
+            raise item
+        assert isinstance(item, bytes)
+        return _FakeResp(item)
+
+    monkeypatch.setattr(http_mod.urllib.request, "urlopen", fake_urlopen)
+    return calls
+
+
+def _http_error(code: int) -> Exception:
+    import urllib.error
+
+    return urllib.error.HTTPError("https://api.worldbank.org/x", code, "err", {}, None)  # type: ignore[arg-type]
+
+
+def test_worldbank_fetcher_retries_a_read_timeout(monkeypatch: pytest.MonkeyPatch) -> None:
+    body = json.dumps(_wb_envelope()).encode("utf-8")
+    calls = _scripted_urlopen(monkeypatch, [TimeoutError("The read operation timed out"), body])
+    slept: list[float] = []
+    fetcher = WorldBankFetcher(now=FIXED, sleep=slept.append)
+    rows = fetcher.fetch("worldbank:NY.GDP.MKTP.CD")
+    assert isinstance(rows, list) and len(rows) == 4
+    assert len(calls) == 2
+    assert slept == [WB_RETRY_BACKOFF[0]]
+
+
+def test_worldbank_fetcher_retries_5xx_and_429(monkeypatch: pytest.MonkeyPatch) -> None:
+    body = json.dumps(_wb_envelope()).encode("utf-8")
+    calls = _scripted_urlopen(monkeypatch, [_http_error(503), _http_error(429), body])
+    fetcher = WorldBankFetcher(now=FIXED, sleep=lambda _s: None)
+    rows = fetcher.fetch("worldbank:NY.GDP.MKTP.CD")
+    assert isinstance(rows, list) and len(rows) == 4
+    assert len(calls) == 3
+
+
+def test_worldbank_fetcher_gives_up_after_max_attempts(monkeypatch: pytest.MonkeyPatch) -> None:
+    calls = _scripted_urlopen(monkeypatch, [TimeoutError("timed out")] * WB_MAX_ATTEMPTS)
+    fetcher = WorldBankFetcher(now=FIXED, sleep=lambda _s: None)
+    with pytest.raises(FetchError, match=f"after {WB_MAX_ATTEMPTS} attempts"):
+        fetcher.fetch("worldbank:NY.GDP.MKTP.CD")
+    assert len(calls) == WB_MAX_ATTEMPTS
+
+
+def test_worldbank_fetcher_never_retries_a_client_error(monkeypatch: pytest.MonkeyPatch) -> None:
+    calls = _scripted_urlopen(monkeypatch, [_http_error(400)])
+    fetcher = WorldBankFetcher(now=FIXED, sleep=lambda _s: None)
+    with pytest.raises(FetchError, match="400"):
+        fetcher.fetch("worldbank:NY.GDP.MKTP.CD")
+    assert len(calls) == 1
