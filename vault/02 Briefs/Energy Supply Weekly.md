@@ -16,7 +16,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > a dated `## Changelog` line rather than forking a new file. Every claim links to the L1
 > note it rests on. (The 2026-12-07, 2026-12-08, 2026-12-09 and 2026-12-10 pulls, read against 2026-12-06, were
 > **three new weekly prints plus a refreshed road-fuel panel**. EU gas storage **fell to 3,811 Bcf** for the week
-> ending 2026-12-04 (−23 Bcf, a third straight draw, from 3,834 Bcf). US crude **rose to 424.56 million barrels**
+> ending 2026-12-04 (−23 Bcf, a third straight draw, from 3,834 Bcf). US crude **rose to 424.555 million barrels**
 > (+2.36 Mb, a fifth straight build, from 422.19 Mb). Spot crude moved to the 2026-12-04 price week: **Brent
 > $99.13/barrel (+3.9% w/w, from $95.43)** and **WTI $85.35/barrel (+3.1% w/w, from $82.78)**, so the spread
 > widened to ~$13.78 (was ~$12.65). The road-fuel panel advanced to a **2026-12-08 fetch** (was 2026-12-01), with
@@ -79,7 +79,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 - The crude-stock and spot-crude feeds advanced to the 2026-12-04 week on the 12-09 pull, gas storage followed on
   the 12-10 pull, and the road-fuel panel refreshed on 12-08. Gas storage drew again (3,811 Bcf, −23 Bcf), crude
-  stocks built again (424.56 Mb, +2.36 Mb), and both spot benchmarks rose — Brent $99.13 (+3.9%), WTI $85.35
+  stocks built again (424.555 Mb, +2.36 Mb), and both spot benchmarks rose — Brent $99.13 (+3.9%), WTI $85.35
   (+3.1%) — widening the spread to about $13.78. Pump prices mostly eased on the 12-08 fetch. No later weekly figure
   is published upstream yet. azimuth reports the recorded levels and moves and takes no view on where storage or
   prices go next
