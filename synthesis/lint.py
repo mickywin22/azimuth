@@ -33,6 +33,7 @@ aggregates. Empty list == clean.
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -246,6 +247,45 @@ def check_frontmatter_schema(fm: dict[str, str] | None) -> list[str]:
     return violations
 
 
+def load_surfaced_keys(registry_path: Path) -> frozenset[str]:
+    """The registry keys with ``surfaced: true``. Fails closed: an unreadable registry raises."""
+    try:
+        data = json.loads(registry_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"source registry unreadable: {registry_path}: {exc}") from exc
+    sources = data.get("sources") if isinstance(data, dict) else None
+    if not isinstance(sources, list):
+        raise ValueError(f"source registry has no 'sources' list: {registry_path}")
+    return frozenset(
+        str(s["key"])
+        for s in sources
+        if isinstance(s, dict) and s.get("surfaced") and s.get("key")
+    )
+
+
+def check_sources_surfaced(
+    fm: dict[str, str] | None, surfaced_keys: frozenset[str] | None
+) -> list[str]:
+    """Every key in the brief's ``sources:`` list must be a surfaced registry source.
+
+    A retired (``surfaced: false``) channel left in ``sources:`` reads to the curator as a
+    daily missing L1 note (W50: ``world-bank-indicators``, retired 2026-08-14, was reported
+    "missing all week"). Skipped when ``surfaced_keys`` is None (pure unit use, no registry).
+    """
+    if fm is None or surfaced_keys is None:
+        return []
+    raw = fm.get("sources", "").strip()
+    if raw.startswith("[") and raw.endswith("]"):
+        raw = raw[1:-1]
+    keys = [_unquote(k.strip()) for k in raw.split(",") if k.strip()]
+    return [
+        f"frontmatter sources lists '{key}', which is not a surfaced registry source "
+        "(retired or unknown) -- drop it so the curator does not expect its L1 note"
+        for key in keys
+        if key not in surfaced_keys
+    ]
+
+
 def check_evolve_not_duplicate(body: str) -> list[str]:
     """The brief must carry a ``## Changelog`` with >=1 dated line.
 
@@ -371,11 +411,13 @@ def lint_brief(
     *,
     changed_paths: list[str] | None = None,
     sources_root: Path | None = None,
+    surfaced_keys: frozenset[str] | None = None,
 ) -> list[str]:
     """Run every blocking synthesis check. Empty list == clean."""
     fm, body = split_frontmatter(text)
     violations: list[str] = []
     violations += check_frontmatter_schema(fm)
+    violations += check_sources_surfaced(fm, surfaced_keys)
     violations += check_claim_sourcing(body)
     violations += check_l1_links_exist(text, sources_root)
     violations += check_evolve_not_duplicate(body)

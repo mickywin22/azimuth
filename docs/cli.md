@@ -332,7 +332,8 @@ python scripts/check_synthesis.py --diff-base origin/main        # enforce the d
 ```
 Flags: `--brief PATH` (lint only that brief file, repeatable), `--diff-base REF` (git ref the
 changed-file diff guard runs against), `--briefs-root` / `--sources-root` (override the default
-`vault/` paths). **Layer:** Gate (`ci.yml`, L2) · See [synthesis.md](synthesis.md).
+`vault/` paths), `--registry PATH` (source registry a brief's `sources:` list is checked against:
+every key must be `surfaced: true`; an unreadable registry fails the lint). **Layer:** Gate (`ci.yml`, L2) · See [synthesis.md](synthesis.md).
 
 ### `check_synthesis_freshness.py` — weekly-cadence gate
 Reports which L2 briefs are stale versus the latest L1 ingest.

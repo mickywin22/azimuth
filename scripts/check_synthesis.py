@@ -26,7 +26,7 @@ _REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
 
-from synthesis.lint import RESERVED_FILES, lint_brief  # noqa: E402
+from synthesis.lint import RESERVED_FILES, lint_brief, load_surfaced_keys  # noqa: E402
 
 
 def _changed_paths(diff_base: str) -> list[str] | None:
@@ -49,12 +49,20 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="azimuth L2 synthesis lint (spec.md F2)")
     parser.add_argument("--briefs-root", default="vault/02 Briefs")
     parser.add_argument("--sources-root", default="vault/01 Sources")
+    parser.add_argument("--registry", default="sources/registry.json")
     parser.add_argument("--brief", action="append", help="lint only this brief (repeatable)")
     parser.add_argument("--diff-base", help="git ref to enforce the diff guard against")
     args = parser.parse_args()
 
     briefs_root = (_REPO_ROOT / args.briefs_root).resolve()
     sources_root = (_REPO_ROOT / args.sources_root).resolve()
+    # Fail closed: a brief's sources: list is checked against the live registry; an
+    # unreadable registry is a lint failure, never a silent skip.
+    try:
+        surfaced_keys = load_surfaced_keys((_REPO_ROOT / args.registry).resolve())
+    except ValueError as exc:
+        print(f"synthesis-lint: FAIL — {exc}")
+        return 1
 
     if args.brief:
         briefs = [Path(b) if Path(b).is_absolute() else _REPO_ROOT / b for b in args.brief]
@@ -81,6 +89,7 @@ def main() -> int:
             text,
             changed_paths=None if diff_done else changed_paths,
             sources_root=sources_root,
+            surfaced_keys=surfaced_keys,
         )
         diff_done = True  # diff guard is repo-wide; attribute it to the first brief only
         # A --brief outside the repo (e.g. a brief pulled from git history) is shown absolute.

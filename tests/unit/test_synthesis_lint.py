@@ -17,8 +17,10 @@ from synthesis.lint import (
     check_frontmatter_schema,
     check_l1_links_exist,
     check_no_repeated_headings,
+    check_sources_surfaced,
     find_wikilinks,
     lint_brief,
+    load_surfaced_keys,
     split_frontmatter,
 )
 
@@ -360,3 +362,61 @@ def test_cli_fails_a_duplicated_brief_outside_the_repo(tmp_path: Path) -> None:
     assert run.returncode == 1, run.stdout + run.stderr
     assert "repeated section heading" in run.stdout
     assert str(brief) in run.stdout
+
+
+# --- sources: names only surfaced registry keys (W50) ----------------------------------------
+# The Macro & Markets brief kept the retired world-bank-indicators channel (surfaced:false since
+# 2026-08-14) in its ``sources:`` list, so the daily curator read "no world-bank-indicators note
+# all week" as a pipeline gap and kept filing it. A brief may only list a source that ingests.
+SURFACED = frozenset({"natural-gas-storage-eu", "crude-oil-inventories"})
+
+
+def test_sources_surfaced_clean() -> None:
+    fm, _ = split_frontmatter(CLEAN_BRIEF)
+    assert check_sources_surfaced(fm, SURFACED) == []
+
+
+def test_sources_surfaced_flags_a_retired_source() -> None:
+    fm, _ = split_frontmatter(
+        CLEAN_BRIEF.replace(
+            "crude-oil-inventories]", "crude-oil-inventories, world-bank-indicators]"
+        )
+    )
+    violations = check_sources_surfaced(fm, SURFACED)
+    assert len(violations) == 1 and "world-bank-indicators" in violations[0]
+
+
+def test_sources_surfaced_skipped_without_registry() -> None:
+    fm, _ = split_frontmatter(CLEAN_BRIEF.replace("crude-oil-inventories]", "ghost]"))
+    assert check_sources_surfaced(fm, None) == []
+
+
+def test_lint_brief_wires_sources_surfaced() -> None:
+    text = CLEAN_BRIEF.replace("crude-oil-inventories]", "crude-oil-inventories, ghost]")
+    assert any("ghost" in v for v in lint_brief(text, surfaced_keys=SURFACED))
+
+
+def test_load_surfaced_keys_reads_the_registry() -> None:
+    keys = load_surfaced_keys(REPO_ROOT / "sources" / "registry.json")
+    assert "world-bank-gdp" in keys
+    assert "world-bank-indicators" not in keys  # retired channel, surfaced:false
+
+
+def test_load_surfaced_keys_fails_closed(tmp_path: Path) -> None:
+    import pytest
+
+    bad = tmp_path / "registry.json"
+    bad.write_text("{not json", encoding="utf-8")
+    with pytest.raises(ValueError, match="registry"):
+        load_surfaced_keys(bad)
+    with pytest.raises(ValueError, match="registry"):
+        load_surfaced_keys(tmp_path / "missing.json")
+
+
+def test_live_briefs_list_only_surfaced_sources() -> None:
+    keys = load_surfaced_keys(REPO_ROOT / "sources" / "registry.json")
+    for brief in sorted((REPO_ROOT / "vault" / "02 Briefs").glob("*.md")):
+        fm, _ = split_frontmatter(brief.read_text(encoding="utf-8"))
+        if fm is None or not fm.get("sources", "").strip():
+            continue
+        assert check_sources_surfaced(fm, keys) == [], brief.name
