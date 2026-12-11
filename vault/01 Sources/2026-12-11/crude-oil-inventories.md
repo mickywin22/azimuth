@@ -1,0 +1,18 @@
+---
+type: "L1-source"
+source: "U.S. EIA (Energy Information Administration)"
+source_key: "crude-oil-inventories"
+endpoint: "/api/economic/v1/get-crude-inventories"
+retrieved: "2026-12-11T23:17:23Z"
+license: "US-Gov-public-domain"
+attribution: "Data: U.S. EIA via WorldMonitor (api.worldmonitor.app)"
+---
+
+# U.S. EIA (Energy Information Administration)
+
+> L1 source pull — `crude-oil-inventories` from `/api/economic/v1/get-crude-inventories` at 2026-12-11T23:17:23Z. Verbatim transform; never edit by hand.
+
+| field | value |
+| --- | --- |
+| weeks | [{"period": "2026-12-04", "stocksMb": 424.555, "weeklyChangeMb": 2.361}, {"period": "2026-11-27", "stocksMb": 422.194, "weeklyChangeMb": 3.288}, {"period": "2026-11-20", "stocksMb": 418.906, "weeklyChangeMb": 1.109}, {"period": "2026-11-13", "stocksMb": 417.797, "weeklyChangeMb": 3.38}, {"period": "2026-11-06", "stocksMb": 414.417, "weeklyChangeMb": 4.657}, {"period": "2026-10-30", "stocksMb": 409.76, "weeklyChangeMb": -0.865}, {"period": "2026-10-23", "stocksMb": 410.625, "weeklyChangeMb": -1.892}, {"period": "2026-10-16", "stocksMb": 412.517, "weeklyChangeMb": -3.06}] |
+| latestPeriod | 2026-12-04 |

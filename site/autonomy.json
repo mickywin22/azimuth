@@ -1,14 +1,14 @@
 {
   "channels_surfaced": 24,
-  "days_operating": 179,
-  "est_llm_spend_usd": 15.36,
+  "days_operating": 180,
+  "est_llm_spend_usd": 15.42,
   "est_weekly_spend_usd": 0.6,
   "first_l1_day": "2026-06-15",
   "generated_from": "committed vault data (wall-clock independent)",
-  "l1_ingests_committed": 169,
-  "l1_source_notes": 3806,
+  "l1_ingests_committed": 170,
+  "l1_source_notes": 3830,
   "l2_briefs": 15,
-  "latest_l1_day": "2026-12-10",
+  "latest_l1_day": "2026-12-11",
   "spend_basis": "order-of-magnitude estimate \u2014 one small weekly LLM synthesis job; not metered billing data",
-  "weeks_operating": 25.6
+  "weeks_operating": 25.7
 }
