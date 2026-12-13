@@ -2,10 +2,10 @@
   "$note": "Captured snapshot of the COMPARED forecast/intelligence product for the azimuth benchmark (synthesis/benchmark.py). Quoted by product + capture date; NOT surfaced as an azimuth channel and NOT an L1 source. Refresh with pull_benchmark_foils.py.",
   "endpoint": "/api/forecast/v1/get-forecasts",
   "attribution": "WorldMonitor (api.worldmonitor.app) — model-generated forecast/assessment product",
-  "feed_generated_at": 1797109275441,
+  "feed_generated_at": 1797195801756,
   "feed_degraded": false,
-  "captured_at": "2026-12-12T21:59:04Z",
-  "n_forecasts_seen": 6,
+  "captured_at": "2026-12-13T21:21:07Z",
+  "n_forecasts_seen": 5,
   "topics": {
     "energy-supply": {
       "foil": {
@@ -13,39 +13,23 @@
         "domain": "market",
         "region": "Middle East",
         "title": "Oil price impact from Strait of Hormuz disruption",
-        "probability": 0.667,
-        "prior_probability": 0.6,
+        "probability": 0.4,
+        "prior_probability": 0.4,
         "confidence": 0.583,
         "time_horizon": "30d",
-        "trend": "rising",
+        "trend": "stable",
         "projections": {},
-        "scenario_short": "Oil price impact from Strait of Hormuz disruption (market, Middle East) — Probability: 67% | Confidence: 58% | Trend: rising | Horizon: 30d. Signal: Strait of Hormuz risk: critical; Oil sensitivity: 0.8; 6 headlines...",
-        "perspective_strategic": "Strategic: The critical Strait of Hormuz risk and high oil sensitivity (0.8) signal that any sustained disruption will directly translate into oil price volatility; the rising trend and 67% probability indicate traders are pricing in a non-trivial chance of disruption, but the 58% confidence suggests the evidence base is still thin.",
-        "perspective_contrarian": "Contrarian: The 58% confidence level and lack of directly matched reporting on a specific trigger event mean the path could reverse if no new hard signals emerge; the Saudi-Russia oil pact fracturing commentary (Reuters) could actually stabilize if both producers coordinate to keep flows open, and Japan's deepening ties suggest commercial actors are betting against a full disruption.",
-        "actor_lens": "Commodity traders: Price whether stress in Middle East becomes durable over the 30d. Rebalance positions if the probability path moves away from 67%.",
+        "scenario_short": "Oil price impact from Strait of Hormuz disruption will remain at moderate probability (40%) over the next 30 days, with Strait of Hormuz risk rated critical and oil sensitivity at 0.8, but the 58% confidence level and...",
+        "perspective_strategic": "The critical Strait of Hormuz risk and oil sensitivity of 0.8 indicate a moderate disruption path, but the 58% confidence level and stable trend suggest that the market is pricing in containment, with the 6% conflict cascade via Iran providing a limited escalation vector.",
+        "perspective_contrarian": "The 58% confidence level and the absence of more directly matched reporting on Middle East could prevent or reverse the outcome, as actors prioritize containment and the system drifts toward stabilization unless new hard signals emerge, potentially dropping the forecast to 32%.",
+        "actor_lens": "Commodity traders: Price whether stress in Middle East becomes durable over the 30d. Rebalance positions if the probability path moves away from 40%.",
         "top_signal": "Strait of Hormuz risk: critical"
       },
       "absence_reason": null
     },
     "supply-chain-inflation": {
-      "foil": {
-        "id": "fc-supply_chain-e4c82377",
-        "domain": "supply_chain",
-        "region": "Strait of Hormuz",
-        "title": "Supply chain disruption: Strait of Hormuz",
-        "probability": 0.583,
-        "prior_probability": 0.525,
-        "confidence": 0.25,
-        "time_horizon": "7d",
-        "trend": "rising",
-        "projections": {},
-        "scenario_short": "Strait of Hormuz disruption detected. For now, the base case stays near 61% over the 7d. Actors absorb the current evidence mix without a decisive break toward either shock or relief.",
-        "perspective_strategic": "Strait of Hormuz disruption detected is setting the strategic baseline, and the current 58% probability implies a live but not settled risk path.",
-        "perspective_contrarian": "No directly matched headlines are currently attached to Strait of Hormuz. If that restraint persists, the forecast can move below the current 58% baseline. Actors prioritize containment and the system drifts toward stabilization unless new hard signals emerge.",
-        "actor_lens": "Shipping operators: Keep critical flows through Strait of Hormuz functioning over the 7d. Adjust routing and contingency plans around Strait of Hormuz.",
-        "top_signal": "Strait of Hormuz disruption detected"
-      },
-      "absence_reason": null
+      "foil": null,
+      "absence_reason": "No maritime/inflation forecast in the feed this cycle — azimuth reports the observed energy-price facts it can see, not a disruption probability."
     },
     "seismic-infrastructure": {
       "foil": null,
