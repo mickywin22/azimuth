@@ -1770,7 +1770,8 @@
         "environmental-hazards",
         "geophysical",
         "humanitarian",
-        "macro-markets"
+        "macro-markets",
+        "public-health"
       ],
       "evidence": [
         {
@@ -4534,6 +4535,13 @@
       "target": "source:world-bank-unemployment",
       "cross_theme": false,
       "rel": "named-in"
+    },
+    {
+      "source": "entity:japan",
+      "target": "brief:public-health-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 0
     },
     {
       "source": "entity:china",

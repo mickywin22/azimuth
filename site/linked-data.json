@@ -5,12 +5,12 @@
   "data_base": "https://mickywin22.github.io/azimuth/data/",
   "counts": {
     "subjects": 3729,
-    "data_triples": 29891,
+    "data_triples": 29893,
     "schema_triples": 75,
     "classes": 3,
     "properties": 10,
     "concepts_shown": 41,
-    "restsOn_edges": 65,
+    "restsOn_edges": 67,
     "bridges": 23
   },
   "census": [
@@ -226,7 +226,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -297,7 +297,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -352,7 +352,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -407,7 +407,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -486,7 +486,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -565,7 +565,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -620,7 +620,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -675,7 +675,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -730,7 +730,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -809,7 +809,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -864,7 +864,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -919,7 +919,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T00:00:00Z",
+          "value": "2026-12-13T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -974,7 +974,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T04:00:00Z",
+          "value": "2026-12-13T04:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -1157,7 +1157,7 @@
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-10T04:00:00Z",
+          "value": "2026-12-13T04:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -1332,6 +1332,22 @@
           "dir": "out",
           "target": "key:wildfire-detections",
           "targetLabel": "wildfire-detections",
+          "targetClass": "L1-source"
+        },
+        {
+          "pred": "restsOn",
+          "label": "rests on",
+          "dir": "out",
+          "target": "key:world-bank-cpi",
+          "targetLabel": "world-bank-cpi",
+          "targetClass": "L1-source"
+        },
+        {
+          "pred": "restsOn",
+          "label": "rests on",
+          "dir": "out",
+          "target": "key:world-bank-gdp",
+          "targetLabel": "world-bank-gdp",
           "targetClass": "L1-source"
         },
         {
@@ -2913,6 +2929,14 @@
           "target": "brief:top5-answers",
           "targetLabel": "Top5 Answers",
           "targetClass": "L2-brief"
+        },
+        {
+          "pred": "restsOn",
+          "label": "feeds",
+          "dir": "in",
+          "target": "brief:world-watch-weekly",
+          "targetLabel": "World Watch Weekly",
+          "targetClass": "L2-brief"
         }
       ]
     },
@@ -2980,6 +3004,14 @@
           "dir": "in",
           "target": "brief:top5-answers",
           "targetLabel": "Top5 Answers",
+          "targetClass": "L2-brief"
+        },
+        {
+          "pred": "restsOn",
+          "label": "feeds",
+          "dir": "in",
+          "target": "brief:world-watch-weekly",
+          "targetLabel": "World Watch Weekly",
           "targetClass": "L2-brief"
         }
       ]
@@ -3352,7 +3384,8 @@
       "label": "world-bank-cpi",
       "briefs": [
         "Macro & Markets Weekly",
-        "Top5 Answers"
+        "Top5 Answers",
+        "World Watch Weekly"
       ]
     },
     {
@@ -3360,7 +3393,8 @@
       "label": "world-bank-gdp",
       "briefs": [
         "Macro & Markets Weekly",
-        "Top5 Answers"
+        "Top5 Answers",
+        "World Watch Weekly"
       ]
     },
     {
