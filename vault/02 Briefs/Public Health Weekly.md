@@ -3,7 +3,7 @@ title: Public Health Weekly
 type: L2-brief
 theme: public-health
 week: 2026-W50
-updated: 2026-12-10T00:00:00Z
+updated: 2026-12-13T00:00:00Z
 sources: [disease-outbreaks]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -15,58 +15,56 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > fleet role evolves this single note in place each cycle. azimuth reports **recorded disease
 > outbreak notifications** — the disease, the place, the case count and the alert level as the
 > reporting body published them — never a health prediction, never advice. Every claim links
-> to the L1 note it rests on. (This cycle absorbs the 2026-12-07, 2026-12-08, 2026-12-09 and 2026-12-10 pulls, read against 2026-12-06. The active slate
-> sat at **106 notifications on 12-06 and 12-07, 103 on 12-08, 101 on 12-09 and 104 on 12-10** (85 / 20 / 1 → 85 / 20 / 1 → 83 / 19 / 1 →
-> 83 / 17 / 1 → 86 / 17 / 1 watch / alert / warning). **Summed cases moved 196,986 → 196,986 → 196,876 → 176,669 → 205,802**
-> (+8,816 on the week): the 19,904-case Bangladesh measles alert left on 12-09, and a new **27,564-case Bangladesh measles
-> alert** entered on 12-10. The leaderboard stays led by the **28,151-case diphtheria alert in Nigeria**. Measles ended at **33**
-> (from 34), polio at **17** (from 16), diphtheria held at **15**, Ebola held at **7**; by country the US eased to **19**
-> (from 23) and Pakistan rose to **7** (from 5) [[disease-outbreaks]].)
+> to the L1 note it rests on. (This cycle absorbs the 2026-12-11, 2026-12-12 and 2026-12-13 pulls, read against 2026-12-10. The active slate
+> sat at **104 notifications on 12-10 and 12-11, 103 on 12-12 and 102 on 12-13** (86 / 17 / 1 → 85 / 18 / 1 → 84 / 18 / 1 →
+> 83 / 18 / 1 watch / alert / warning). **Summed cases moved 205,802 → 205,802 → 205,802 → 205,538** (−264 on the cycle): the only
+> case-carrying change was a **264-case Whooping Cough / Measles watch in Japan** leaving on 12-13. The leaderboard stays led by the
+> **28,151-case diphtheria alert in Nigeria**. Category counts held (measles **33**, polio **17**, diphtheria **15**, Ebola **7**), avian flu
+> eased to **4** (from 5), and the US (**19**) and Pakistan (**7**) held [[disease-outbreaks]].)
 
 ## This week at a glance
 
-- The WHO / CDC outbreak channel carries **104 active outbreak notifications** on the 2026-12-10 pull —
-  **86 watch / 17 alert / 1 warning** — down two from the 12-06 reading of 106 (85 / 20 / 1), via **106** on 12-07
-  (85 / 20 / 1), **103** on 12-08 (83 / 19 / 1) and **101** on 12-09 (83 / 17 / 1). There are pulls for each of 12-07, 12-08, 12-09 and 12-10
+- The WHO / CDC outbreak channel carries **102 active outbreak notifications** on the 2026-12-13 pull —
+  **83 watch / 18 alert / 1 warning** — down two from the 12-10 reading of 104 (86 / 17 / 1), via **104** on 12-11
+  (85 / 18 / 1) and **103** on 12-12 (84 / 18 / 1). There are pulls for each of 12-11, 12-12 and 12-13
   ([[disease-outbreaks]]).
-- **Summed case counts: 205,802** on 12-10 (12-06: 196,986), up 8,816. The path was flat on 12-07 (196,986), 196,876 on 12-08
-  (−110: Afghanistan polio 23, Senegal diphtheria 57, São Paulo measles 30 left), 176,669 on 12-09 (−20,207: the 19,904-case
-  Bangladesh measles alert and a 303-case Nigeria diphtheria alert left) and 205,802 on 12-10 (+29,133: 11 entries carrying 29,995 cases
-  against 5 departures carrying 862). No continuing row changed its case count or alert level on any day ([[disease-outbreaks]]).
+- **Summed case counts: 205,538** on 12-13 (12-10: 205,802), down 264. The path was flat at 205,802 on 12-11 and 12-12 (the
+  rows that came and went on those days all carry zero cases) and 205,538 on 12-13 (−264: the Japan Whooping Cough / Measles watch left).
+  No continuing row changed its case count or alert level on any day ([[disease-outbreaks]]).
 - **Methodology label steady:** `alertLevelMethodologyVersion` still reads **v2**, and the warning band holds at **1**, the
-  **global yellow-fever notification**. The alert band eased 20 → 19 → 17 as the two alert rows above left on 12-08 and 12-09, and the
-  watch band reads 86 on 12-10 (85 on 12-06). azimuth reports the bands as the feed labels them ([[disease-outbreaks]]).
-- **Highest single case counts** on 12-10: the **28,151-case diphtheria alert in Nigeria** leads, ahead of the new
-  **27,564-case Bangladesh measles alert**, the **25,269-case** and **22,328-case** Bangladesh measles alerts, the **22,000-case
-  Measles/Cholera watch in Yemen**, Bangladesh measles at **21,212** (watch), Mexico measles watches at **13,772** and **13,687**, and a
-  **12,042-case Malaria/Measles watch in Sudan**. The 19,904-case Bangladesh alert was on the 12-06 list and is gone from 12-09 ([[disease-outbreaks]]).
-- **Entries and exits:** 12-07 matched 12-06 record for record. 12-08 had one zero-case US measles watch enter and four rows leave
-  (Afghanistan polio, Senegal diphtheria, São Paulo measles, a zero-case Wisconsin measles watch). 12-09 had two exits and no entries.
-  12-10 was the busiest day: 11 entries (incl. Bangladesh measles 27,564, Russia measles 2,100, Nigeria diphtheria 242, two
-  Pakistan polio watches, a Syria polio watch, two US measles watches and a zero-case US measles watch) and 9 exits (incl. Pennsylvania measles 676,
-  Wisconsin measles 163, and zero-case US Covid, Salmonella and Rabies rows). No pull has a payload cap; the notes carry all rows ([[disease-outbreaks]]).
-- **Measles remains the largest category** at **33 of 104** (34 on 12-06), with **polio at 17** (16) and **diphtheria at
-  15** (15); Ebola holds 7, hepatitis A and avian flu 5 each, whooping cough 3 (2). **By country the United States stays most-cited, at 19**
-  (23 on 12-06), ahead of Pakistan (5 → 7), Nigeria (6, held), Bangladesh (4 → 5) and Syria (4 → 5); Russia rose to 4
-  (from 3) on the new 2,100-case measles watch. **4 notifications carry no country
+  **global yellow-fever notification**. The alert band rose 17 → 18 on 12-11 (a zero-case Ebola alert row labelled Congo - Kinshasa entered)
+  and held at 18; the watch band reads 83 on 12-13 (86 on 12-10). azimuth reports the bands as the feed labels them ([[disease-outbreaks]]).
+- **Highest single case counts** on 12-13 are unchanged from 12-10: the **28,151-case diphtheria alert in Nigeria** leads, ahead of the
+  **27,564-case**, **25,269-case** and **22,328-case** Bangladesh measles alerts, the **22,000-case Measles/Cholera watch in Yemen**,
+  Bangladesh measles at **21,212** (watch), Mexico measles watches at **13,772** and **13,687**, and a **12,042-case Malaria/Measles
+  watch in Sudan** ([[disease-outbreaks]]).
+- **Entries and exits:** 12-11 had two entries (a zero-case Ebola alert labelled Congo - Kinshasa and a zero-case US measles watch)
+  and two exits (a zero-case Ebola watch labelled Bunia and a zero-case US measles watch). 12-12 swapped one zero-case US measles watch
+  for another and lost a zero-case Cambodia avian-flu watch. 12-13 had no entries and one exit, the 264-case Japan row. No pull has a
+  payload cap; the notes carry all rows ([[disease-outbreaks]]).
+- **Measles remains the largest category** at **33 of 102** (33 on 12-10), with **polio at 17** (17) and **diphtheria at
+  15** (15); Ebola holds 7, hepatitis A 5, avian flu 4 (5), whooping cough 3. The categories are the feed's disease strings, so the
+  Japan row (Whooping Cough, Measles) sat in neither count. **By country the United States stays most-cited, at 19**
+  (19 on 12-10), ahead of Pakistan (7), Nigeria (6), Bangladesh (5) and Syria (5), all held. **4 notifications carry no country
   attribution** (held) — azimuth reports this as unattributed, not as a country ([[disease-outbreaks]]).
 
 ## Reading the week
 
-- The headcount moved 106 → 106 → 103 → 101 → 104, a net two-notification decline against 12-06; the alert band is down three
-  (20 → 17), the watch band is up one (85 → 86) and the warning band holds at one ([[disease-outbreaks]]).
-- **Summed cases rose 8,816 (196,986 → 205,802)** after a dip to 176,669 on 12-09. Two rows drive the swing: the 19,904-case
-  Bangladesh measles alert leaving (12-09) and the 27,564-case Bangladesh measles alert entering (12-10). A row entering or leaving is a
-  change in what the feed lists, not a recorded start or end of an outbreak ([[disease-outbreaks]]).
-- The **disease mix shifted slightly**: measles eased 34 → 33 → 32 → 33 and polio 16 → 15 → 17 (three new polio watches on 12-10 against one exit);
-  diphtheria went 15 → 14 → 13 → 15 (Senegal and a Nigeria alert left, then Nigeria and Pakistan watches entered); Ebola, hepatitis A and avian flu held;
-  whooping cough rose 2 → 3 with a Bangladesh watch ([[disease-outbreaks]]).
+- The headcount moved 104 → 104 → 103 → 102, a net two-notification decline against 12-10; the alert band is up one
+  (17 → 18), the watch band is down three (86 → 83) and the warning band holds at one ([[disease-outbreaks]]).
+- **Summed cases eased 264 (205,802 → 205,538)** on a single row, the Japan Whooping Cough / Measles watch leaving on 12-13; the
+  other days moved only zero-case rows. A row entering or leaving is a change in what the feed lists, not a recorded start or end of an
+  outbreak ([[disease-outbreaks]]).
+- The **disease mix was near-static**: measles, polio, diphtheria, Ebola, hepatitis A and whooping cough held;
+  avian flu eased 5 → 4 when a zero-case Cambodia watch left on 12-12. The Ebola count held at 7 while one zero-case row
+  changed label from Bunia (watch) to Congo - Kinshasa (alert) ([[disease-outbreaks]]).
 - azimuth records the notifications as the reporting body published them — disease category, country of
   notification (where attributed), case count and alert level — and attaches no assessment of risk,
-  spread or response. A measles-led slate of 104 notifications with summed cases of ~206,000, topped by
-  the Nigeria diphtheria alert, is what the WHO/CDC channel carried on the 2026-12-10 pull ([[disease-outbreaks]]).
+  spread or response. A measles-led slate of 102 notifications with summed cases of ~206,000, topped by
+  the Nigeria diphtheria alert, is what the WHO/CDC channel carried on the 2026-12-13 pull ([[disease-outbreaks]]).
 
 ## Changelog
+- 2026-12-14 — daily-ingest synthesis (2026-W50): absorbed the 12-11, 12-12 and 12-13 pulls against 12-10. Slate 104 → 104 → 103 → 102 (86 / 17 / 1 → 83 / 18 / 1 watch / alert / warning), methodology v2 steady. Summed cases 205,802 → 205,538 (−264, exactly the Japan Whooping Cough / Measles watch leaving 12-13); 12-11 and 12-12 moved only zero-case rows. Leaderboard still led by Nigeria diphtheria 28,151. Measles 33, polio 17, diphtheria 15, Ebola 7 held; avian flu 5 → 4; US 19, Pakistan 7, 4 unattributed; no pull capped ([[disease-outbreaks]]).
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls against 12-06. Slate 106 → 106 → 103 → 101 → 104 (85 / 20 / 1 → 86 / 17 / 1 watch / alert / warning), methodology v2 steady. Summed cases 196,986 → 205,802 (+8,816) via 196,876 and 176,669: the 19,904-case Bangladesh measles alert left 12-09, a 27,564-case Bangladesh measles alert entered 12-10 (11 in, 9 out that day). Leaderboard led by Nigeria diphtheria 28,151. Measles 34 → 33, polio 16 → 17, diphtheria 15, Ebola 7; US 23 → 19, Pakistan 5 → 7, 4 unattributed; no pull capped ([[disease-outbreaks]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls against 12-03. Slate 106 → 105 → 106 → 106 (84 / 21 / 1 → 85 / 20 / 1 watch / alert / warning), methodology v2 steady. Summed cases 197,034 → 196,986 (−48, exactly the Nigeria diphtheria watch that left on 12-04); 12-05 and 12-06 identical. Zero-case entries: dengue (Global) 12-04, Gaza meningitis 12-05; hantavirus alert left 12-04; Ebola alert rows re-listed 12-05. Leaderboard unchanged (Nigeria diphtheria 28,151). Measles 34, polio 16, diphtheria 16 → 15, Ebola 7; US 23, Nigeria 7 → 6, 4 unattributed ([[disease-outbreaks]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls (no 12-01 pull exists; ingest skipped that day). Slate eased 109 → 107 → 106 (87 → 84 watch, 20 → 21 alert, 2 → 1 warning), methodology v2 steady. Summed cases 217,192 → 197,034 (−20,158), chiefly the 19,835-case Bangladesh measles watch leaving; Nigeria diphtheria 28,151 still leads. Measles 37 → 34, Ebola 6 → 7 (Brazzaville alert entered), US 24 → 23; DR Congo Ebola warning left, yellow fever the lone warning [[disease-outbreaks]].
