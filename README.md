@@ -263,6 +263,8 @@ Split license:
 
 Worldmonitor source data is consumed via its public API (Path A, no fork → AGPL not triggered); per-source attribution ships in [`CREDITS.md`](CREDITS.md) and is enforced by the per-source guardrail (`scripts/check_sources.py`).
 
+Third-party packages that ship with the code are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
 ## Citing azimuth
 
 Machine-readable citation metadata lives in [`CITATION.cff`](CITATION.cff) — GitHub renders a

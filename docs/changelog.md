@@ -7,6 +7,11 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- **Licence check of the shipped packages (2026-12-15):** the blocking CI job `licences` runs
+  `scripts/check_licences.py` (rules: `scripts/licence_lint.py`, from project-template) and fails
+  naming a package with a denied (GPL, AGPL, non-commercial) or unknown licence.
+  `THIRD_PARTY_NOTICES.md` lists what ships: no third-party package today, so the
+  job guards the first runtime dependency that is added.
 - **The README now opens with a real animated hero, built deterministically (2026-07-13, KR2):**
   the README's "animated walkthrough" was only an *instruction* to generate `docs/assets/hero.gif`
   locally (needing `[demo]` extras + `playwright install chromium`), so the repo's own front door

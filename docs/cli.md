@@ -322,6 +322,17 @@ python scripts/check_sources.py
 ```
 **Layer:** Gate (`ci.yml`, L3) · See [source-guardrail.md](source-guardrail.md).
 
+### `check_licences.py` — licence check of the shipped packages
+
+Reads the licence of every Python runtime dependency and fails naming one that is denied (GPL, AGPL,
+non-commercial) or unknown. The rules live in `licence_lint.py` (a module, not a command). Azimuth
+ships no third-party package today, so the gate guards the first one.
+
+```bash
+python scripts/check_licences.py --python                                       # the CI check
+python scripts/check_licences.py --python --notices THIRD_PARTY_NOTICES.md      # rewrite the notices file
+```
+
 ### `check_synthesis.py` — synthesis lint
 The synthesis lint (spec.md F2) — CI + pre-commit entry point for the L2 curator rules.
 

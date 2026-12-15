@@ -81,3 +81,6 @@ _smoke/
 # project-template scaffold, unrelated to azimuth's public demonstrator purpose.
 .claude/settings.local.json
 .claude/dependency-cooldown-policy.md
+
+# CI scratch: the notices file the licences job regenerates (THIRD_PARTY_NOTICES.md is the kept one)
+THIRD_PARTY_NOTICES.generated.md
