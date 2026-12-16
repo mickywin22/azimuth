@@ -346,7 +346,7 @@
           "theme": "geophysical",
           "source": "earthquakes",
           "day": "2026-12-16",
-          "text": "\u20266.1878, \"longitude\": 151.2795}, \"magnitude\": 5.1, \"occurredAt\": 1797185712991, \"place\": \"144 km ESE of Kimbe, Papua New Guinea\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616\"}, {\"depthKm\":\u2026"
+          "text": "\u20269496, \"longitude\": 154.7383}, \"magnitude\": 4.5, \"occurredAt\": 1797417051788, \"place\": \"198 km SSW of Panguna, Papua New Guinea\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
@@ -385,14 +385,14 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u2026182294 | | Japan | JPN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.17253034260247 | | United Kingdom | GBR | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.88306881625999 | | United States |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
-          "text": "\u2026| 2025 | 3956067115771.63 | | Japan | JPN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4435162999976.94 | | United Kingdom | GBR | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4002587541846.01 | | United States | USA | GDP (current U\u2026"
+          "day": "2026-12-16",
+          "text": "\u2026| 2025 | 3908963178796.46 | | Japan | JPN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4435162999976.94 | | United Kingdom | GBR | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4008819486936.78 | | United States | USA | GDP (current U\u2026"
         },
         {
           "theme": "public-health",
@@ -440,7 +440,7 @@
           "theme": "environmental-hazards",
           "source": "radiation-observations",
           "day": "2026-12-16",
-          "text": "\u2026utingSources\": [\"RADIATION_SOURCE_EPA_RADNET\"], \"convertedFromCpm\": false, \"corroborated\": false, \"country\": \"United States\", \"delta\": 9.4, \"freshness\": \"RADIATION_FRESHNESS_LIVE\", \"id\": \"epa:PA:PHILADELPHIA:1797384960000\", \"location\u2026"
+          "text": "\u2026utingSources\": [\"RADIATION_SOURCE_EPA_RADNET\"], \"convertedFromCpm\": false, \"corroborated\": false, \"country\": \"United States\", \"delta\": 1.8, \"freshness\": \"RADIATION_FRESHNESS_LIVE\", \"id\": \"epa:PA:PHILADELPHIA:1797438960000\", \"location\u2026"
         },
         {
           "theme": "humanitarian",
@@ -451,14 +451,14 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u2026| United Kingdom | GBR | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.88306881625999 | | United States | USA | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2024 | 2.94952520485207 |"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
-          "text": "\u20264435162999976.94 | | United Kingdom | GBR | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4002587541846.01 | | United States | USA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 30769700000000 |"
+          "day": "2026-12-16",
+          "text": "\u20264435162999976.94 | | United Kingdom | GBR | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4008819486936.78 | | United States | USA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 30769700000000 |"
         },
         {
           "theme": "public-health",
@@ -525,7 +525,7 @@
           "theme": "geophysical",
           "source": "earthquakes",
           "day": "2026-12-16",
-          "text": "\u2026: 5.6486, \"longitude\": 125.4073}, \"magnitude\": 4.9, \"occurredAt\": 1797340311274, \"place\": \"3 km WNW of Nuing, Philippines\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br\"}, {\"depthKm\":\u2026"
+          "text": "\u2026.7919, \"longitude\": 126.5443}, \"magnitude\": 4.9, \"occurredAt\": 1797421896872, \"place\": \"27 km E of Marihatag, Philippines\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
@@ -576,7 +576,7 @@
           "theme": "prediction-markets",
           "source": "prediction-markets",
           "day": "2026-12-16",
-          "text": "\u20263690051, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Christopher Luxon be the next Prime Minister of New Zealand after the 2026 elections?\", \"url\": \"https://polymarket.com/event/next-prime-minister-of-new-zealand-174\", \"vo\u2026"
+          "text": "\u20267.37797, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Christopher Luxon be the next Prime Minister of New Zealand after the 2026 elections?\", \"url\": \"https://polymarket.com/event/next-prime-minister-of-new-zealand-174\", \"vo\u2026"
         }
       ]
     },
@@ -596,7 +596,7 @@
           "theme": "climate-signals",
           "source": "climate-anomalies",
           "day": "2026-12-16",
-          "text": "\u2026ipDelta\": -3, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -2.2, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"California\"}, {\"location\": {\"latitude\": 7, \"longitude\": -66}, \"period\": \"2026-12-10 to 2026-12-16\", \"precipDelta\": -0.6,\u2026"
+          "text": "\u2026ipDelta\": -3, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -2.1, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"California\"}, {\"location\": {\"latitude\": 7, \"longitude\": -66}, \"period\": \"2026-12-10 to 2026-12-16\", \"precipDelta\": -0.6,\u2026"
         }
       ]
     },
@@ -767,6 +767,7 @@
       "themes": [
         "energy-supply",
         "environmental-hazards",
+        "geophysical",
         "humanitarian",
         "infrastructure-watch",
         "public-health"
@@ -783,6 +784,12 @@
           "source": "natural-events",
           "day": "2026-12-16",
           "text": "\u2026any, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\u2026"
+        },
+        {
+          "theme": "geophysical",
+          "source": "earthquakes",
+          "day": "2026-12-16",
+          "text": "\u2026itude\": -29.559}, \"magnitude\": 5, \"occurredAt\": 1797396797389, \"place\": \"150 km ENE of Santa Cruz das Flores, Portugal\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
@@ -883,14 +890,14 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u20265402 | | France | FRA | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.943824761520197 | | Germany | DEU | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.17178770949721 | | India | IND | In\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
-          "text": "\u2026| 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3366315927447.33 | | Germany | DEU | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 5050922925047.05 | | India | IND | GDP (current US$) | NY\u2026"
+          "day": "2026-12-16",
+          "text": "\u2026| 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3379842729586.78 | | Germany | DEU | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 5118495916654.89 | | India | IND | GDP (current US$) | NY\u2026"
         }
       ]
     },
@@ -1010,13 +1017,13 @@
           "theme": "climate-signals",
           "source": "climate-anomalies",
           "day": "2026-12-16",
-          "text": "\u2026Delta\": -0.1, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -0.6, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"Ukraine\"}, {\"location\": {\"latitude\": 51, \"longitude\": 10}, \"period\": \"2026-12-10 to 2026-12-16\", \"precipDelta\": 1.8,\u2026"
+          "text": "\u2026Delta\": -0.2, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -0.6, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"Ukraine\"}, {\"location\": {\"latitude\": 51, \"longitude\": 10}, \"period\": \"2026-12-10 to 2026-12-16\", \"precipDelta\": 1.8,\u2026"
         },
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
           "day": "2026-12-16",
-          "text": "\u20266T02:12:41Z. Verbatim transform; never edit by hand. | field | value | | --- | --- | | events | [{\"country\": \"Ukraine\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 2, \"deathsHigh\": 75, \"deathsLow\": 2, \"h\u2026"
+          "text": "\u20266T17:03:50Z. Verbatim transform; never edit by hand. | field | value | | --- | --- | | events | [{\"country\": \"Ukraine\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 2, \"deathsHigh\": 75, \"deathsLow\": 2, \"h\u2026"
         },
         {
           "theme": "environmental-hazards",
@@ -1034,7 +1041,7 @@
           "theme": "prediction-markets",
           "source": "prediction-markets",
           "day": "2026-12-16",
-          "text": "\u2026sPrice\": 0.135, \"yesPriceChange24h\": 0.03}, {\"category\": \"\", \"closesAt\": 1798779540000, \"id\": \"who-will-visit-ukraine-by-december-31-20260729205841876\", \"liquidity\": 59144.14164, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"\u2026"
+          "text": "\u2026215, \"yesPriceChange24h\": 0.02, \"yesPriceChange7d\": -0.2}, {\"category\": \"\", \"closesAt\": 1814414340000, \"id\": \"ukraine-calls-a-referendum-on-peace-deal-with-russia-by-january-31\", \"liquidity\": 34315.2665, \"source\": \"MARKET_SOURC\u2026"
         }
       ]
     },
@@ -1287,14 +1294,14 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u2026--- | | China | CHN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.0595646916565402 | | France | FRA | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.943824761520197 | | Germany | DEU |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
-          "text": "\u2026-- | --- | --- | --- | --- | | China | CHN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3366315927447.33 | | Germany | DEU | GDP (current US$) |\u2026"
+          "day": "2026-12-16",
+          "text": "\u2026-- | --- | --- | --- | --- | | China | CHN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3379842729586.78 | | Germany | DEU | GDP (current US$) |\u2026"
         },
         {
           "theme": "public-health",
@@ -1431,7 +1438,7 @@
           "theme": "geophysical",
           "source": "earthquakes",
           "day": "2026-12-16",
-          "text": "\u2026longitude\": -96.469}, \"magnitude\": 5.1, \"occurredAt\": 1797199790130, \"place\": \"5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z\"}, {\"depthKm\":\u2026"
+          "text": "\u20264, \"longitude\": -93.887}, \"magnitude\": 5.4, \"occurredAt\": 1797400789675, \"place\": \"91 km SW of El Palmarcito, Mexico\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
@@ -1463,7 +1470,7 @@
           "theme": "climate-signals",
           "source": "climate-anomalies",
           "day": "2026-12-16",
-          "text": "\u2026Delta\": 1.8, \"severity\": \"ANOMALY_SEVERITY_MODERATE\", \"tempDelta\": 3.5, \"type\": \"ANOMALY_TYPE_WARM\", \"zone\": \"Europe\"}, {\"location\": {\"latitude\": 39, \"longitude\": 127}, \"period\": \"2026-12-10 to 2026-12-16\", \"precipDelta\": 2.6,\u2026"
+          "text": "\u2026ipDelta\": 1.8, \"severity\": \"ANOMALY_SEVERITY_MODERATE\", \"tempDelta\": 3, \"type\": \"ANOMALY_TYPE_WARM\", \"zone\": \"Europe\"}, {\"location\": {\"latitude\": 39, \"longitude\": 127}, \"period\": \"2026-12-10 to 2026-12-16\", \"precipDelta\": 2.6,\u2026"
         },
         {
           "theme": "energy-supply",
@@ -1499,25 +1506,25 @@
           "theme": "environmental-hazards",
           "source": "thermal-escalations",
           "day": "2026-12-16",
-          "text": "\u2026IGH\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": 1.6, \"countryCode\": \"RU\", \"countryName\": \"Russia\", \"firstDetectedAt\": \"2026-12-15T03:57:00.000Z\", \"frpDelta\": -20.7, \"id\": \"ru:68-5-80-0\\|Russia:2026121600\",\u2026"
+          "text": "\u2026IGH\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": 6.9, \"countryCode\": \"RU\", \"countryName\": \"Russia\", \"firstDetectedAt\": \"2026-12-15T19:19:00.000Z\", \"frpDelta\": 198.8, \"id\": \"ru:67-5-83-0\\|Russia:2026121615\",\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "wildfire-detections",
           "day": "2026-12-16",
-          "text": "\u2026\": \"active\", \"location\": {\"latitude\": 68.5246, \"longitude\": 79.95287}, \"possibleExplosion\": false, \"region\": \"Russia\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 339.16, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
+          "text": "\u2026: \"active\", \"location\": {\"latitude\": 67.54941, \"longitude\": 83.20397}, \"possibleExplosion\": false, \"region\": \"Russia\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 344.93, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
           "day": "2026-12-16",
-          "text": "\u202659.2538, \"longitude\": 163.9162}, \"magnitude\": 4.8, \"occurredAt\": 1797322091754, \"place\": \"48 km E of Ossora, Russia\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac\"}, {\"depthKm\":\u2026"
+          "text": "\u2026\"longitude\": 154.3261}, \"magnitude\": 5, \"occurredAt\": 1797414426959, \"place\": \"277 km SSW of Severo-Kuril\u2019sk, Russia\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "prediction-markets",
           "source": "prediction-markets",
           "day": "2026-12-16",
-          "text": "\u20267d\": -0.26}, {\"category\": \"\", \"closesAt\": 1814414340000, \"id\": \"ukraine-calls-a-referendum-on-peace-deal-with-russia-by-january-31\", \"liquidity\": 30802.41372, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Ukraine peace refer\u2026"
+          "text": "\u2026e7d\": -0.2}, {\"category\": \"\", \"closesAt\": 1814414340000, \"id\": \"ukraine-calls-a-referendum-on-peace-deal-with-russia-by-january-31\", \"liquidity\": 34315.2665, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Ukraine peace refere\u2026"
         },
         {
           "theme": "public-health",
@@ -1550,7 +1557,13 @@
           "theme": "environmental-hazards",
           "source": "wildfire-detections",
           "day": "2026-12-16",
-          "text": "\u2026: \"active\", \"location\": {\"latitude\": 36.96299, \"longitude\": 40.25287}, \"possibleExplosion\": false, \"region\": \"Turkey\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 367, \"confidence\": \"FIRE_CONFIDENCE_HIGH\", \"dayNight\u2026"
+          "text": "\u2026: \"active\", \"location\": {\"latitude\": 36.74887, \"longitude\": 39.56775}, \"possibleExplosion\": false, \"region\": \"Turkey\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 337.71, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
+        },
+        {
+          "theme": "geophysical",
+          "source": "earthquakes",
+          "day": "2026-12-16",
+          "text": "\u202638.2096, \"longitude\": 38.7375}, \"magnitude\": 4.5, \"occurredAt\": 1797417938117, \"place\": \"22 km NNE of Sincik, Turkey\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij\"}, {\"depthKm\":\u2026"
         }
       ]
     },
@@ -1802,7 +1815,7 @@
           "theme": "geophysical",
           "source": "earthquakes",
           "day": "2026-12-16",
-          "text": "\u2026de\": 27.4429, \"longitude\": 138.9595}, \"magnitude\": 5.7, \"occurredAt\": 1797382847281, \"place\": \"Bonin Islands, Japan region\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx\"}, {\"de\u2026"
+          "text": "\u2026tude\": 27.4159, \"longitude\": 138.92}, \"magnitude\": 5.7, \"occurredAt\": 1797382848563, \"place\": \"Bonin Islands, Japan region\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx\"}, {\"de\u2026"
         },
         {
           "theme": "humanitarian",
@@ -1813,14 +1826,14 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u2026949721 | | India | IND | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.39884954182294 | | Japan | JPN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.17253034260247 | | United Kingdom |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
-          "text": "\u2026| 2025 | 5050922925047.05 | | India | IND | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3956067115771.63 | | Japan | JPN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4435162999976.94 | | United Kingdom | GBR | GDP (current\u2026"
+          "day": "2026-12-16",
+          "text": "\u2026| 2025 | 5118495916654.89 | | India | IND | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3908963178796.46 | | Japan | JPN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4435162999976.94 | | United Kingdom | GBR | GDP (current\u2026"
         }
       ]
     },
@@ -1856,20 +1869,20 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u2026hand. | country | iso3 | indicator | indicator_code | date | value | | --- | --- | --- | --- | --- | --- | | China | CHN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.0595646916565402 | | France | FRA |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u2026hand. | country | iso3 | indicator | indicator_code | date | value | | --- | --- | --- | --- | --- | --- | | China | CHN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | N\u2026"
         },
         {
           "theme": "prediction-markets",
           "source": "prediction-markets",
           "day": "2026-12-16",
-          "text": "\u2026dity\": 238678.9272898, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Chen Min\u2019er be the next member of China\u2019s Politburo Standing Committee?\", \"url\": \"https://polymarket.com/event/next-member-of-chinas-politburo-standi\u2026"
+          "text": "\u2026ty\": 273292.222498047, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Chen Min\u2019er be the next member of China\u2019s Politburo Standing Committee?\", \"url\": \"https://polymarket.com/event/next-member-of-chinas-politburo-standi\u2026"
         }
       ]
     },
@@ -1944,14 +1957,14 @@
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "text": "\u20260197 | | Germany | DEU | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.17178770949721 | | India | IND | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.39884954182294 | | Japan | JPN | In\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-15",
-          "text": "\u20262025 | 3366315927447.33 | | Germany | DEU | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 5050922925047.05 | | India | IND | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3956067115771.63 | | Japan | JPN | GDP (current US$) | NY\u2026"
+          "day": "2026-12-16",
+          "text": "\u20262025 | 3379842729586.78 | | Germany | DEU | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 5118495916654.89 | | India | IND | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3908963178796.46 | | Japan | JPN | GDP (current US$) | NY\u2026"
         },
         {
           "theme": "public-health",
@@ -1977,7 +1990,7 @@
           "theme": "environmental-hazards",
           "source": "natural-events",
           "day": "2026-12-16",
-          "text": "\u2026: \"https://volcano.si.edu/volcano.cfm?vn=243018\", \"startedAt\": 1795132800000, \"title\": \"Pelorus Reef Volcano, Tonga\"}] | | fetchedAt | 1797386854527 | | dataAvailable | true |"
+          "text": "\u2026: \"https://volcano.si.edu/volcano.cfm?vn=243018\", \"startedAt\": 1795132800000, \"title\": \"Pelorus Reef Volcano, Tonga\"}] | | fetchedAt | 1797439058656 | | dataAvailable | true |"
         },
         {
           "theme": "geophysical",
@@ -2025,7 +2038,7 @@
           "theme": "energy-supply",
           "source": "crude-oil-inventories",
           "day": "2026-12-16",
-          "text": "--- type: \"L1-source\" source: \"U.S. EIA (Energy Information Administration)\" source_key: \"crude-oil-inventories\" endpoint: \"/api/economic/v1/get-crude-inventories\" retrieved: \"2026-12-16T02:12:41Z\" license\u2026"
+          "text": "--- type: \"L1-source\" source: \"U.S. EIA (Energy Information Administration)\" source_key: \"crude-oil-inventories\" endpoint: \"/api/economic/v1/get-crude-inventories\" retrieved: \"2026-12-16T17:03:50Z\" license\u2026"
         },
         {
           "theme": "energy-supply",
@@ -2058,13 +2071,13 @@
           "theme": "environmental-hazards",
           "source": "thermal-escalations",
           "day": "2026-12-16",
-          "text": "\u2026IGH\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": 8.4, \"countryCode\": \"IR\", \"countryName\": \"Iran\", \"firstDetectedAt\": \"2026-12-15T09:32:00.000Z\", \"frpDelta\": 106.7, \"id\": \"ir:31-0-48-0\\|Iran:2026121600\", \"l\u2026"
+          "text": "\u2026H\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": -17.5, \"countryCode\": \"IR\", \"countryName\": \"Iran\", \"firstDetectedAt\": \"2026-12-15T21:57:00.000Z\", \"frpDelta\": -156.4, \"id\": \"ir:27-5-52-5\\|Iran:2026121615\", \"\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "wildfire-detections",
           "day": "2026-12-16",
-          "text": "\u2026: \"active\", \"location\": {\"latitude\": 30.70924, \"longitude\": 50.11699}, \"possibleExplosion\": false, \"region\": \"Iran\", \"satellite\": \"N20\", \"source\": \"firms\"}, {\"brightness\": 344.67, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
+          "text": "\u2026: \"active\", \"location\": {\"latitude\": 31.27254, \"longitude\": 48.11501}, \"possibleExplosion\": false, \"region\": \"Iran\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 340.12, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
         },
         {
           "theme": "humanitarian",
@@ -2076,7 +2089,7 @@
           "theme": "prediction-markets",
           "source": "prediction-markets",
           "day": "2026-12-16",
-          "text": "\u2026esPriceChange24h\": 0.015, \"yesPriceChange7d\": -0.31}, {\"category\": \"\", \"closesAt\": 1798779540000, \"id\": \"will-iran-target-qatar-byptptpt\", \"liquidity\": 211.66283111, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Iran\u2026"
+          "text": "\u2026yesPriceChange24h\": 0.01, \"yesPriceChange7d\": -0.19}, {\"category\": \"\", \"closesAt\": 1798779540000, \"id\": \"will-iran-target-qatar-byptptpt\", \"liquidity\": 435.20433111, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Iran\u2026"
         }
       ]
     },
@@ -2102,7 +2115,7 @@
           "theme": "geophysical",
           "source": "earthquakes",
           "day": "2026-12-16",
-          "text": "\u20268.1591, \"longitude\": -177.9171}, \"magnitude\": 4.5, \"occurredAt\": 1797290175360, \"place\": \"292 km E of Levuka, Fiji\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67r\"}, {\"depthKm\":\u2026"
+          "text": "\u2026ude\": -24.3212, \"longitude\": 179.7991}, \"magnitude\": 4.5, \"occurredAt\": 1797386619769, \"place\": \"south of the Fiji Islands\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh\"}, {\"d\u2026"
         },
         {
           "theme": "humanitarian",
@@ -2132,6 +2145,12 @@
           "source": "fuel-prices",
           "day": "2026-12-16",
           "text": "\u2026\"usdPrice\": 1.6795, \"wowPct\": -0.65}, \"flag\": \"\ud83c\uddf5\ud83c\uddea\", \"fxRate\": 0.28755462169647217, \"gasoline\": null, \"name\": \"Peru (distributor)\"}, {\"code\": \"TH\", \"currency\": \"THB\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 38.64, \"observ\u2026"
+        },
+        {
+          "theme": "geophysical",
+          "source": "earthquakes",
+          "day": "2026-12-16",
+          "text": "\u2026ongitude\": -80.2337}, \"magnitude\": 4.5, \"occurredAt\": 1797389033043, \"place\": \"120 km WSW of Santiago de Cao, Peru\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
@@ -2194,18 +2213,6 @@
       ]
     },
     {
-      "id": "event:us6000uh7x",
-      "label": "M5.9 \u00b7 western Indian-Antarctic Ridge",
-      "kind": "entity",
-      "entity_kind": "event",
-      "theme": "geophysical",
-      "themes": [
-        "geophysical"
-      ],
-      "magnitude": 5.9,
-      "url": "sources/2026-12-16/earthquakes.html"
-    },
-    {
       "id": "event:us7000u6fx",
       "label": "M5.7 \u00b7 Bonin Islands, Japan region",
       "kind": "entity",
@@ -2227,6 +2234,18 @@
         "geophysical"
       ],
       "magnitude": 5.7,
+      "url": "sources/2026-12-16/earthquakes.html"
+    },
+    {
+      "id": "event:us7000u6hb",
+      "label": "M5.4 \u00b7 El Palmarcito, Mexico",
+      "kind": "entity",
+      "entity_kind": "event",
+      "theme": "geophysical",
+      "themes": [
+        "geophysical"
+      ],
+      "magnitude": 5.4,
       "url": "sources/2026-12-16/earthquakes.html"
     },
     {
@@ -3132,6 +3151,19 @@
     },
     {
       "source": "entity:portugal",
+      "target": "brief:geophysical-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 1
+    },
+    {
+      "source": "entity:portugal",
+      "target": "source:earthquakes",
+      "cross_theme": false,
+      "rel": "named-in"
+    },
+    {
+      "source": "entity:portugal",
       "target": "brief:humanitarian-watch-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
@@ -4172,7 +4204,13 @@
       "target": "brief:geophysical-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
-      "weight": 0
+      "weight": 1
+    },
+    {
+      "source": "entity:turkey",
+      "target": "source:earthquakes",
+      "cross_theme": false,
+      "rel": "named-in"
     },
     {
       "source": "entity:turkey",
@@ -4990,7 +5028,13 @@
       "target": "brief:geophysical-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
-      "weight": 0
+      "weight": 1
+    },
+    {
+      "source": "entity:peru",
+      "target": "source:earthquakes",
+      "cross_theme": false,
+      "rel": "named-in"
     },
     {
       "source": "entity:peru",
@@ -5059,12 +5103,6 @@
       "weight": 0
     },
     {
-      "source": "event:us6000uh7x",
-      "target": "brief:geophysical-weekly",
-      "cross_theme": false,
-      "rel": "reported-in"
-    },
-    {
       "source": "event:us7000u6fx",
       "target": "brief:geophysical-weekly",
       "cross_theme": false,
@@ -5085,6 +5123,18 @@
     {
       "source": "event:us7000u63y",
       "target": "entity:russia",
+      "cross_theme": false,
+      "rel": "located-in"
+    },
+    {
+      "source": "event:us7000u6hb",
+      "target": "brief:geophysical-weekly",
+      "cross_theme": false,
+      "rel": "reported-in"
+    },
+    {
+      "source": "event:us7000u6hb",
+      "target": "entity:mexico",
       "cross_theme": false,
       "rel": "located-in"
     },

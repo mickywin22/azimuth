@@ -4,8 +4,8 @@
   "ontology_iri": "https://mickywin22.github.io/azimuth/ontology",
   "data_base": "https://mickywin22.github.io/azimuth/data/",
   "counts": {
-    "subjects": 3772,
-    "data_triples": 30237,
+    "subjects": 3775,
+    "data_triples": 30261,
     "schema_triples": 75,
     "classes": 3,
     "properties": 10,
@@ -18,7 +18,7 @@
       "class": "L1-source",
       "label": "L1 source note",
       "comment": "A dated, raw open-data source note \u2014 Layer 1 (raw source Claude reads, never edits).",
-      "subjects": 3755,
+      "subjects": 3758,
       "concepts": 24
     },
     {
@@ -1388,7 +1388,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1456,7 +1456,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1532,7 +1532,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1608,7 +1608,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1692,7 +1692,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1768,7 +1768,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1836,7 +1836,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1912,7 +1912,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -1988,7 +1988,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2072,7 +2072,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2156,7 +2156,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2232,7 +2232,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2300,7 +2300,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2376,7 +2376,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2460,7 +2460,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2528,7 +2528,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2596,7 +2596,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2672,7 +2672,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2740,7 +2740,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2816,7 +2816,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-16T02:12:41Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2868,8 +2868,8 @@
       "id": "key:world-bank-cpi",
       "class": "L1-source",
       "label": "world-bank-cpi",
-      "path": "01 Sources/2026-12-15/world-bank-cpi.md",
-      "page": "sources/2026-12-15/world-bank-cpi.html",
+      "path": "01 Sources/2026-12-16/world-bank-cpi.md",
+      "page": "sources/2026-12-16/world-bank-cpi.html",
       "facts": [
         {
           "pred": "source",
@@ -2892,7 +2892,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-15T01:23:55Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2909,9 +2909,9 @@
         }
       ],
       "series": {
-        "instances": 110,
+        "instances": 111,
         "first": "2026-08-14",
-        "last": "2026-12-15"
+        "last": "2026-12-16"
       },
       "edges": [
         {
@@ -2944,8 +2944,8 @@
       "id": "key:world-bank-gdp",
       "class": "L1-source",
       "label": "world-bank-gdp",
-      "path": "01 Sources/2026-12-15/world-bank-gdp.md",
-      "page": "sources/2026-12-15/world-bank-gdp.html",
+      "path": "01 Sources/2026-12-16/world-bank-gdp.md",
+      "page": "sources/2026-12-16/world-bank-gdp.html",
       "facts": [
         {
           "pred": "source",
@@ -2968,7 +2968,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-15T01:23:55Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -2985,9 +2985,9 @@
         }
       ],
       "series": {
-        "instances": 105,
+        "instances": 106,
         "first": "2026-08-14",
-        "last": "2026-12-15"
+        "last": "2026-12-16"
       },
       "edges": [
         {
@@ -3071,8 +3071,8 @@
       "id": "key:world-bank-unemployment",
       "class": "L1-source",
       "label": "world-bank-unemployment",
-      "path": "01 Sources/2026-12-15/world-bank-unemployment.md",
-      "page": "sources/2026-12-15/world-bank-unemployment.html",
+      "path": "01 Sources/2026-12-16/world-bank-unemployment.md",
+      "page": "sources/2026-12-16/world-bank-unemployment.html",
       "facts": [
         {
           "pred": "source",
@@ -3095,7 +3095,7 @@
         {
           "pred": "retrieved",
           "label": "retrieved at",
-          "value": "2026-12-15T01:23:55Z",
+          "value": "2026-12-16T17:03:50Z",
           "datatype": "dateTime"
         },
         {
@@ -3112,9 +3112,9 @@
         }
       ],
       "series": {
-        "instances": 112,
+        "instances": 113,
         "first": "2026-08-14",
-        "last": "2026-12-15"
+        "last": "2026-12-16"
       },
       "edges": [
         {

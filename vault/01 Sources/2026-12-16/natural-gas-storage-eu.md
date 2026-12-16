@@ -3,14 +3,14 @@ type: "L1-source"
 source: "GIE AGSI+ (Gas Infrastructure Europe)"
 source_key: "natural-gas-storage-eu"
 endpoint: "/api/economic/v1/get-nat-gas-storage"
-retrieved: "2026-12-16T02:12:41Z"
+retrieved: "2026-12-16T17:03:50Z"
 license: "CC-BY-4.0"
 attribution: "Data: GIE AGSI+ via WorldMonitor (api.worldmonitor.app)"
 ---
 
 # GIE AGSI+ (Gas Infrastructure Europe)
 
-> L1 source pull — `natural-gas-storage-eu` from `/api/economic/v1/get-nat-gas-storage` at 2026-12-16T02:12:41Z. Verbatim transform; never edit by hand.
+> L1 source pull — `natural-gas-storage-eu` from `/api/economic/v1/get-nat-gas-storage` at 2026-12-16T17:03:50Z. Verbatim transform; never edit by hand.
 
 | field | value |
 | --- | --- |

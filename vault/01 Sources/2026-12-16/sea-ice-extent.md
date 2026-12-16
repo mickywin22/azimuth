@@ -3,14 +3,14 @@ type: "L1-source"
 source: "NSIDC / NOAA@NSIDC Sea Ice Index (satellite-passive-microwave sea-ice extent)"
 source_key: "sea-ice-extent"
 endpoint: "/api/climate/v1/get-ocean-ice-data"
-retrieved: "2026-12-16T02:12:41Z"
+retrieved: "2026-12-16T17:03:50Z"
 license: "US-Gov-public-domain"
 attribution: "Data: NSIDC Sea Ice Index via WorldMonitor (api.worldmonitor.app)"
 ---
 
 # NSIDC / NOAA@NSIDC Sea Ice Index (satellite-passive-microwave sea-ice extent)
 
-> L1 source pull — `sea-ice-extent` from `/api/climate/v1/get-ocean-ice-data` at 2026-12-16T02:12:41Z. Verbatim transform; never edit by hand.
+> L1 source pull — `sea-ice-extent` from `/api/climate/v1/get-ocean-ice-data` at 2026-12-16T17:03:50Z. Verbatim transform; never edit by hand.
 
 | field | value |
 | --- | --- |

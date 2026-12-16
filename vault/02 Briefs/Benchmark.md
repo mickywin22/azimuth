@@ -11,7 +11,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 # Benchmark — azimuth vs a forecast vs an intelligence feed
 
-> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-16T02:13:46Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
+> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-16T17:04:09Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
 
 ## EU / global energy supply security
 
@@ -25,17 +25,17 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **63% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
+> Assigns a **65% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-16T02:13:46Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-16T17:04:09Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 59% energy pressure and 74% state confirmation indicate a moderately strong transmission path from Red Sea disruption to energy repricing, but the absence of directly matched headlines (only 2 headlines mention Red Sea or linked entities) limits confidence in the current path.
+> The 60% energy supply shock pressure and 76% state confirmation, reinforced by 6 urgent critical signals and headlines on Iran tanker attacks, indicate a stable but elevated energy repricing risk at 65%.
 >
-> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 65%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-16T02:13:46Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-16T17:04:09Z*
 
 ### Scorecard
 
@@ -63,17 +63,17 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **63% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
+> Assigns a **65% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-16T02:13:46Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-16T17:04:09Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 59% energy pressure and 74% state confirmation indicate a moderately strong transmission path from Red Sea disruption to energy repricing, but the absence of directly matched headlines (only 2 headlines mention Red Sea or linked entities) limits confidence in the current path.
+> The 60% energy supply shock pressure and 76% state confirmation, reinforced by 6 urgent critical signals and headlines on Iran tanker attacks, indicate a stable but elevated energy repricing risk at 65%.
 >
-> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 65%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-16T02:13:46Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-16T17:04:09Z*
 
 ### Scorecard
 
@@ -96,7 +96,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### azimuth — observed facts (Geophysical)
 
-- Largest recorded event this week: M5.9 western Indian-Antarctic Ridge — one of 33 events at or above M5 USGS logged, an observed record ([[earthquakes]])
+- Largest recorded event this week: M5.7 Bonin Islands, Japan region — one of 34 events at or above M5 USGS logged, an observed record ([[earthquakes]])
 - azimuth reports what USGS RECORDED, never what may happen next — a sourced, neutral record of seismicity, regenerable from the open USGS feed ([[earthquakes]])
 
 ### FORECAST product — model projection (compared)
