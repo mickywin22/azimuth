@@ -3,7 +3,7 @@ title: Benchmark — Facts vs Forecast vs Intelligence
 type: L2-brief
 theme: cross-theme
 week: 2026-W51
-updated: 2026-12-15T04:00:00Z
+updated: 2026-12-16T04:00:00Z
 sources: [crude-oil-inventories, earthquakes, energy-prices, natural-gas-storage-eu]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources; the forecast/intelligence columns quote WorldMonitor as the COMPARED product, not an azimuth channel
@@ -11,7 +11,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 # Benchmark — azimuth vs a forecast vs an intelligence feed
 
-> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-15T01:25:31Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
+> *Why not just read a forecast or an intelligence feed?* Here is the same world-topic through three columns: **azimuth** (observed facts from the live bundle, every claim linked to its L1 source), a **FORECAST** product (a model probability), and an **INTELLIGENCE** product (an analyst assessment). It is a fair contrast, not a strawman: azimuth wins on provenance, neutrality and reproducibility; a forecast / intel feed legitimately wins on **forward-looking coverage** — it predicts, azimuth reports what already happened. The forecast / intelligence columns quote WorldMonitor as the *compared product* (captured 2026-12-16T02:13:46Z), deliberately NOT a clickable L1 link — because that is exactly the difference.
 
 ## EU / global energy supply security
 
@@ -25,17 +25,17 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **62% probability** over 30d that “Energy repricing risk from Afghanistan security escalation state” — confidence 75%, trend stable.
+> Assigns a **63% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-15T01:25:31Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-16T02:13:46Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> The 61% pressure and 76% state confirmation signal a durable energy supply shock path, with 5 urgent critical signals reinforcing the link, but the 75% confidence level leaves room for reversal without new matched reporting.
+> The 59% energy pressure and 74% state confirmation indicate a moderately strong transmission path from Red Sea disruption to energy repricing, but the absence of directly matched headlines (only 2 headlines mention Red Sea or linked entities) limits confidence in the current path.
 >
-> Actor lens: Commodity traders: Price whether stress in Afghanistan becomes durable over the 30d. Rebalance positions if the probability path moves away from 62%.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-15T01:25:31Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-16T02:13:46Z*
 
 ### Scorecard
 
@@ -63,17 +63,17 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### FORECAST product — model projection (compared)
 
-> Assigns a **41% probability** over 7d that “Supply chain disruption: Strait of Hormuz” — confidence 25%, trend stable.
+> Assigns a **63% probability** over 30d that “Energy repricing risk from Red Sea maritime disruption state” — confidence 75%, trend stable.
 >
-> — *WorldMonitor forecast feed (model projection), captured 2026-12-15T01:25:31Z*
+> — *WorldMonitor forecast feed (model projection), captured 2026-12-16T02:13:46Z*
 
 ### INTELLIGENCE product — analyst assessment (compared)
 
-> Strait of Hormuz disruption detected is setting the strategic baseline, and the current 41% probability implies a live but not settled risk path.
+> The 59% energy pressure and 74% state confirmation indicate a moderately strong transmission path from Red Sea disruption to energy repricing, but the absence of directly matched headlines (only 2 headlines mention Red Sea or linked entities) limits confidence in the current path.
 >
-> Actor lens: Shipping operators: Keep critical flows through Strait of Hormuz functioning over the 7d. Adjust routing and contingency plans around Strait of Hormuz.
+> Actor lens: Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 63%.
 >
-> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-15T01:25:31Z*
+> — *WorldMonitor intelligence assessment (analyst judgement), captured 2026-12-16T02:13:46Z*
 
 ### Scorecard
 
@@ -96,7 +96,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 
 ### azimuth — observed facts (Geophysical)
 
-- Largest recorded event this week: M5.9 western Indian-Antarctic Ridge — one of 32 events at or above M5 USGS logged, an observed record ([[earthquakes]])
+- Largest recorded event this week: M5.9 western Indian-Antarctic Ridge — one of 33 events at or above M5 USGS logged, an observed record ([[earthquakes]])
 - azimuth reports what USGS RECORDED, never what may happen next — a sourced, neutral record of seismicity, regenerable from the open USGS feed ([[earthquakes]])
 
 ### FORECAST product — model projection (compared)
@@ -296,3 +296,4 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - 2026-12-12 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-12 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-13 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-13 live bundle (2026-W50); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
 - 2026-12-15 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-15 live bundle (2026-W51); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
+- 2026-12-16 — regenerated the facts-vs-forecast-vs-intelligence benchmark from the 2026-12-16 live bundle (2026-W51); 3 head-to-head topics, every azimuth claim L1-sourced, foil snapshot quoted as the compared product.
