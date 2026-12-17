@@ -2,8 +2,8 @@
 title: Climate Signals Weekly
 type: L2-brief
 theme: climate-signals
-week: 2026-W50
-updated: 2026-12-13T00:00:00Z
+week: 2026-W51
+updated: 2026-12-17T00:00:00Z
 sources: [climate-anomalies, co2-monitoring, sea-ice-extent]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -17,93 +17,99 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > recorded regional temperature/precipitation anomalies — never a forecast of what the climate
 > will do. Every claim links to the L1 note it rests on. This brief reads three independent
 > instrument channels at once (atmospheric chemistry, the cryosphere/ocean, regional reanalysis)
-> for the week 2026-12-07 to 2026-12-13 (the 2026-12-11, 12-12 and 12-13 pulls, read against the 2026-12-10 pull;
-> all three sources are present on every day). The regional map **kept narrowing and lost its last EXTREME cell** — the
-> mean anomaly went **+1.67 °C (12-10) → +1.58 → +1.49 → +1.49 °C (12-13)**, **East Asia** eased from EXTREME to MODERATE
-> on 12-12 (+6.0 → +5.5 → +4.8 → **+4.4 °C**) so the 12-12 and 12-13 maps carry **no EXTREME cell**, and the feed held
-> **17 zones**. The Arctic extent **climbed 10.50 → 10.55 → 10.67 → 10.67 million km²** while its anomaly narrowed
-> **−2.01 → −1.97 → −1.91 → −1.91 million km²** with `arcticTrend` still **`record_low`**. The Mauna Loa line **repeated
-> 431.34 ppm** (measured 2026-12-08) on 12-11, then read **429.75 ppm** (measured 2026-12-10) on 12-12 and 12-13 — the first
-> lower print this cycle; mean **sea level held at 117.4 mm**. The 12-13 map reads **12 warm / 3 cold / 2 mixed** with
-> **0 EXTREME** cells ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
+> for the week 2026-12-11 to 2026-12-17 (the 2026-12-15, 12-16 and 12-17 pulls, read against the 2026-12-13 pull; there
+> is no 2026-12-14 pull; all three sources are present on every pulled day). The regional map **cooled sharply and
+> flipped three zones cold** — the mean anomaly went **+1.49 °C (12-13) → +1.35 → +1.24 → +0.93 °C (12-17)**, **Greenland**
+> fell from MODERATE warm to cold (+4.2 → +3.3 → +1.7 → **−0.7 °C**), the **Tibetan Plateau** from +3.5 to **−0.3 °C** and the
+> **North Atlantic** from +1.4 to **0.0 °C** (typed cold), while **Europe** rose into MODERATE (+0.8 → +2.9 → +3.0 → **+3.0 °C**
+> from 12-16); the feed held **17 zones**. The Arctic extent **climbed 10.67 → 10.87 → 11.01 → 11.03 million km²** while its
+> anomaly moved **−1.91 → −1.72 → −1.76 → −1.85 million km²** and `arcticTrend` went from `record_low` to **`below_average`**
+> on 12-15 and 12-16 and back to **`record_low`** on 12-17. The Mauna Loa line **rose 429.75 → 430.04 → 430.04 → 430.52 ppm**
+> (measured 2026-12-10, 12-13, a re-serve of 12-13, then **2026-12-15**), and on 12-17 the feed also rolled its **monthly
+> average to 429.18 ppm for 2026-11**; mean **sea level fell 117.4 → 116.7 mm** on 12-17. The 12-17 map reads **10 warm / 6 cold
+> / 1 mixed** with **0 EXTREME** cells ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
 
 ## This week at a glance
 
-- The atmospheric baseline **eased back**: co2-monitoring repeated **431.34 ppm** (measured 2026-12-08) on 12-11 (a stale
-  re-serve upstream), then printed **429.75 ppm** (measured 2026-12-10) on 12-12, repeated unchanged on 12-13 — **1.59 ppm
-  below** the 12-10 value and 0.88 ppm below the 430.63 of 12-06. The year-ago reference moved from 427.23 to **427.29 ppm**
-  on 12-12 (gap 4.11 → **2.46 ppm**); the monthly average held at **426.69 ppm for 2026-10** and annual growth at
-  +2.84 ppm/yr ([[co2-monitoring]]).
-- Arctic extent **rose to 10.67 million km² (12-12 and 12-13, measured 2026-12-11)** from 10.50 on 12-10, via 10.55 on
-  12-11 (measured 12-10), while the anomaly **narrowed from −2.01 to −1.97, then −1.91 million km²**; the 12-13 pull
-  carried the same measurement as 12-12. Mean sea level held at **117.4 mm**, SST at +0.61 °C and ocean heat at 228.45 ZJ
-  ([[sea-ice-extent]]).
-- The regional channel's week rolled **2026-12-05 → 12-11, 12-06 → 12-12, then 2026-12-07 → 12-13**, with **17** zones every
-  day. 12-11 **11 warm / 4 cold / 2 mixed**, severity **12 NORMAL / 4 MODERATE / 1 EXTREME** (mean **+1.58 °C**); 12-12 **11 / 4
-  / 2**, **12 / 5 / 0** (**+1.49 °C**); 12-13 **12 warm / 3 cold / 2 mixed**, **12 / 5 / 0** (**+1.49 °C**), Europe turning
-  warm (−0.5 → +0.8 °C) ([[climate-anomalies]]).
-- Net since 12-10: CO2 down 1.59 ppm after a stale day, the Arctic extent up 0.17 million km² with its deficit narrower by
-  0.10, sea level flat, and the regional map losing its one EXTREME cell and 0.18 °C of mean anomaly — three independent
-  instrument reads, none forecasting what comes next ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
+- The atmospheric baseline **stepped up twice**: co2-monitoring printed **430.04 ppm** (measured 2026-12-13) on 12-15,
+  re-served the same value and measurement stamp on 12-16, then **430.52 ppm** (measured 2026-12-15) on 12-17 — **+0.77 ppm**
+  over the 429.75 of 12-13. The year-ago reference moved from 427.29 to **427.15 ppm** on 12-15 and **427.13 ppm** on 12-17 (gap
+  2.46 → 2.89 → **3.39 ppm**). On 12-17 the monthly average moved from 426.69 ppm (2026-10) to **429.18 ppm for 2026-11**
+  (anomaly +2.72 ppm), methane read **1,933.73 ppb** (was 1,936.37) and nitrous oxide **340.03 ppb** (was 340.02); annual
+  growth held at +2.84 ppm/yr ([[co2-monitoring]]).
+- Arctic extent **rose to 11.03 million km² (12-17, measured 2026-12-15)** from 10.67, via 10.87 (12-15, measured 12-12) and
+  11.01 (12-16, measured 12-13), while the anomaly **narrowed to −1.72 and −1.76, then widened to −1.85 million km²** against
+  the −1.91 of 12-13. Mean sea level **fell to 116.7 mm** on 12-17 from 117.4, with SST at +0.61 °C and ocean heat at
+  228.45 ZJ unchanged ([[sea-ice-extent]]).
+- The regional channel's week rolled **2026-12-07 → 12-13 (baseline), 12-09 → 12-15, 12-10 → 12-16, then 2026-12-11 → 12-17**,
+  with **17** zones every day. 12-15 **12 warm / 3 cold / 2 mixed**, severity **14 NORMAL / 3 MODERATE / 0 EXTREME** (mean
+  **+1.35 °C**); 12-16 **12 / 3 / 2**, **15 / 2 / 0** (**+1.24 °C**); 12-17 **10 warm / 6 cold / 1 mixed**, **15 / 2 / 0**
+  (**+0.93 °C**) ([[climate-anomalies]]).
+- Net since 12-13: CO2 up 0.77 ppm, the Arctic extent up 0.36 million km² with its deficit first narrower then wider, sea level
+  down 0.7 mm, and the regional map losing 0.56 °C of mean anomaly and three warm zones to cold — three independent instrument
+  reads, none forecasting what comes next ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
 
 ## Atmospheric chemistry (Mauna Loa)
 
-- The co2-monitoring feed repeated **431.34 ppm** (measured 2026-12-08) on the 12-11 pull — nothing new since 12-09 — then
-  printed **429.75 ppm** (measured 2026-12-10) on 12-12, repeated unchanged on 12-13. The year-ago reference changed from 427.23
-  to **427.29 ppm** on 12-12. The **monthly average held at 426.69 ppm for 2026-10** (anomaly +1.82 ppm), the twelve-month trend
-  still running 2025-11 → 2026-10, and the recorded **annual growth rate held at +2.84 ppm/yr** ([[co2-monitoring]]).
-- At 429.75 ppm the recorded concentration sits about **53.5% above the 280 ppm pre-industrial baseline** the feed carries
-  (about 54% at 431.34); **methane held at 1,936.37 ppb** and **nitrous oxide at 340.02 ppb**, both unchanged across the 12-10,
-  12-11, 12-12 and 12-13 pulls ([[co2-monitoring]]).
+- The co2-monitoring feed printed **430.04 ppm** (measured 2026-12-13) on the 12-15 pull and the same value and measurement
+  stamp on 12-16 (the 12-16 retrieval added nothing new), then **430.52 ppm** (measured 2026-12-15) on 12-17. The year-ago
+  reference changed from 427.29 to **427.15 ppm** (12-15) and **427.13 ppm** (12-17). The **monthly average held at 426.69 ppm
+  for 2026-10** through 12-16 and then **moved to 429.18 ppm for 2026-11** (anomaly +2.72 ppm) on 12-17, when the twelve-month
+  trend window shifted to 2025-12 → 2026-11; the recorded **annual growth rate held at +2.84 ppm/yr** ([[co2-monitoring]]).
+- At 430.52 ppm the recorded concentration sits about **53.8% above the 280 ppm pre-industrial baseline** the feed carries
+  (about 53.5% at 429.75); **methane** read **1,936.37 ppb** through 12-16 and **1,933.73 ppb** on 12-17, and **nitrous oxide**
+  **340.02 ppb** through 12-16 and **340.03 ppb** on 12-17 ([[co2-monitoring]]).
 
 ## Cryosphere & ocean (sea-ice channel)
 
-- Arctic sea-ice extent is recorded **at 10.67 million km²** on 12-12 and 12-13 (measured 2026-12-11; the 12-13 pull added no
-  new measurement), up from **10.55** on 12-11 (measured 12-10) and **10.50** on 12-10 (measured 12-09). The anomaly
-  **narrowed from −2.01 to −1.97 and −1.91 million km²**; the 2026-12 month value therefore read 10.50 / −2.01 on 12-10, 10.55
-  / −1.97 on 12-11 and 10.67 / −1.91 on 12-12 and 12-13, the 2026-11 month unchanged at 9.80 million km² (−2.02) and 2026-10
-  at 7.84 (−1.88). `arcticTrend` read **`record_low` on every pull** this cycle ([[sea-ice-extent]]).
-- The same ocean channel reports mean **sea level at 117.4 mm above the 1993 reference** on all four pulls (recorded annual
-  rise 4.4 mm/yr, unchanged); the sea-surface-temperature anomaly **held at +0.61 °C** and ocean heat content (0–700 m)
-  **at 228.45 ZJ** ([[sea-ice-extent]]).
+- Arctic sea-ice extent is recorded **at 11.03 million km²** on 12-17 (measured 2026-12-15), up from **11.01** on 12-16
+  (measured 12-13), **10.87** on 12-15 (measured 12-12) and **10.67** on 12-13 (measured 12-11). The anomaly **narrowed from
+  −1.91 to −1.72 and −1.76, then widened to −1.85 million km²**; the 2026-12 month value therefore read 10.67 / −1.91 on 12-13,
+  10.87 / −1.72 on 12-15, 11.01 / −1.76 on 12-16 and 11.03 / −1.85 on 12-17, the 2026-11 month unchanged at 9.80 million km²
+  (−2.02) and 2026-10 at 7.84 (−1.88). `arcticTrend` read `record_low` on 12-13, **`below_average` on 12-15 and 12-16** and
+  **`record_low` again on 12-17** ([[sea-ice-extent]]).
+- The same ocean channel reports mean **sea level at 116.7 mm above the 1993 reference** on 12-17 (down from **117.4** on 12-13,
+  12-15 and 12-16; recorded annual rise 4.4 mm/yr, unchanged); the sea-surface-temperature anomaly **held at +0.61 °C** and ocean
+  heat content (0–700 m) **at 228.45 ZJ** ([[sea-ice-extent]]).
 
 ## Regional anomaly map (17 zones)
 
-- The climate-anomalies feed's week **rolled forward one day per pull to 2026-12-07 → 2026-12-13** with the same **17**
-  zones throughout, so these moves are readings, not coverage. The 12-10 map read **13 NORMAL / 3 MODERATE / 1 EXTREME** at
-  **+1.67 °C**; 12-11 **12 / 4 / 1** at **+1.58 °C**, 12-12 **12 / 5 / 0** at **+1.49 °C** and 12-13 **12 NORMAL / 5 MODERATE /
-  0 EXTREME** at **+1.49 °C**; the type split went 11 warm / 4 cold / 2 mixed → 11 / 4 / 2 → 11 / 4 / 2 → **12 warm / 3 cold
-  / 2 mixed** ([[climate-anomalies]]).
-- **East Asia** stayed the warmest cell but left EXTREME on 12-12 (+6.0 °C on 12-10 → +5.5 → +4.8 → **+4.4 °C**, MODERATE).
-  The **Tibetan Plateau** (+4.3 → +4.4 → +4.0 → **+3.5 °C**) and **South Asia** (+3.6 → +4.1 → +4.0 → **+3.4 °C**) stayed
-  MODERATE. **Greenland** kept rising (+2.8 → +3.0 → +3.6 → **+4.2 °C**, MODERATE from 12-11) and the **Horn of Africa** moved
-  +0.6 → +1.4 → +2.0 → **+2.4 °C**. Cells that cooled: the **Western Antarctic Ice Sheet** (+3.1 → +2.6 → +2.1 → **+1.7 °C**,
-  NORMAL from 12-11), the **Arctic** zone (+1.8 → +1.3 → +1.1 → **+1.1 °C**) and the **Sahel** (+2.1 → +1.8 → +1.3 → **+1.0 °C**)
-  ([[climate-anomalies]]).
-- The cold side **went from four cells to three on 12-13**: the **Middle East** (−1.1 → −1.6 → −2.0 → **−2.4 °C**) and
-  **California** (−2.0 → −2.5 → −2.6 → **−2.8 °C**) deepened, **Ukraine** eased (−1.4 → −1.5 → −1.2 → **−0.7 °C**), and
-  **Europe** crossed from cold to warm (−0.5 → −0.7 → −0.2 → **+0.8 °C**, typed warm on 12-13). The **Coral Triangle** stayed
-  **mixed** at **+2.6 °C** (MODERATE from 12-11, +2.5 °C on 12-13) and the **Congo Basin** stayed mixed (+1.9 → +2.1 → +1.9 →
-  **+2.1 °C**). Precipitation on 12-13: the **Coral Triangle** is the driest (−5.6 → −6.4 → −6.0 → **−6.0 mm**), then the
-  **Congo Basin (−3.6 mm)** and **California (−3.0 mm)**; the wettest are **East Asia (+3.9 mm, from +8.6)**, **Europe
-  (+2.6 mm)** and the **North Atlantic (+1.1 mm)** ([[climate-anomalies]]).
+- The climate-anomalies feed's week **rolled to 2026-12-09 → 12-15, 12-10 → 12-16 and 2026-12-11 → 12-17** with the same **17**
+  zones throughout, so these moves are readings, not coverage. The 12-13 map read **12 NORMAL / 5 MODERATE / 0 EXTREME** at
+  **+1.49 °C**; 12-15 **14 / 3 / 0** at **+1.35 °C**, 12-16 **15 / 2 / 0** at **+1.24 °C** and 12-17 **15 NORMAL / 2 MODERATE / 0
+  EXTREME** at **+0.93 °C**; the type split went 12 warm / 3 cold / 2 mixed → 12 / 3 / 2 → 12 / 3 / 2 → **10 warm / 6 cold / 1
+  mixed**. No zone read EXTREME on any pull ([[climate-anomalies]]).
+- **East Asia** stayed the warmest cell and MODERATE on every pull (+4.4 °C on 12-13 → +3.8 → +3.8 → **+3.2 °C**). **Europe** rose
+  into MODERATE (+0.8 → +2.9 → +3.0 → **+3.0 °C**, MODERATE from 12-16) and the **Horn of Africa** (+2.4 → +3.0 → +2.8 → **+2.9 °C**)
+  was MODERATE only on 12-15. The **Arctic** zone warmed (+1.1 → +2.1 → +2.5 → **+2.5 °C**). Cells that cooled: **Greenland** (+4.2 →
+  +3.3 → +1.7 → **−0.7 °C**, MODERATE to NORMAL on 12-16, typed cold on 12-17), the **Tibetan Plateau** (+3.5 → +1.5 → +0.9 → **−0.3
+  °C**, cold on 12-17), **South Asia** (+3.4 → +2.0 → +1.0 → **+0.1 °C**) and the **North Atlantic** (+1.4 → +0.4 → +0.1 → **0.0 °C**,
+  cold on 12-17) ([[climate-anomalies]]).
+- The cold side **went from three cells (12-13) to six on 12-17**: **Greenland** (−0.7 °C), the **Tibetan Plateau** (−0.3 °C) and the
+  **North Atlantic** (0.0 °C) joined **California** (−2.8 → −2.6 → −2.1 → **−2.0 °C**), the **Middle East** (−2.4 → −2.6 → −1.5 →
+  **−0.9 °C**) and **Ukraine** (−0.7 → −0.5 → −0.6 → **−0.2 °C**). The **Coral Triangle** was **mixed** through 12-16 (+2.5 → +2.4 →
+  +2.4 °C, MODERATE to NORMAL on 12-15) and was retyped to **warm at +2.1 °C** on 12-17; the **Congo Basin** stayed mixed (+2.1 → +2.2 →
+  +1.8 → **+1.6 °C**). Precipitation on 12-17: the **Congo Basin** is the driest (−3.6 → −3.5 → −3.8 → **−3.9 mm**), then **California
+  (−3.0 mm)** and the **Coral Triangle (−2.8 mm, from −6.0)**; the wettest are the **Middle East (+2.0 mm, from +0.6)**, **East Asia
+  (+2.0 mm, from +3.9)** and the **North Atlantic (+1.8 mm)** ([[climate-anomalies]]).
 
 ## Reading the week
 
-- Read together, the channels describe a recorded picture where the regional map **kept narrowing** while the slow baselines
-  split: a Mauna Loa line at **429.75 ppm** (monthly average 426.69 ppm for 2026-10, about 53.5% above pre-industrial,
-  +2.84 ppm/yr recorded growth), an Arctic extent **at 10.67 million km²** with its anomaly at **−1.91 million km²** and a
-  `record_low` flag, sea level at **117.4 mm** with SST holding at +0.61 °C, and a 17-zone map at **12 warm / 3 cold / 2
-  mixed** with **no EXTREME cell** and the mean anomaly at +1.49 °C. azimuth reports what the instruments measured — the
+- Read together, the channels describe a recorded picture where the slow baselines moved up a little and the regional map
+  **cooled and split**: a Mauna Loa line at **430.52 ppm** (monthly average 429.18 ppm for 2026-11, about 53.8% above
+  pre-industrial, +2.84 ppm/yr recorded growth), an Arctic extent **at 11.03 million km²** with its anomaly at **−1.85 million
+  km²** and a `record_low` flag, sea level at **116.7 mm** with SST holding at +0.61 °C, and a 17-zone map at **10 warm / 6 cold /
+  1 mixed** with **no EXTREME cell** and the mean anomaly at +0.93 °C. azimuth reports what the instruments measured — the
   value, the anomaly sign, the severity flag — and stops there; the editorial line keeps the brief to observed facts and
   excludes any projection of what follows ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
-- The synthesis value this cycle is the like-for-like spread: with the same 17 zones on every day, the warmest reading moved
-  from +6.0 °C (East Asia, 12-10) to +4.4 °C (12-13) while the coldest moved from −2.0 °C (California) to −2.8 °C
-  (California), so the map's range narrowed from **8.0 °C** to **7.2 °C** (8.0 on 12-11, 7.4 on 12-12). Meanwhile the Arctic
-  extent gained 0.17 million km² as its anomaly narrowed 0.10, and the CO2 feed's 12-11 and 12-13 pulls carried no fresh
-  print ([[climate-anomalies]], [[sea-ice-extent]], [[co2-monitoring]]).
+- The synthesis value this cycle is the like-for-like spread: with the same 17 zones on every pull, the warmest reading moved from
+  +4.4 °C (East Asia, 12-13) to +3.2 °C (12-17) while the coldest moved from −2.8 °C (California) to −2.0 °C (California), so the
+  map's range narrowed from **7.2 °C** to **5.2 °C** (6.4 on 12-15, 5.9 on 12-16). Meanwhile the Arctic extent gained 0.36
+  million km² while its anomaly widened 0.06 from the 12-13 value after narrowing on 12-15, and the CO2 feed's 12-16 pull
+  carried no fresh print ([[climate-anomalies]], [[sea-ice-extent]], [[co2-monitoring]]).
 
 ## Changelog
+- 2026-12-17 — daily-ingest synthesis (2026-W51): absorbed the 12-15, 12-16 and 12-17 pulls (all three sources present each day; read against 12-13, no 12-14 pull). CO2 430.04 ppm (measured 12-13) on 12-15, re-served 12-16, then 430.52 ppm (measured 12-15) on 12-17; year-ago 427.29 → 427.15 → 427.13, monthly average moved to 429.18 ppm for 2026-11 (from 426.69 for 2026-10), methane 1936.37 → 1933.73 ppb. Arctic extent 10.67 → 10.87 → 11.01 → 11.03 million km² with the anomaly −1.91 → −1.72 → −1.76 → −1.85 and arcticTrend record_low → below_average (12-15, 12-16) → record_low; sea level 117.4 → 116.7 mm, SST +0.61 °C and OHC 228.45 ZJ held. Regional week rolled to 12-11 → 12-17, 17 zones throughout, 10 warm / 6 cold / 1 mixed on 12-17, severity 15 / 2 / 0; mean +1.49 → +1.35 → +1.24 → +0.93 °C; East Asia +4.4 → +3.2 °C, Greenland +4.2 → −0.7, Tibetan Plateau +3.5 → −0.3, Europe +0.8 → +3.0 (MODERATE from 12-16), Coral Triangle retyped mixed → warm ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls (all three sources present each day; read against 12-06). CO2 431.89 ppm (measured 12-05) on 12-07, re-served 12-08, then 431.34 ppm (measured 12-08) on 12-09 and 12-10; year-ago 427.12 → 427.23, monthly 426.69 for 2026-10 held. Arctic extent 10.14 → 10.11 → 10.20 → 10.28 → 10.50 million km² with the anomaly −1.97 → −2.20 → −2.13 → −2.09 → −2.01 and arcticTrend now record_low from 12-07; sea level 118.2 → 117.4 mm on 12-08, SST +0.61 °C and OHC 228.45 ZJ held. Regional week rolled to 12-04 → 12-10, zone list 19 → 17 on 12-08 (Amazon, Australia, Southern Africa, Central Asia out; Sahel, Horn of Africa in), 11 warm / 4 cold / 2 mixed, severity 13 / 3 / 1; mean +1.79 → +1.69 → +1.79 → +1.71 → +1.67 °C; East Asia +6.0 °C the only EXTREME cell, Tibetan Plateau +6.1 → +4.3 MODERATE, Greenland −0.1 → +2.8, Middle East and California typed cold ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls (all three sources present each day). CO2 re-served 431.02 ppm (measured 11-29) on 12-04, then 430.63 ppm (measured 12-03) on 12-05 and 12-06; year-ago 426.91 → 427.12, monthly 426.69 for 2026-10 held. Arctic extent 10.04 → 10.12 → 10.14 million km² with the anomaly −1.91 → −1.90 → −1.97; sea level 118.3 → 118.2 mm, SST +0.61 °C and OHC 228.45 ZJ held. Regional week rolled to 11-30 → 12-06, 19 zones, 14 warm / 3 cold / 1 wet / 1 mixed, severity 12 / 5 / 2; mean +1.84 → +1.89 → +1.92 → +1.79 °C; East Asia +8.1 °C and Tibetan Plateau +6.1 °C stayed EXTREME, Greenland flipped from +4.2 to −0.1 °C, Australia, Western Antarctic Ice Sheet and North Atlantic flipped warm ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls (no 2026-12-01 L1 folder; read against 11-30). CO2 re-served 430.80 ppm (measured 11-28) on 12-02, then 431.02 ppm (measured 11-29) on 12-03; year-ago 427.10 → 426.91, monthly 426.69 for 2026-10 held. Arctic extent 9.54 → 9.80 → 10.04 million km² with the anomaly narrowing −2.20 → −2.02 → −1.91; sea level 118.3 mm, SST +0.61 °C and OHC 228.45 ZJ held. Regional week rolled to 11-27 → 12-03, 19 zones, 12 warm / 5 cold / 1 wet / 1 mixed, severity 9 / 8 / 2 (from 15 / 1 / 3); mean +0.33 → +1.96 (12-02) → +1.84 °C; East Asia flipped to EXTREME +7.4 °C, Europe (−0.9) and Ukraine (−4.1) left EXTREME cold, Greenland eased to MODERATE +4.2 ([[co2-monitoring]], [[sea-ice-extent]], [[climate-anomalies]]).
