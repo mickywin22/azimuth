@@ -2,8 +2,8 @@
 title: Macro & Markets Weekly
 type: L2-brief
 theme: macro-markets
-week: 2026-W50
-updated: 2026-12-13T00:00:00Z
+week: 2026-W51
+updated: 2026-12-17T00:00:00Z
 sources: [crypto-quotes, world-bank-gdp, world-bank-cpi, world-bank-unemployment]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,49 +16,53 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > market prices as observed facts** — a quote is what a market printed, recorded with its
 > change and its source — under the `no-investment-framing` caution: nothing here is advice,
 > a target, or a forecast. Every claim links to the L1 note it rests on.
-> Last updated from the 2026-12-13 pull. This cycle absorbs the 2026-12-11, 2026-12-12 and 2026-12-13 pulls,
-> read against 2026-12-10: after the 12-10 all-ten fall the crypto channel **dipped on 12-11, rose on 12-12 and edged
-> mixed on 12-13**: **Bitcoin $47,395 → $46,810 → $48,012 → $47,931** (−1.23%, +2.57%, −0.17%; +1.13% net vs 12-10),
-> **Ethereum $1,461.44 → $1,445.28 → $1,467.53 → $1,478.04** (+1.14% net), **Dogecoin $0.04766826 → $0.04725533 →
-> $0.04776329 → $0.04810381** (+0.91% net). Net vs 12-10, **7 of 10 assets are higher and 3 lower**: Avalanche +2.66% the
-> largest rise, Solana −1.58% the largest fall. The 12-11 pull printed **2 up / 8 down** vs 12-10, 12-12 **8 up / 2 down** and
-> 12-13 **7 up / 3 down**. The feed's own 24-hour change read **5 up / 5 down on 12-11, 9 up / 1 down on 12-12 and 8 up / 2
-> down on 12-13**. Bitcoin's $47,931 is still −15.81% below its 12-03 print of $56,932 and above the 12-05 low of $42,725,
-> and below the 12-09 print of $49,652. The World Bank Open Data channel's **GDP, CPI and unemployment values are
-> unchanged** and all three legs landed on 12-11, 12-12 and 12-13 (GDP and CPI still have no 12-10 note)
-> ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
+> Last updated from the 2026-12-17 pull. This cycle absorbs the 2026-12-15, 2026-12-16 and 2026-12-17 pulls,
+> read against 2026-12-13; there is no 2026-12-14 pull. After the mixed 12-13 edge the crypto channel **fell on 12-15 and
+> 12-16 and rebounded on 12-17**: **Bitcoin $47,931 → $45,560 → $42,807 → $45,662** (−4.95%, −6.04%, +6.67%; −4.73% net vs
+> 12-13), **Ethereum $1,478.04 → $1,389.18 → $1,310.44 → $1,440.11** (−2.57% net), **Dogecoin $0.04810381 → $0.0456212 →
+> $0.04286988 → $0.04609933** (−4.17% net). Net vs 12-13, **4 of 10 assets are higher and 6 lower**: Cardano +4.72% the
+> largest rise, Bitcoin −4.73% the largest fall. The 12-15 pull printed **1 up / 9 down** vs 12-13, 12-16 **1 up / 9 down** vs
+> 12-15 and 12-17 **10 up / 0 down** vs 12-16. The feed's own 24-hour change read **1 up / 9 down on 12-15, 1 up / 9 down on
+> 12-16 and 9 up / 1 down on 12-17**. Bitcoin's 12-16 print of $42,807 sat just 0.19% above the 12-05 low of $42,725, and its
+> 12-17 $45,662 is still −19.80% below the 12-03 print of $56,932 and −8.04% below the 12-09 print of $49,652. The World Bank
+> Open Data channel's **CPI and unemployment values are unchanged** on all three days, while **GDP changed on 12-16** for
+> France, Germany, India and the United Kingdom (China, Japan and the United States unchanged) and held at the new values on
+> 12-17 ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 
 ## This week at a glance
 
-- The CoinGecko-fed crypto channel's **2026-12-11 pull** (retrieved 23:17Z vs 22:27Z on 12-10) split **2 up / 8 down** against
-  12-10: **Avalanche $5.66** (+0.35%) and **BNB $444.35** (+0.18%) higher; **Solana $57.20** (−2.85%, the largest fall), **XRP
-  $0.772346** (−2.11%), **Bitcoin $46,810** (−1.23%), **Ethereum $1,445.28** (−1.11%), **Chainlink $7.20** (−1.10%), **Dogecoin
-  $0.04725533** (−0.87%), **TRON $0.267964** (−0.77%) and **Cardano $0.124884** (−0.47%, the smallest) lower ([[crypto-quotes]]).
-- The **2026-12-12 pull** (21:58Z) was **8 up / 2 down**: **Bitcoin $48,012** (+2.57%, the largest rise), **TRON $0.273** (+1.88%),
-  **BNB $452.11** (+1.75%), **Avalanche $5.75** (+1.59%), **Ethereum $1,467.53** (+1.54%), **XRP $0.782287** (+1.29%), **Dogecoin
-  $0.04776329** (+1.07%) and **Solana $57.58** (+0.66%) higher; **Chainlink $7.19** (−0.14%) and **Cardano $0.124817** (−0.05%,
-  the flattest) lower ([[crypto-quotes]]).
-- The **2026-12-13 pull** (21:20Z) was **7 up / 3 down**: **XRP $0.791814** (+1.22%, the largest rise), **TRON $0.276314**
-  (+1.21%), **Ethereum $1,478.04** (+0.72%), **Dogecoin $0.04810381** (+0.71%), **Avalanche $5.79** (+0.70%), **Solana $57.95**
-  (+0.64%) and **Chainlink $7.23** (+0.56%) higher; **Cardano $0.124316** (−0.40%, the largest fall), **BNB $450.39** (−0.38%)
-  and **Bitcoin $47,931** (−0.17%) lower. Against 12-10 the net is **Avalanche +2.66%, TRON +2.32%, BNB +1.54%, Ethereum
-  +1.14%, Bitcoin +1.13%, Dogecoin +0.91%, XRP +0.35%** higher and **Solana −1.58%, Cardano −0.92%, Chainlink −0.69%** lower
-  ([[crypto-quotes]]).
-- For context, the previous cycle (12-07 to 12-10, read vs 12-06) ran Bitcoin $46,483 → $47,531 → $47,275 → $49,652 → $47,395,
-  with all ten assets lower on 12-10 (Bitcoin −4.55%) and a feed 24-hour read of 0 up / 10 down on that day. The three pulls
-  here move far less than that: the largest single-pull change is Bitcoin +2.57% on 12-12 and the largest fall Solana −2.85% on
-  12-11 ([[crypto-quotes]]).
-- The feed's 24-hour `change` field read **5 up / 5 down on 12-11** (Avalanche +1.34% the largest rise, Solana −1.44% the largest
-  fall), **9 up / 1 down on 12-12** (Bitcoin +2.74% the largest rise, Cardano −0.44% the lone fall) and **8 up / 2 down on 12-13**
-  (XRP +1.47% the largest rise, Cardano −0.07% and BNB −0.03% the two falls). These feed fields are the venue's own and differ
-  from the pull-to-pull changes computed above ([[crypto-quotes]]).
-- **The World Bank Open Data direct channel's values are all unchanged** from the 12-06 prints on every day that landed. **GDP
-  (current US$, 2025):** United States **$30.77T**, China **$19.50T**, Germany **$5.05T**, Japan **$4.44T**, United Kingdom
-  **$4.00T**, India **$3.96T**, France **$3.37T**, on 12-11, 12-12 and 12-13 (still no 12-10 note) ([[world-bank-gdp]]). **CPI inflation
-  (annual %, 2025):** UK **3.88%**, Japan **3.17%**, US **2.95%** (2024), India **2.40%**, Germany **2.17%**, France **0.94%**, China
-  **0.06%**, on 12-11, 12-12 and 12-13 (still no 12-10 note) ([[world-bank-cpi]]). **Unemployment (%, 2025):** France **7.54%**, UK
-  **4.75%**, China **4.62%**, India **4.22%**, US **4.20%**, Germany **3.71%**, Japan **2.45%**, on all four days 12-10 to 12-13
-  ([[world-bank-unemployment]]).
+- The CoinGecko-fed crypto channel's **2026-12-15 pull** (retrieved 01:23Z, about 28.0 hours after 12-13; no 12-14 pull) split
+  **1 up / 9 down** against 12-13: **TRON $0.278081** (+0.64%) higher; **Ethereum $1,389.18** (−6.01%, the largest fall), **XRP
+  $0.747443** (−5.60%), **Cardano $0.117726** (−5.30%), **Dogecoin $0.0456212** (−5.16%), **Chainlink $6.87** (−4.98%),
+  **Bitcoin $45,560** (−4.95%), **Avalanche $5.54** (−4.32%), **Solana $55.66** (−3.95%) and **BNB $435.00** (−3.42%, the
+  smallest fall) lower ([[crypto-quotes]]).
+- The **2026-12-16 pull** (17:03Z, about 39.7 hours after 12-15) was again **1 up / 9 down**: **TRON $0.27872** (+0.23%) higher;
+  **Bitcoin $42,807** (−6.04%, the largest fall), **Dogecoin $0.04286988** (−6.03%), **Ethereum $1,310.44** (−5.67%), **BNB
+  $417.80** (−3.95%), **Solana $53.71** (−3.50%), **XRP $0.721766** (−3.44%), **Chainlink $6.72** (−2.18%), **Avalanche $5.49**
+  (−0.90%) and **Cardano $0.117564** (−0.14%, the flattest) lower ([[crypto-quotes]]).
+- The **2026-12-17 pull** (12:52Z, about 19.8 hours after 12-16) printed **all ten higher than 12-16**: **Chainlink $7.49**
+  (+11.46%, the largest rise), **Cardano $0.130182** (+10.73%), **Ethereum $1,440.11** (+9.90%), **Avalanche $5.95** (+8.38%),
+  **Dogecoin $0.04609933** (+7.53%), **Bitcoin $45,662** (+6.67%), **XRP $0.765686** (+6.09%), **Solana $56.97** (+6.07%), **BNB
+  $437.27** (+4.66%) and **TRON $0.279509** (+0.28%, the smallest). Against 12-13 the net is **Cardano +4.72%, Chainlink
+  +3.60%, Avalanche +2.76%, TRON +1.16%** higher and **Solana −1.69%, Ethereum −2.57%, BNB −2.91%, XRP −3.30%, Dogecoin
+  −4.17%, Bitcoin −4.73%** lower ([[crypto-quotes]]).
+- For context, the previous cycle (12-11 to 12-13, read vs 12-10) ran Bitcoin $47,395 → $46,810 → $48,012 → $47,931, with a
+  largest single-pull change of Bitcoin +2.57%. The pulls here move far more: Bitcoin −4.95% and −6.04% on 12-15 and 12-16
+  and +6.67% on 12-17, Dogecoin −5.16%, −6.03% and +7.53% and Ethereum −6.01%, −5.67% and +9.90%. Against 12-13 the 12-16 trough
+  was **Ethereum −11.34%, Dogecoin −10.88% and Bitcoin −10.69%** before the 12-17 rebound ([[crypto-quotes]]).
+- The feed's 24-hour `change` field read **1 up / 9 down on 12-15** (TRON +0.59% the lone rise, Ethereum −5.54% the largest
+  fall, BNB −3.07% the smallest), **1 up / 9 down on 12-16** (TRON +0.05% the lone rise, Ethereum −5.39% and Bitcoin −4.88%
+  the largest falls, Avalanche −0.38% the smallest) and **9 up / 1 down on 12-17** (Cardano +8.50% and Chainlink +8.18% the
+  largest rises, TRON −0.62% the lone fall). These feed fields are the venue's own and differ from the pull-to-pull changes
+  computed above ([[crypto-quotes]]).
+- **The World Bank Open Data direct channel's CPI and unemployment values are unchanged** from the 12-13 prints on 12-15,
+  12-16 and 12-17, while **GDP (current US$, 2025) was revised on 12-16 for four of seven economies** and held at those
+  values on 12-17: France **$3.37T → $3.38T** (+0.40%), Germany **$5.05T → $5.12T** (+1.34%), India **$3.96T → $3.91T**
+  (−1.19%) and the United Kingdom **$4.00T → $4.01T** (+0.16%); United States **$30.77T**, China **$19.50T** and Japan **$4.44T**
+  unchanged, and the 12-15 GDP note matches 12-13 ([[world-bank-gdp]]). **CPI inflation (annual %, 2025):** UK **3.88%**, Japan
+  **3.17%**, US **2.95%** (2024), India **2.40%**, Germany **2.17%**, France **0.94%**, China **0.06%**, on 12-15, 12-16 and
+  12-17 ([[world-bank-cpi]]). **Unemployment (%, 2025):** France **7.54%**, UK **4.75%**, China **4.62%**, India **4.22%**, US
+  **4.20%**, Germany **3.71%**, Japan **2.45%**, on 12-15, 12-16 and 12-17 ([[world-bank-unemployment]]).
 
 ## Honest scope — two live channels now
 
@@ -66,33 +70,38 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
   Bank Open Data direct channel (GDP / CPI / unemployment) both carry data**, the latter across
   seven reporting economies. The older `world-bank-indicators` endpoint went parameter-gated, returned
   no payload and was retired from the registry on 2026-08-14 (no daily note is expected), so the direct World Bank Open Data pulls (`world-bank-gdp`, `world-bank-cpi`,
-  `world-bank-unemployment`) remain the live macro-indicator source. Not every leg lands every day:
-  this cycle all three legs landed on 12-11, 12-12 and 12-13, while GDP and CPI still have **no 12-10 note** (unemployment
-  landed on 12-10), and every pull that landed matches the 12-06 values. The tariff and
+  `world-bank-unemployment`) remain the live macro-indicator source. This cycle all three legs landed on 12-15, 12-16 and
+  12-17; CPI and unemployment match the 12-13 values on every day, and GDP differs from 12-13 for four economies from 12-16
+  (a World Bank revision to the published 2025 value, not a market move). There is no 2026-12-14 pull in any leg. The tariff and
   consumer-price channels are not yet surfaced upstream. This brief scopes to the live channels and widens as the
   others land ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 - The crypto feed's own `change7d` field reads **0** for every asset on every pull, so the moves in this brief are
-  computed from the dated L1 prices (12-10 → 12-11 → 12-12 → 12-13), not taken from a feed-supplied weekly figure.
-  The pulls were retrieved at 22:27Z (12-10), 23:17Z (12-11), 21:58Z (12-12) and 21:20Z (12-13), so each step
-  spans roughly a day, from about 22.7 to about 24.8 hours. The feed carries ten quotes on every pull and no payload cap
-  caption ([[crypto-quotes]]).
+  computed from the dated L1 prices (12-13 → 12-15 → 12-16 → 12-17), not taken from a feed-supplied weekly figure.
+  The pulls were retrieved at 21:20Z (12-13), 01:23Z (12-15), 17:03Z (12-16) and 12:52Z (12-17), so the steps span about 28.0,
+  39.7 and 19.8 hours, uneven because 12-14 has no pull and the 12-16 pull landed late in the day. The feed carries ten
+  quotes on every pull and no payload cap caption ([[crypto-quotes]]).
 
 ## Reading the week
 
-- The window from 12-10 reads **a dip, a rise and a mixed edge**: 12-11 was 2 up / 8 down (Bitcoin $46,810, −1.23%), 12-12
-  was 8 up / 2 down (Bitcoin $48,012, +2.57%) and 12-13 was 7 up / 3 down (Bitcoin $47,931, −0.17%). Net vs 12-10, Bitcoin is
-  +1.13% and seven of ten assets are higher. The size of the moves is smaller than last cycle's: the largest single-pull
-  change is Bitcoin +2.57%, against Bitcoin +5.03% and −4.55% on 12-09 and 12-10. Bitcoin's $47,931 remains −15.81% below
-  its 12-03 print and below the 12-09 print of $49,652. These are the venue's numbers, not azimuth's view: no target, no
-  direction call, no investment framing — the caution is the contract, not a disclaimer ([[crypto-quotes]]).
-- The World Bank Open Data direct channel's **GDP, CPI and unemployment values are unchanged** across 12-11 to 12-13 —
-  the reference-year figures do not move week to week, so a stable read is expected. Read as recorded national
-  accounts, not a forecast: the United States carries the largest 2025 output at $30.77T (France the smallest of the
-  seven at $3.37T), the UK the highest 2025 consumer-price inflation at 3.88% (China the lowest at 0.06%), and France
-  the highest 2025 unemployment at 7.54% (Japan the lowest at 2.45%). azimuth reports the World Bank's published
+- The window from 12-13 reads **two falls and a rebound**: 12-15 was 1 up / 9 down (Bitcoin $45,560, −4.95%), 12-16 was
+  1 up / 9 down (Bitcoin $42,807, −6.04%) and 12-17 was 10 up / 0 down (Bitcoin $45,662, +6.67%). Net vs 12-13, Bitcoin is
+  −4.73% and six of ten assets are lower. The size of the moves is larger than last cycle's: the largest single-pull change
+  is Chainlink +11.46% on 12-17 and the largest fall Bitcoin −6.04% on 12-16, against Bitcoin +2.57% and Solana −2.85% last
+  cycle. Bitcoin's $45,662 remains −19.80% below its 12-03 print, +6.87% above the 12-05 low of $42,725 and below the 12-09
+  print of $49,652. The pulls are unevenly spaced (about 28.0, 39.7 and 19.8 hours), so a pull-to-pull move is not a
+  like-for-like daily change. These are the venue's numbers, not azimuth's view: no target, no direction call, no investment
+  framing — the caution is the contract, not a disclaimer ([[crypto-quotes]]).
+- The World Bank Open Data direct channel's **CPI and unemployment values are unchanged** across 12-15 to 12-17, and its GDP
+  values are unchanged for China, Japan and the United States but **revised for France, Germany, India and the UK on 12-16**.
+  Annual reference-year figures normally do not move week to week, so the revision is notable; the channel does not state a
+  reason. Read as recorded national accounts, not a forecast: the United States carries the largest 2025 output at $30.77T
+  (France the smallest of the seven at $3.38T), the UK the highest 2025 consumer-price inflation at 3.88% (China the lowest
+  at 0.06%), and France the highest 2025 unemployment at 7.54% (Japan the lowest at 2.45%). The revised GDP leaves the rank
+  order unchanged, with the UK ($4.01T) still just ahead of India ($3.91T). azimuth reports the World Bank's published
   values and attaches no projection ([[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 
 ## Changelog
+- 2026-12-17 — daily-ingest synthesis (2026-W51): absorbed the 12-15, 12-16 and 12-17 pulls (read vs the 12-13 reading; no 12-14 pull). Crypto fell twice then rebounded: Bitcoin $47,931 → $45,560 → $42,807 → $45,662 (−4.73% net vs 12-13; −4.95%, −6.04%, +6.67%), Ethereum $1,440.11 (−2.57%), Dogecoin −4.17% net; 12-15 1 up / 9 down, 12-16 1 up / 9 down, 12-17 all 10 higher; net 4 up / 6 down (Cardano +4.72%, Bitcoin −4.73%); feed 24h field 1/9, 1/9, 9/1. World Bank CPI and unemployment unchanged on all three days; GDP revised on 12-16 for France ($3.38T), Germany ($5.12T), India ($3.91T) and the UK ($4.01T), held on 12-17 ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 - 2026-12-11 — source-list correction: dropped the retired `world-bank-indicators` channel from `sources:` (surfaced:false since 2026-08-14) so the curator no longer expects its daily note; the 12-10 GDP/CPI gap was a World Bank API read timeout, now retried by the ingest.
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls (read vs the 12-06 reading). Crypto drifted then fell: Bitcoin $46,483 → $47,531 → $47,275 → $49,652 → $47,395 (+1.96% net vs 12-06; high on 12-09, −4.55% on 12-10), Ethereum $1,461.44 (+1.72%), Dogecoin −3.82% net; 12-07 4 up / 6 down, 12-08 5 up / 5 down, 12-09 6 up / 4 down, 12-10 all 10 lower; net 4 up / 6 down (TRON +2.89%, Solana −4.83%); feed 24h field 5/5, 5/5, 6/4, 0/10. World Bank GDP, CPI and unemployment values unchanged; GDP and CPI have no 12-10 note, world-bank-indicators no note on any day ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls (read vs the 12-03 reading). Crypto fell on 12-04 and 12-05 (all 10 lower both pulls) then rebounded on 12-06 (all 10 higher) — Bitcoin $56,932 → $51,451 → $42,725 → $46,483 (−18.35% vs 12-03), Ethereum $1,436.77 (−9.92%), Dogecoin −22.86% on 12-05 and +15.02% on 12-06; feed 24h field 0 up / 10 down, 0 up / 10 down, 10 up / 0 down. World Bank GDP landed 12-04 and 12-06 (absent 12-05), CPI and unemployment on all three days (unemployment back after its 12-03 absence), every value unchanged ([[crypto-quotes]], [[world-bank-gdp]], [[world-bank-cpi]], [[world-bank-unemployment]]).
