@@ -2,10 +2,10 @@
   "$note": "Captured snapshot of the COMPARED forecast/intelligence product for the azimuth benchmark (synthesis/benchmark.py). Quoted by product + capture date; NOT surfaced as an azimuth channel and NOT an L1 source. Refresh with pull_benchmark_foils.py.",
   "endpoint": "/api/forecast/v1/get-forecasts",
   "attribution": "WorldMonitor (api.worldmonitor.app) — model-generated forecast/assessment product",
-  "feed_generated_at": 1797440611133,
+  "feed_generated_at": 1797508866793,
   "feed_degraded": false,
-  "captured_at": "2026-12-16T17:04:09Z",
-  "n_forecasts_seen": 10,
+  "captured_at": "2026-12-17T12:52:40Z",
+  "n_forecasts_seen": 13,
   "topics": {
     "energy-supply": {
       "foil": {
@@ -13,17 +13,17 @@
         "domain": "market",
         "region": "Red Sea",
         "title": "Energy repricing risk from Red Sea maritime disruption state",
-        "probability": 0.646,
-        "prior_probability": 0.625,
+        "probability": 0.635,
+        "prior_probability": 0.635,
         "confidence": 0.75,
         "time_horizon": "30d",
         "trend": "stable",
         "projections": {},
-        "scenario_short": "Energy repricing risk from Red Sea maritime disruption will remain elevated (65% probability) over the next 30 days, driven by a 60% energy supply shock pressure and 76% state confirmation, with 6 urgent critical...",
-        "perspective_strategic": "The 60% energy supply shock pressure and 76% state confirmation, reinforced by 6 urgent critical signals and headlines on Iran tanker attacks, indicate a stable but elevated energy repricing risk at 65%.",
-        "perspective_contrarian": "The 75% confidence level and lack of directly matched reporting on Red Sea beyond general Middle East tanker attacks could allow stabilization, potentially reducing the forecast below 65% if no new hard signals emerge.",
-        "actor_lens": "Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 65%.",
-        "top_signal": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 60% pressure and 76% state confirmation"
+        "scenario_short": "Red Sea maritime disruption drives energy repricing via supply shock, with 57% pressure and 76% state confirmation, as oil tanker attacks near Strait of Hormuz fan supply concerns.",
+        "perspective_strategic": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 57% pressure and 76% state confirmation is setting the strategic baseline, and the current 64% probability implies a live but not settled risk path.",
+        "perspective_contrarian": "The current 75% confidence level leaves room for reversal; if that restraint persists, the forecast can drop below 64% to 56%, as actors prioritize containment unless new hard signals emerge.",
+        "actor_lens": "Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 64%.",
+        "top_signal": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 57% pressure and 76% state confirmation"
       },
       "absence_reason": null
     },
@@ -33,17 +33,17 @@
         "domain": "market",
         "region": "Red Sea",
         "title": "Energy repricing risk from Red Sea maritime disruption state",
-        "probability": 0.646,
-        "prior_probability": 0.625,
+        "probability": 0.635,
+        "prior_probability": 0.635,
         "confidence": 0.75,
         "time_horizon": "30d",
         "trend": "stable",
         "projections": {},
-        "scenario_short": "Energy repricing risk from Red Sea maritime disruption will remain elevated (65% probability) over the next 30 days, driven by a 60% energy supply shock pressure and 76% state confirmation, with 6 urgent critical...",
-        "perspective_strategic": "The 60% energy supply shock pressure and 76% state confirmation, reinforced by 6 urgent critical signals and headlines on Iran tanker attacks, indicate a stable but elevated energy repricing risk at 65%.",
-        "perspective_contrarian": "The 75% confidence level and lack of directly matched reporting on Red Sea beyond general Middle East tanker attacks could allow stabilization, potentially reducing the forecast below 65% if no new hard signals emerge.",
-        "actor_lens": "Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 65%.",
-        "top_signal": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 60% pressure and 76% state confirmation"
+        "scenario_short": "Red Sea maritime disruption drives energy repricing via supply shock, with 57% pressure and 76% state confirmation, as oil tanker attacks near Strait of Hormuz fan supply concerns.",
+        "perspective_strategic": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 57% pressure and 76% state confirmation is setting the strategic baseline, and the current 64% probability implies a live but not settled risk path.",
+        "perspective_contrarian": "The current 75% confidence level leaves room for reversal; if that restraint persists, the forecast can drop below 64% to 56%, as actors prioritize containment unless new hard signals emerge.",
+        "actor_lens": "Commodity traders: Price whether stress in Red Sea becomes durable over the 30d. Rebalance positions if the probability path moves away from 64%.",
+        "top_signal": "Red Sea maritime disruption state is feeding energy repricing through energy supply shock, with 57% pressure and 76% state confirmation"
       },
       "absence_reason": null
     },
