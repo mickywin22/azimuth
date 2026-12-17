@@ -2,8 +2,8 @@
 title: Humanitarian Watch Weekly
 type: L2-brief
 theme: humanitarian
-week: 2026-W50
-updated: 2026-12-13T00:00:00Z
+week: 2026-W51
+updated: 2026-12-17T00:00:00Z
 sources: [displacement-flows]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -15,11 +15,11 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > fleet role evolves this single note in place each cycle. azimuth reports **recorded
 > displacement statistics** — a refugee or IDP population count is an observed figure
 > published by UNHCR / UN OCHA — and never assigns cause-blame or projects flows. Every claim
-> links to the L1 note it rests on. Data as of the **2026-12-13** pull (daily cadence continues). The
+> links to the L1 note it rests on. Data as of the **2026-12-17** pull (daily cadence continues). The
 > channel **rolled its published year from 2025 to 2026 on the 2026-11-17 pull** — the first change to the
 > payload since the flat run began on 2026-07-16 — and has held the new figures on every pull since, 11-18
-> through 12-13 (only the retrieval timestamp moved) — twenty-six straight pulls on the 2026 year. There is no
-> 2026-12-01 L1 folder (ingest skipped that day); the 12-02 through 12-13 pulls all match the 11-30 pull value for value. This cycle absorbs the 2026-12-11, 12-12 and 12-13 pulls, read against 2026-12-10: no move on any figure (global total, categories, 210 countries, 50 top flows); only `retrieved` and `fetchedAt` advanced. The global
+> through 12-17 (only the retrieval timestamp moved) — twenty-nine straight pulls on the 2026 year. There is no
+> 2026-12-01 L1 folder (ingest skipped that day); the 12-02 through 12-17 pulls all match the 11-30 pull value for value. This cycle absorbs the 2026-12-15, 12-16 and 12-17 pulls, read against 2026-12-13 (there is no 2026-12-14 pull): no move on any figure (global total, categories, 210 countries, 50 top flows); only `retrieved` and `fetchedAt` advanced. The global
 > forcibly displaced total moved to **106,757,820** (from 106,175,975), and the country table, the rankings
 > and the corridor list all re-based on the new reference year ([[displacement-flows]]).
 
@@ -58,9 +58,9 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - UNHCR publishes these statistics on an **annual reference year** with periodic revisions — so week-on-week
   this brief typically holds flat and moves when the source revises or rolls the year. This cycle is the
   roll: the payload was byte-identical from 2026-07-16 through the 11-16 pull (123 days), then switched to the
-  2026 reference year on 11-17. The 11-23 → 11-30 pulls (eight in all) and the 12-02 through 12-13 pulls (there is no 12-01 L1 folder) match the rolled 2026
-  figures value for value apart from the retrieval timestamp — the new year has now held flat for twenty-six pulls since the roll;
-  the 12-13 reading (like 12-03 through 12-12) shows 210 countries, 50 top flows and the same global total of 106,757,820 as 11-30 ([[displacement-flows]]).
+  2026 reference year on 11-17. The 11-23 → 11-30 pulls (eight in all) and the 12-02 through 12-17 pulls (there are no 12-01 or 12-14 L1 folders) match the rolled 2026
+  figures value for value apart from the retrieval timestamp — the new year has now held flat for twenty-nine pulls since the roll;
+  the 12-17 reading (like 12-03 through 12-16) shows 210 countries, 50 top flows and the same global total of 106,757,820 as 11-30 ([[displacement-flows]]).
 - **A year roll is a re-base, not a trend.** The 2025 and 2026 figures are two published snapshots; azimuth
   reports the differences between them but does not read them as a rate of displacement between 11-16 and
   11-17. Country rows can also enter or leave the table with a roll, as three did this cycle
@@ -88,6 +88,7 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
   movement ([[displacement-flows]]).
 
 ## Changelog
+- 2026-12-17 — daily-ingest synthesis (2026-W51): absorbed the 12-15, 12-16 and 12-17 pulls (no 12-14 pull exists) — a flat hold. All three match the 12-13 reading value for value (global total 106,757,820; IDPs 64,937,492; refugees 28,505,014; asylum seekers 8,577,140; stateless 4,738,174; 210 countries; 50 top flows), only retrieved/fetchedAt moved. Advanced the as-of date and the hold count to twenty-nine pulls on the 2026 year ([[displacement-flows]]).
 - 2026-12-14 — daily-ingest synthesis (2026-W50): absorbed the 12-11, 12-12 and 12-13 pulls — a flat hold. All three match the 12-10 reading value for value (global total 106,757,820; IDPs 64,937,492; refugees 28,505,014; asylum seekers 8,577,140; stateless 4,738,174; 210 countries; 50 top flows), only retrieved/fetchedAt moved. Advanced the as-of date and the hold count to twenty-six pulls on the 2026 year ([[displacement-flows]]).
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls — a flat hold. All four match the 12-06 reading value for value (global total 106,757,820; IDPs 64,937,492; refugees 28,505,014; asylum seekers 8,577,140; stateless 4,738,174; 210 countries; 50 top flows), only retrieved/fetchedAt moved. Advanced the as-of date and the hold count to twenty-three pulls on the 2026 year ([[displacement-flows]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls — a flat hold. All three match the 12-03 reading value for value (global total 106,757,820; IDPs 64,937,492; refugees 28,505,014; asylum seekers 8,577,140; stateless 4,738,174; 210 countries; 50 top flows), only retrieved/fetchedAt moved. Advanced the as-of date and the hold count to nineteen pulls on the 2026 year ([[displacement-flows]]).
