@@ -2,8 +2,8 @@
 title: Cyber Watch Weekly
 type: L2-brief
 theme: cyber-watch
-week: 2026-W50
-updated: 2026-12-13T00:00:00Z
+week: 2026-W51
+updated: 2026-12-17T00:00:00Z
 sources: [cyber-threats]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -15,79 +15,81 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > fleet role evolves this single note in place each cycle. azimuth reports **recorded cyber
 > threat indicators** — an IOC is an observed fact (a host, an IP, a first-seen timestamp,
 > a severity as the tracker scored it) — and never attributes intent, names a victim, or
-> predicts an attack. Every claim links to the L1 note it rests on. Cutoff: the **2026-12-13**
-> pull; the 2026-12-11, 12-12 and 12-13 pulls were absorbed this cycle (all three days are present) and are read against the
-> 2026-12-10 pull. The surfaced band **held its critical, malware-host shape** — all 500 rows on every one of the
+> predicts an attack. Every claim links to the L1 note it rests on. Cutoff: the **2026-12-17**
+> pull; the 2026-12-15, 12-16 and 12-17 pulls were absorbed this cycle (all three days are present) and are read against the
+> 2026-12-13 pull; **there is no 2026-12-14 pull**. The surfaced band **held its critical, malware-host shape** — all 500 rows on every one of the
 > three new pulls stayed **CRITICALITY_LEVEL_CRITICAL severity**, carrying **no malware family**, with **no
 > C2_SERVER-class rows** surfacing — the Feodo-Tracker split stays an honest **HOLD**. Every page was 500 of 500
-> AbuseIPDB IP rows (no URLhaus row). Scale **rose then fell back**: pagination `totalCount` went **1,249** (12-10) → **1,331**
-> (12-11) → **1,225** (12-12) → **1,114** (12-13), a net **−135** over the window. By the feed's own `country`
-> field the US count read **130, 123 and 119** (from 138 on 12-10) and still leads, ahead of the **Netherlands 76**,
-> **China 37**, **Belgium 31** and **Singapore 19** on 12-13 — with **0 rows unattributed** and **56 / 57 / 60 distinct attributed
-> geographies** on the three pulls (60 on 12-10) ([[cyber-threats]]).
+> AbuseIPDB IP rows (no URLhaus row). Scale **held flat, then rose**: pagination `totalCount` went **1,114** (12-13) → **1,115**
+> (12-15) → **1,151** (12-16) → **1,239** (12-17), a net **+125** over the window. By the feed's own `country`
+> field the US count read **89, 132 and 114** (from 119 on 12-13) and still leads, ahead of the **Netherlands 69**,
+> **China 35**, **Belgium 22** and **Germany 22** on 12-17 — with **0 rows unattributed** and **58 / 51 / 62 distinct attributed
+> geographies** on the three pulls (60 on 12-13) ([[cyber-threats]]).
 
 ## This week at a glance
 
-- The abuse.ch / AbuseIPDB channel surfaced **500 indicators** on each of the 2026-12-11, 12-12 and 12-13 pulls: all
+- The abuse.ch / AbuseIPDB channel surfaced **500 indicators** on each of the 2026-12-15, 12-16 and 12-17 pulls: all
   500 rows stayed **CYBER_THREAT_INDICATOR_TYPE_IP** type, **CRITICALITY_LEVEL_CRITICAL** severity and
   **CYBER_THREAT_TYPE_MALWARE_HOST** class, no command-and-control class entering the page ([[cyber-threats]]).
-- Feed pagination `totalCount` **moved**: 1,249 (12-10) → **1,331** (12-11) → **1,225** (12-12) → **1,114** (12-13),
-  net −135 across the 12-10 → 12-13 window, with a −111 fall on the last pull alone ([[cyber-threats]]).
-- By the feed's own `country` field the **United States (119)** leads on 12-13, down from 138 on 12-10, ahead of the
-  **Netherlands (76)**, **China (37)**, **Belgium (31)**, **Singapore (19)** and **India (18)**, then **Germany (14)** and
-  **Brazil (13)** — hosting-heavy geographies where infrastructure is
+- Feed pagination `totalCount` **moved**: 1,114 (12-13) → **1,115** (12-15) → **1,151** (12-16) → **1,239** (12-17),
+  net +125 across the 12-13 → 12-17 window, with an +88 rise on the last pull alone ([[cyber-threats]]).
+- By the feed's own `country` field the **United States (114)** leads on 12-17, down from 119 on 12-13 (with an 89 trough on 12-15), ahead of the
+  **Netherlands (69)**, **China (35)**, **Belgium (22)**, **Germany (22)**, **India (18)** and **Singapore (17)**, then **South Korea (15)** and
+  **Brazil (15)** — hosting-heavy geographies where infrastructure is
   registered, not a map of actors ([[cyber-threats]]).
-- **0 of the 500 rows carry no country** on all three new pulls, across **56** distinct attributed geographies on
-  12-11, **57** on 12-12 and **60** on 12-13 (from 60 on 12-10) ([[cyber-threats]]).
+- **0 of the 500 rows carry no country** on all three new pulls, across **58** distinct attributed geographies on
+  12-15, **51** on 12-16 and **62** on 12-17 (from 60 on 12-13) ([[cyber-threats]]).
 
 ## Honest scope
 
 - **The surfaced critical band held its severity and class; the scale and the geolocation mix moved.**
   All 500 rows stayed CRITICALITY_LEVEL_CRITICAL severity and malware-host class and carried no malware
-  family on the 2026-12-11, 12-12 and 12-13 pulls, as on every pull since 11-24 — azimuth reports that stability as a
+  family on the 2026-12-15, 12-16 and 12-17 pulls, as on every pull since 11-24 — azimuth reports that stability as a
   feed-shape fact, not an inference that the underlying threat landscape held still ([[cyber-threats]]).
-- **Source mix: 500 of 500 AbuseIPDB on the 12-11 to 12-13 pulls** — no URLhaus row surfaced this cycle (the
+- **Source mix: 500 of 500 AbuseIPDB on the 12-15 to 12-17 pulls** — no URLhaus row surfaced this cycle (the
   last one appeared on 11-23) ([[cyber-threats]]).
-- **All three days are present this cycle** (12-11, 12-12, 12-13), so the moves below are read day on day against the
-  12-10 pull; no day is missing from this window ([[cyber-threats]]).
+- **There is no 2026-12-14 pull.** The window is read 12-13 → 12-15 → 12-16 → 12-17, so the 12-15 move spans two
+  calendar days; the 12-13 → 12-15 change is not a one-day move, and nothing is inferred about the missing day ([[cyber-threats]]).
 - **C2_SERVER / Feodo-Tracker split: HOLD.** No CYBER_THREAT_TYPE_C2_SERVER row appeared on any pull
   this cycle. azimuth reports the absence as this cycle's honest read, not a claim that the Feodo
   Tracker channel is empty or retired ([[cyber-threats]]).
 - **The page is capped at 500 of `totalCount`.** Each pull surfaces the first 500 rows of a larger
-  total (1,114 on 12-13, top 500 of 1,114), so the country mix describes the surfaced page, not the full feed. The
-  day-to-day swings — Belgium going 16 on 12-10 to 13, 29 and 31, Netherlands 53 → 50 → 62 → 76, Russia
-  2 → 11 → 7 → 9 — are swings in which 500 rows the page carries ([[cyber-threats]]).
+  total (1,239 on 12-17, top 500 of 1,239), so the country mix describes the surfaced page, not the full feed. The
+  day-to-day swings — Singapore going 19 on 12-13 to 50, 10 and 17, Belgium 31 → 2 → 13 → 22, Hong Kong
+  12 → 8 → 5 → 14 — are swings in which 500 rows the page carries ([[cyber-threats]]).
 - **Country is the feed's own geolocation of the indicator IP, not attribution of an actor.** azimuth
   reports the distribution of hosting geographies from that field and makes no inference about who
   operates them or whom they target ([[cyber-threats]]).
 
-## Move since prior reading (2026-12-10 → 2026-12-11 → 2026-12-12 → 2026-12-13)
+## Move since prior reading (2026-12-13 → 2026-12-15 → 2026-12-16 → 2026-12-17)
 
-- **Held: severity and class.** The 12-11, 12-12 and 12-13 pulls each surfaced 500 of 500 CRITICAL / malware-host
+- **Held: severity and class.** The 12-15, 12-16 and 12-17 pulls each surfaced 500 of 500 CRITICAL / malware-host
   rows, with no malware family and no C2_SERVER class ([[cyber-threats]]).
-- **Moved: total scale rose then fell back.** Pagination `totalCount` read 1,331 on 12-11 (+82 on 12-10's 1,249), 1,225 on 12-12
-  (−106) and 1,114 on 12-13 (−111), 135 below the 12-10 read ([[cyber-threats]]).
-- **Moved: the US lead narrowed as the Netherlands and Belgium rose.** By the feed's own `country` field the United
-  States read 130, 123 and 119 (from 138); the Netherlands 50, 62 and 76 (from 53); China 36, 38 and 37 (from 40);
-  Belgium 13, 29 and 31 (from 16); South Korea 18, 17 and 10 (from 21); Singapore 22, 22 and 19 (from 19); Germany 20, 18 and 14
-  (from 18); France 18, 8 and 9 (from 16); India 21, 9 and 18 (from 14); Brazil 11, 20 and 13 (from 14); Hong Kong 8, 17 and 12
-  (from 13); Russia 11, 7 and 9 (from 2). Belgium and India sit in the 12-13 upper tier (31 and 18) while
-  South Korea fell to 10 ([[cyber-threats]]).
-- **Attribution coverage stayed full, breadth held near 60.** No row carried an empty country on any pull; distinct
-  attributed geographies went 60 → 56 → 57 → 60 ([[cyber-threats]]).
+- **Moved: total scale flat, then rising.** Pagination `totalCount` read 1,115 on 12-15 (+1 on 12-13's 1,114), 1,151 on 12-16
+  (+36) and 1,239 on 12-17 (+88), 125 above the 12-13 read ([[cyber-threats]]).
+- **Moved: a Singapore spike and a US dip on 12-15, then a US rebound.** By the feed's own `country` field the United
+  States read 89, 132 and 114 (from 119); the Netherlands 66, 65 and 69 (from 76); China 34, 35 and 35 (from 37);
+  Belgium 2, 13 and 22 (from 31); Singapore 50, 10 and 17 (from 19); Germany 22, 22 and 22 (from 14); India 16, 21 and 18
+  (from 18); South Korea 12, 17 and 15 (from 10); Brazil 9, 17 and 15 (from 13); Hong Kong 8, 5 and 14 (from 12);
+  France 25, 18 and 10 (from 9); Russia 5, 7 and 5 (from 9). Singapore at 50 on 12-15 was the third-largest country on that page, and
+  Belgium fell to 2 the same day ([[cyber-threats]]).
+- **Attribution coverage stayed full, breadth moved within 51 to 62.** No row carried an empty country on any pull; distinct
+  attributed geographies went 60 → 58 → 51 → 62 ([[cyber-threats]]).
 
 ## Reading the week
 
-- The 2026-12-11, 12-12 and 12-13 pulls each surfaced **500 CRITICALITY_LEVEL_CRITICAL** malware-host rows with no
+- The 2026-12-15, 12-16 and 12-17 pulls each surfaced **500 CRITICALITY_LEVEL_CRITICAL** malware-host rows with no
   malware family attributed — the uniform severity has now held on every pull since 11-24, with no command-and-control
   class and no non-IP row ([[cyber-threats]]).
-- The geolocation distribution stays hosting-shaped; the US share of the page was **26%** on 12-11 (130 of 500),
-  **25%** on 12-12 (123 of 500) and **24%** on 12-13 (119 of 500), from 28% on 12-10, with the Netherlands (76 on 12-13) and China
-  behind it, while the total scale fell to 1,114 after a 1,331 high on 12-11. azimuth records each indicator's type,
+- The geolocation distribution stays hosting-shaped; the US share of the page was **18%** on 12-15 (89 of 500),
+  **26%** on 12-16 (132 of 500) and **23%** on 12-17 (114 of 500), from 24% on 12-13, with the Netherlands (69 on 12-17) and China
+  behind it, while the total scale rose to 1,239 after a 1,114 low on 12-13. azimuth records each indicator's type,
   severity and geolocation exactly as the tracker scored them, and reads these as feed changes rather than a claim
   about who operates or targets that infrastructure ([[cyber-threats]]).
 
+
 ## Changelog
+- 2026-12-17 — daily-ingest synthesis (2026-W51): absorbed the 12-15, 12-16 and 12-17 pulls (all three present; no 12-14 pull exists), read against 12-13. All 500 rows on every pull stayed CRITICAL malware-host, no malware family, no C2_SERVER (Feodo split HOLD); 500 of 500 AbuseIPDB, no URLhaus row. totalCount 1,114 → 1,115 → 1,151 → 1,239 (net +125). US 89 / 132 / 114 (from 119, 23% of the page on 12-17) still leads, then Netherlands 69, China 35, Belgium 22 (from 31, 2 on 12-15), Germany 22; Singapore spiked 19 → 50 → 10 → 17; 0 unattributed, 58 / 51 / 62 geographies (from 60) ([[cyber-threats]]).
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls (all four present), read against 12-06. All 500 rows on every pull stayed CRITICAL malware-host, no malware family, no C2_SERVER (Feodo split HOLD); 500 of 500 AbuseIPDB, no URLhaus row. totalCount 1,041 → 1,049 → 973 → 1,003 → 1,249 (net +208). US 120 / 122 / 129 / 138 (from 110, 28% of the page on 12-10) still leads, then Netherlands 53, China 40, South Korea 21, Singapore 19 (from 25); Russia eased 7 → 2; 0 unattributed, 63 / 58 / 51 / 60 geographies (from 64) ([[cyber-threats]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls (all three present), read against 12-03. All 500 rows on every pull stayed CRITICAL malware-host, no malware family, no C2_SERVER (Feodo split HOLD); 500 of 500 AbuseIPDB, no URLhaus row. totalCount 1,316 → 1,322 → 1,409 → 1,041 (net −275). US 99 / 111 / 110 (from 119, 22% of the page on 12-06) still leads, then Netherlands 56, China 38, Singapore 25 (from 9), France 17; Belgium receded 33 → 15; 0 unattributed, 66 / 63 / 64 geographies (from 56) ([[cyber-threats]]).
 - 2026-12-03 — daily-ingest synthesis (2026-W49): absorbed the 12-02 and 12-03 pulls (no 12-01 pull exists; ingest skipped that day), read against 11-30. All 500 rows on both pulls stayed CRITICAL malware-host, no malware family, no C2_SERVER (Feodo split HOLD); 500 of 500 AbuseIPDB, no URLhaus row. totalCount 1,174 → 1,264 → 1,316 (+142). US 121 then 119 (from 137, 24% of the page) still leads, then Netherlands 50, China 40 (from 18), Belgium 33 (0 on 12-02); Brazil and Russia entered the top ten, Hong Kong, Singapore and Lithuania left; 0 unattributed, 57 then 56 geographies (from 65) ([[cyber-threats]]).
