@@ -2,8 +2,8 @@
 title: Prediction Markets Weekly
 type: L2-brief
 theme: prediction-markets
-week: 2026-W50
-updated: 2026-12-13T00:00:00Z
+week: 2026-W51
+updated: 2026-12-17T00:00:00Z
 sources: [prediction-markets]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -17,96 +17,101 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > reports it the same way it reports a gas-storage figure or an earthquake magnitude. It is
 > **not** a forecast azimuth makes, and **not** an instruction to trade: odds are not
 > predictions, and nothing here is investment advice. azimuth reports the priced number and its
-> source, and takes no position on the underlying question. (This cycle absorbs the 2026-12-11, 12-12 and 12-13 pulls,
-> read against 2026-12-10. The feed **held a 50-market panel on every pull** (no payload-cap caption, all 50 rows shown),
-> at **48 Polymarket + 2 Kalshi** each day, as on 12-10. Membership kept rotating: **13 of 50 books were new on 12-11** (37
-> carried), **9 on 12-12** (41 carried) and **11 on 12-13** (39 carried); 33 of the 12-10 books are still in the 12-13
-> panel. The panel-wide volume sum read **~$145.9M (12-10) → ~$83.5M (12-11) → ~$206.1M (12-12) → ~$194.0M (12-13)**, and
-> both steps are membership: **"Israel x Iran ceasefire continues through December 31?"** (0.885; ~$67.9M), the deepest
-> book on 12-10, is absent from 12-11 on, and **"Will Bitcoin dip to $40,000 by December 31, 2026?"** entered on 12-12 as
-> the new deepest book (0.249 → **0.246** on 12-13; ~$120.8M). All numbers are venue-quoted prices recorded as observed
-> facts, never forecasts or advice [[prediction-markets]].)
+> source, and takes no position on the underlying question. (This cycle absorbs the 2026-12-15, 12-16 and 12-17 pulls,
+> read against 2026-12-13; there is no 2026-12-14 pull. The feed **held a 50-market panel on every pull** (no payload-cap
+> caption, all 50 rows shown), at **48 Polymarket + 2 Kalshi** each day, as on 12-13. Membership kept rotating: **12 of 50
+> books were new on 12-15** (38 carried), **12 on 12-16** (38 carried) and **12 on 12-17** (38 carried); 32 of the 12-13
+> books are still in the 12-17 panel. The panel-wide volume sum read **~$194.0M (12-13) → ~$152.5M (12-15) → ~$106.2M (12-16) →
+> ~$80.5M (12-17)**, and the steps are membership: **"Will Bitcoin dip to $40,000 by December 31, 2026?"** (0.246; ~$120.8M),
+> the deepest book on 12-13, is absent from 12-15 on; **"Israel x Iran ceasefire continues through December 31?"** returned on
+> 12-15 as the deepest book (0.885; ~$69.1M) and is absent again from 12-16; **"Will Ethereum dip to $1,000 by December 31,
+> 2026?"** (0.12 on 12-15, 0.191 on 12-16; ~$24.2M) was the deepest book on 12-16 and is absent on 12-17. All numbers are
+> venue-quoted prices recorded as observed facts, never forecasts or advice [[prediction-markets]].)
 
 ## This week at a glance
 
-- The WorldMonitor prediction-market feed **held 50 markets on the 12-11, 12-12 and 12-13 pulls** (each with
-  `dataAvailable` true and a new `fetchedAt` stamp, so fresh retrievals; an L1 note exists for every day, no gap). The two
-  Kalshi books stayed on every pull: **"China overtakes USA's economy by 2030?"** (0.14 each day; ~$0.14M) and **"Will Elon
-  Musk visit Mars in his lifetime?"** (0.10, 0.12, 0.12 on 12-11/12/13; ~$0.13M). 13 books rotated between 12-10 and 12-11,
-  9 between 12-11 and 12-12 and 11 between 12-12 and 12-13 ([[prediction-markets]]).
-- Cumulative traded volume across the 50 books went **~$145.9M (12-10) → ~$83.5M (12-11) → ~$206.1M (12-12) → ~$194.0M
-  (12-13)**. Again membership: the 13 books that left on 12-11 carried ~$90.6M (Israel–Iran ceasefire alone ~$67.9M,
-  Predict.fun FDV ~$11.5M) and the 13 entrants ~$27.6M (mainly the **Fed-hike-after-January-2027** book, ~$12.4M, and
-  **"US strike on Cuba by December 31?"**, ~$7.9M); the 9 that left on 12-12 carried ~$6.5M and the 9 entrants ~$127.9M
-  (the two **Bitcoin-$40,000** books, ~$120.0M and ~$6.3M); the 11 that left on 12-13 carried ~$28.9M (Ethereum-$1,000 ~$23.9M)
-  and the 11 entrants ~$14.5M (**Indiana data-center moratorium**, ~$6.4M). The sum is not a like-for-like series
-  ([[prediction-markets]]).
-- **Books carried through the cycle.** **Google best AI model** read 0.875 (12-10) → 0.865 → 0.855 → **0.885** (~$5.9M →
-  ~$6.2M). **"Will Solana dip to $40 by December 31, 2026?"** read 0.103 → 0.127 → 0.113 → 0.109 (~$3.4M). **Xi Jinping
-  next General Secretary** read 0.866 → 0.867 → 0.869 → 0.86 (~$2.3M → ~$2.5M). **"Will Ethereum dip to $1,000 by December
-  31, 2026?"** read 0.139 → 0.126 → 0.10 (12-12; ~$23.9M) and is absent on 12-13. The venue's numbers are recorded as
-  observed facts; azimuth takes no position on the underlying questions ([[prediction-markets]]).
-- **Newly surfaced questions.** The **Fed-hike-after-January-2027** book (0.675 on 12-09, absent on 12-10) returned on 12-11
-  at 0.745 (24h +0.1, 7d +0.2) and read 0.745 → **0.775** (12-13, 7d +0.24; ~$14.0M). **"US x Iran effective ceasefire
-  continues through December 15, 2026?"** entered on 12-11 at 0.795 and read 0.84 → **0.90** (12-13; ~$1.3M). **"Will the US
-  economy be in a soft landing at the end of 2026?"** entered on 12-11 at 0.803 and read 0.845 → 0.852 (7d about +0.40 each
-  day; ~$0.19M). **US strike on Cuba** read 0.12 → 0.174 → 0.10. The 24h/7d fields are the venue's own; the feed omits a 24h
-  or 7d field on some books ([[prediction-markets]]).
+- The WorldMonitor prediction-market feed **held 50 markets on the 12-15, 12-16 and 12-17 pulls** (each with
+  `dataAvailable` true and a new `fetchedAt` stamp, so fresh retrievals; an L1 note exists for each of the three days, and
+  none for 12-14). The two Kalshi books stayed on every pull: **"China overtakes USA's economy by 2030?"** (0.14 each day;
+  ~$0.14M) and **"Will Elon Musk visit Mars in his lifetime?"** (0.12 on 12-15, 0.10 on 12-16 and 12-17; ~$0.13M). 12 books
+  rotated between 12-13 and 12-15, 12 between 12-15 and 12-16 and 12 between 12-16 and 12-17 ([[prediction-markets]]).
+- Cumulative traded volume across the 50 books went **~$194.0M (12-13) → ~$152.5M (12-15) → ~$106.2M (12-16) → ~$80.5M
+  (12-17)**. Again membership: the 12 books that left on 12-15 carried ~$141.4M (Bitcoin-$40,000 alone ~$120.8M, US strike on
+  Cuba ~$7.9M, the second Bitcoin-$40,000 book ~$6.5M) and the 12 entrants ~$96.9M (Israel–Iran ceasefire ~$69.1M,
+  Ethereum-$1,000 ~$24.0M); the 12 that left on 12-16 carried ~$74.5M (Israel–Iran ceasefire ~$69.1M) and the 12 entrants
+  ~$24.0M (the **measles ≥10,000** book ~$8.7M, two **Ornn H100 rental** books ~$4.5M each, **"Will Hamas agree to disarm by
+  December 31?"** ~$4.0M); the 12 that left on 12-17 carried ~$31.5M (Ethereum-$1,000 ~$24.2M, the Ornn H100 December book
+  ~$4.5M) and the 12 entrants ~$5.0M (mainly the **Teddy Riner 2027 French ballot** book, ~$1.1M). The sum is not a
+  like-for-like series ([[prediction-markets]]).
+- **Books carried through the cycle.** The **Fed-hike-after-January-2027** book read 0.775 (12-13; ~$14.0M) → 0.785 → 0.775 →
+  **0.785** (~$18.9M), the deepest book on 12-17. **Google best AI model** read 0.885 (12-13) → 0.895 (12-15) → **0.13**
+  (12-16; 24h −0.765, 7d −0.735; ~$7.0M) → **0.135** (12-17; ~$7.2M): the venue's quoted price moved by about 0.765 in one pull
+  and the feed carries no reason. **"Will Solana dip to $40 by December 31, 2026?"** read 0.109 → 0.119 → 0.183 → 0.103
+  (~$3.4M → ~$3.5M). **Xi Jinping next General Secretary** read 0.86 → 0.86 → 0.858 → 0.859 (~$2.5M → ~$2.7M). **"Will the US
+  strike 8 countries in 2026?"** read 0.763 → 0.764 → **0.898** → 0.90 (~$1.7M). The venue's numbers are recorded as observed
+  facts; azimuth takes no position on the underlying questions ([[prediction-markets]]).
+- **Returned and newly surfaced questions.** **Israel x Iran ceasefire** (last on the panel 12-10, absent 12-11 to 12-13)
+  returned on 12-15 at 0.885 (24h −0.01, 7d +0.06; ~$69.1M) and is absent on 12-16 and 12-17. **Ethereum-$1,000** read 0.12
+  (12-15; 24h +0.034, 7d −0.056) → 0.191 (12-16; 24h +0.0725; ~$24.2M). The **measles ≥10,000** book returned on 12-16 at 0.778
+  (24h +0.121, 7d +0.594; ~$8.7M) and read **0.754** on 12-17 (7d +0.5305). **"Will Hamas agree to disarm by December 31?"**
+  entered on 12-16 at 0.144 (7d +0.12; ~$4.0M) and read 0.146. **"Ukraine peace referendum scheduled by June 30, 2027?"** entered
+  on 12-16 at 0.11 and read 0.16 on 12-17 (24h +0.055). The 24h/7d fields are the venue's own; the feed omits a 24h or 7d
+  field on some books ([[prediction-markets]]).
 
 ## The panel
 
-- **Deepest books (by cumulative volume), 12-13.** **"Will Bitcoin dip to $40,000 by December 31, 2026?"** (0.246;
-  ~$120.8M) leads by a wide margin, then the **Fed-hike-after-January-2027** book (0.775; ~$14.0M), **US strike on Cuba by
-  December 31?** (0.10; ~$7.9M), **"Will Bitcoin dip to $40,000 in December?"** (0.256; ~$6.5M), **"Will Indiana enact a
-  data center moratorium by December 31, 2027?"** (0.205; ~$6.4M), **Google best AI model** (0.885; ~$6.2M), the **Ornn B200
-  rental above $9.00 (December 2026)** book (0.155; ~$4.1M), **Solana-$40** (0.109; ~$3.4M), the **Ornn B300 rental above
-  $12.00 (January 2027)** book (0.235; ~$3.1M) and **Xi Jinping** (0.86; ~$2.5M). On 12-11 the order was topped by
-  Ethereum-$1,000 (0.126; ~$23.8M), the Fed-January-2027 book (0.745) and US-strike-on-Cuba (0.12); on 12-12 by
-  Bitcoin-$40,000 (0.249; ~$120.0M), Ethereum-$1,000 (0.10) and the Fed-January-2027 book (0.745). Each figure is the venue's
-  quoted price and recorded book size ([[prediction-markets]]).
-- **Highest-priced questions (the near-certain tail).** Books above 0.75 numbered **15 on 12-10, 13 on 12-11, 11 on 12-12
-  and 16 on 12-13**. On 12-13 the top of the tail was **US x Iran effective ceasefire through December 15** (0.90), the
-  **Anthropic Q4-revenue** book (0.893), the **Central Bank of Chile no-change** book (0.89), then three books at 0.885:
-  **Google best AI model**, **Christopher Luxon next New Zealand Prime Minister** (0.82 on 12-12, its first day) and the
-  **Anthropic 2027-revenue-above-$100B** book; the **Bank of England 25 bp increase after December** book read 0.875. The 12-10 leader **"Will 4 Jensen Huang affairs be reported by December 31?"** (0.9)
-  is absent from 12-11 on. A high price reads as a high venue-implied probability; it is the market's number, not azimuth's
-  forecast ([[prediction-markets]]).
-- **Biggest priced moves among the books shown.** 41, 41 and 44 of the 50 books carry a 7d field on 12-11, 12-12 and 12-13
-  (40 on 12-10). On 12-12 the two **Bitcoin-$40,000** books were the largest 7d fallers (−0.473 to 0.249 and −0.493 to 0.255,
-  both also about −0.12 on the day); on 12-13 they still led at −0.271 and −0.268. The **US–Canada tariff-agreement** book
-  kept falling (7d −0.285 on 12-11, −0.25 on 12-12, −0.205 on 12-13; 0.11). The largest 7d risers across the three pulls were
-  the **soft-landing** book (about +0.40 each day), **US x Iran effective ceasefire** (+0.36, +0.455, +0.285) and the
-  **Chile no-change** book (+0.235, +0.23, +0.265). On the day (24h) the **Fed-January-2027** book read +0.1 on 12-11 and the
-  **Hibachi token-launch** book −0.1075 (0.106) on 12-13. The venue prices are observed datapoints; azimuth takes no position
-  on any of the underlying questions ([[prediction-markets]]).
-- **Thematic clusters.** Geopolitics holds US x Iran effective ceasefire, US strike on Cuba, the **US-strike-8-countries**
-  book (0.842 on 12-10, absent 12-11 and 12-12, back at 0.763 on 12-13), Houthis-capture-Taiz (0.14), Saudi-troops-in-Yemen
-  (0.16) and Pakistan action against Yemen (0.108); Israel–Iran ceasefire and Israel–Hamas Phase II left on 12-11 and the
-  Russia-enters-Druzkhivka book (0.105, ~$2.0M) came on 12-11 and left on 12-13; macro holds the Fed-January and April 2027
-  hike books, a Fed pause-hike-pause book (0.205), soft landing, Chile, Bank of England and Eurozone-GDP (0.855); tech and AI
-  hold Google-best-model, the two Anthropic revenue books, the Ornn compute-rental books, an OpenAI IPO-market-cap book
-  (0.168) and the Indiana, Louisiana and Oklahoma data-center-moratorium books; crypto holds the two Bitcoin-$40,000 books,
-  Solana and the Hibachi and Probable token books; the two Kalshi books cover the China economy and a Mars visit. Every price
-  is the venue's ([[prediction-markets]]).
+- **Deepest books (by cumulative volume), 12-17.** The **Fed-hike-after-January-2027** book (0.785; ~$18.9M) leads, then the
+  **measles ≥10,000** book (0.754; ~$8.7M), **Google best AI model** (0.135; ~$7.2M), **Indiana data-center moratorium by
+  December 31, 2027** (0.20; ~$6.4M), the **Ornn H100 rental above … (January 2027)** book (0.205; ~$4.6M), **"Will Hamas agree
+  to disarm by December 31?"** (0.146; ~$4.0M), the **Ornn B300 rental (January 2027)** book (0.145; ~$3.6M), **Solana-$40**
+  (0.103; ~$3.5M), **Xi Jinping** (0.859; ~$2.7M) and **US strike on 8 countries** (0.90; ~$1.7M). On 12-15 the order was topped
+  by Israel–Iran (0.885; ~$69.1M), Ethereum-$1,000 (0.12; ~$24.0M) and the Fed-January-2027 book (0.785; ~$16.3M); on 12-16 by
+  Ethereum-$1,000 (0.191; ~$24.2M), the Fed-January-2027 book (0.775; ~$18.7M) and the measles book (0.778; ~$8.7M). Each
+  figure is the venue's quoted price and recorded book size ([[prediction-markets]]).
+- **Highest-priced questions (the near-certain tail).** Books above 0.75 numbered **16 on 12-13, 15 on 12-15, 15 on 12-16
+  and 11 on 12-17**. On 12-17 the top of the tail was **"Will the US strike 8 countries in 2026?"** (0.90), the **US
+  soft-landing** book (0.892), the **Anthropic 2027-revenue-above-$100B** book (0.885), the **Eurozone annual GDP growth
+  range** book (0.865), the **Anthropic Q4-revenue** book (0.864) and the **Xi Jinping Politburo membership** book (0.86). On
+  12-15 it was Google best AI model and **"Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?"** (both
+  0.895; the latter 24h +0.325, 7d +0.48, ~$0.21M), then Israel–Iran (0.885). A high price reads as a high venue-implied
+  probability; it is the market's number, not azimuth's forecast ([[prediction-markets]]).
+- **Biggest priced moves among the books shown.** 44, 46 and 43 of the 50 books carry a 7d field on 12-15, 12-16 and 12-17
+  (44 on 12-13). The largest 7d fall on 12-15 was the **US–Canada tariff-agreement** book (−0.355 to 0.115) and on 12-16 and
+  12-17 **Google best AI model** (−0.735 to 0.13, then −0.74 to 0.135); other large 7d falls were the **Ornn H100 December**
+  book (−0.38 to 0.165 on 12-16) and the **Jumper token-launch** book (−0.29 to 0.12 on 12-17). The largest 7d risers were the
+  Russia–Ukraine meeting book (+0.48 on 12-15), the **measles** book (+0.594 on 12-16, +0.5305 on 12-17) and the **soft-landing**
+  book (+0.2925, +0.316, +0.2975). On the day (24h) the biggest moves were the Russia–Ukraine meeting book +0.325 (12-15), the
+  Google book −0.765 (12-16) and the **Greta Thunberg arrest** book −0.151 (0.133, 12-17). The venue prices are observed
+  datapoints; azimuth takes no position on any of the underlying questions ([[prediction-markets]]).
+- **Thematic clusters.** Macro holds the Fed-January and April 2027 hike books, a Fed pause-hike-pause book (0.205 on 12-17),
+  soft landing and Eurozone GDP; tech and AI hold Google-best-model, the two Anthropic revenue books, the Ornn compute-rental
+  books (B300, H100 and a new H200 February 2027 book at 0.185), an OpenAI market-cap book (0.176) and the Indiana, Louisiana
+  (0.12) and Oklahoma (0.175) data-center-moratorium books; crypto holds Solana-$40, Ethereum-$1,000 on 12-15 and 12-16 and the
+  Jumper and Hibachi token-launch books, with the two Bitcoin-$40,000 books gone from 12-15; geopolitics holds US strike on 8
+  countries, Hamas-disarm, Houthis-capture-Taiz (back on 12-17 at 0.11) and the Ukraine peace-referendum book; the two Kalshi
+  books cover the China economy and a Mars visit. Every price is the venue's ([[prediction-markets]]).
 
 ## Reading the week
 
-- The cycle's story is again a **panel that holds 50 books while its membership turns over every day** (13, 9, 11 books),
-  so the volume sum (~$146M → ~$84M → ~$206M → ~$194M) tracks which deep books are listed, not trading: the Israel–Iran
-  ceasefire book (~$67.9M) left on 12-11 and the Bitcoin-$40,000 book (~$120M) arrived on 12-12. Among books present on both
-  12-10 and 12-13, Google is higher (0.875 → 0.885), Solana-$40 higher (0.103 → 0.109), Xi-General-Secretary lower (0.866 →
-  0.86) and the Chile no-change book higher (0.865 → 0.89). azimuth states what was recorded and stops there: every price is
-  the market's, not azimuth's, and the editorial line forbids reading any of them as a forecast or a reason to trade
-  ([[prediction-markets]]).
+- The cycle's story is again a **panel that holds 50 books while its membership turns over every day** (12, 12, 12 books),
+  so the volume sum (~$194M → ~$153M → ~$106M → ~$81M) tracks which deep books are listed, not trading: the Bitcoin-$40,000
+  book (~$121M) left on 12-15, the Israel–Iran ceasefire book (~$69M) came and went (12-15 only) and Ethereum-$1,000 (~$24M)
+  was listed on 12-15 and 12-16. Among books present on both 12-13 and 12-17, the Fed-January-2027 book is higher (0.775 →
+  0.785), Google much lower (0.885 → 0.135), Solana-$40 lower (0.109 → 0.103), Xi-General-Secretary about flat (0.86 → 0.859),
+  US-strike-on-8-countries higher (0.763 → 0.90) and the soft-landing book higher (0.852 → 0.892). azimuth states what was
+  recorded and stops there: every price is the market's, not azimuth's, and the editorial line forbids reading any of them as
+  a forecast or a reason to trade ([[prediction-markets]]).
 - **Breadth note (honest scope):** this brief reports the **spread** of priced questions — deepest books,
   highest-priced tail, biggest moves and thematic clusters — rather than a single contract. Where a question persists
-  across pulls (Google, Solana-$40, Xi, the Ornn B200 book), its price and book stay comparable; newly-surfaced questions
-  are reported at their first quoted level, and the panel-wide volume sum is only comparable when membership is, which it
-  was not here: 33 of the 12-10 books remain in the 12-13 panel (the 17 that left carried ~$115.7M on 12-10; the 17 that
-  arrived carry ~$162.5M on 12-13), and a book's absence from the panel does not mean it stopped trading. Ingest ran on each
-  of 12-11, 12-12 and 12-13 with no missing day ([[prediction-markets]]).
+  across pulls (the Fed-January book, Google, Solana-$40, Xi, the Ornn B300 book), its price and book stay comparable;
+  newly-surfaced questions are reported at their first quoted level, and the panel-wide volume sum is only comparable when
+  membership is, which it was not here: 32 of the 12-13 books remain in the 12-17 panel (the 18 that left carried ~$144.4M on
+  12-13; the 18 that arrived carry ~$23.5M on 12-17), 27 books sit on all four pulls, and a book's absence from the panel does
+  not mean it stopped trading. Ingest ran on each of 12-15, 12-16 and 12-17 with no missing day among them; there is no
+  12-14 pull ([[prediction-markets]]).
 
 ## Changelog
+- 2026-12-17 — daily-ingest synthesis (2026-W51): absorbed the 12-15, 12-16 and 12-17 pulls (read vs the 12-13 reading; no 12-14 pull). Panel held 50 books (48 Polymarket + 2 Kalshi) with 12 new books each pull; volume sum ~$194.0M → ~$152.5M → ~$106.2M → ~$80.5M, membership-driven (Bitcoin-$40,000 ~$120.8M left 12-15; Israel–Iran ceasefire ~$69.1M returned 12-15 and left 12-16). Venue-quoted: Google best AI model 0.885 → 0.895 → 0.13 → 0.135; Fed-January-2027 book 0.775 → 0.785 → 0.775 → 0.785 (~$18.9M); measles ≥10,000 returned 12-16 at 0.778, 0.754 on 12-17. Prices are the venue's numbers, never forecasts ([[prediction-markets]]).
 - 2026-12-14 — daily-ingest synthesis (2026-W50): absorbed the 12-11, 12-12 and 12-13 pulls against 12-10. 50 books each pull (48 Polymarket + 2 Kalshi); membership rotated 13 / 9 / 11 books a day, so the volume sum read ~$145.9M → ~$83.5M → ~$206.1M → ~$194.0M, mostly the Israel–Iran ceasefire book (~$67.9M) leaving on 12-11 and the Bitcoin-$40,000-by-year-end book (~$120M) entering as the deepest on 12-12 (0.249 → 0.246). Fed-hike-after-January-2027 book back at 0.745 → 0.775 (~$14.0M); Ethereum-$1,000 0.139 → 0.10, then absent on 12-13; US x Iran effective ceasefire new at 0.795 → 0.90; books above 0.75: 15 → 13 → 11 → 16. Venue-quoted prices only, no forecast or trading framing ([[prediction-markets]]).
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07, 12-08, 12-09 and 12-10 pulls against 12-06. 50 books each pull (50 Polymarket on 12-07; 48 Polymarket + 2 Kalshi from 12-08); membership rotated 13 / 14 / 12 / 14 books a day, so the volume sum read ~$301.1M → ~$284.2M → ~$147.6M → ~$147.2M → ~$145.9M, mostly the Netanyahu-out book (~$126.4M) leaving on 12-08. Israel–Iran ceasefire is now deepest at 0.785 → 0.825 → 0.845 → 0.885 → 0.885 (~$67.9M); Ethereum-$1,000 0.216 → 0.139; Predict.fun FDV book new on 12-10 (0.221, ~$11.5M); books above 0.75: 16 → 16 → 12 → 15 → 15. Venue-quoted prices only, no forecast or trading framing ([[prediction-markets]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls against 12-03. 50 books each pull (all Polymarket; the 12-03 Kalshi book left); membership rotated 21 / 15 / 16 books a day, so the volume sum read ~$438.2M → ~$486.0M → ~$284.8M → ~$301.1M as a membership effect. Netanyahu-out back at 0.815 → 0.87 → 0.865 (~$126.3M, deepest from 12-05); Lisnard 0.263 on 12-04 then absent; measles ≥10,000 book new on 12-05 at 0.183 → 0.204; books above 0.75: 9 → 14 → 13 → 16. Venue-quoted prices only, no forecast or trading framing ([[prediction-markets]]).
@@ -193,3 +198,4 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 - 2026-07-30 — daily-ingest synthesis (2026-W31): absorbed the 2026-07-26 through 2026-07-30 ingest after a five-day gap behind the live L1 — an eighth listing rotation. The "Will Base launch a token by December 31, 2026?" market (0.12 yes, ~$7.43M through 07-25) no longer appears; the 07-30 pull instead lists Polymarket's "Will no Fed rate cuts happen in 2026?" at a 0.891 yes price (89.1% implied probability) on $45,639,591 cumulative volume — the deepest book recorded in the brief's run, a US monetary-policy question after a crypto/tech one, resolving 2026-12-31. Rewrote the at-a-glance, market and reading sections around the new listing and extended the breadth note to eight straight rotations; because the question changed, price and volume are not week-on-week comparable. Venue-quoted price reported as an observed fact — no forecast, no investment framing, no position on the underlying question ([[prediction-markets]]).
 - 2026-08-01 — daily-ingest synthesis (2026-W31): absorbed the 2026-07-31 and 2026-08-01 ingests — a ninth listing rotation. The "Will no Fed rate cuts happen in 2026?" market (0.891 yes, ~$45.64M through 07-30) no longer appears; the 07-31 pull instead lists Polymarket's "Will the U.S. invade Iran before 2027?" at a 0.245 yes price (24.5% implied probability) on $50,904,761 cumulative volume, and the 08-01 pull holds the same listing with the book ticking up ~$0.6M to $51,530,245 — the deepest recorded in the brief's run, resolving end-2026. Rewrote the at-a-glance, market and reading sections around the new listing and extended the breadth note to nine straight rotations; because the question changed, price and volume are not week-on-week comparable. Venue-quoted price reported as an observed fact — no forecast, no investment framing, no position on the underlying question ([[prediction-markets]]).
 - 2026-08-13 — daily-ingest synthesis (2026-W33): absorbed the 2026-08-07 through 2026-08-13 ingest — no listing rotation, the first such week since the ninth rotation on 08-01. Polymarket's "Will the U.S. invade Iran before 2027?" remained the sole listed contract; yes price moved from 0.185 (18.5% implied probability) on 08-07 to 0.175 (17.5%) on 08-13 — a 1.0-percentage-point decline, fluctuating between 0.155 and 0.185 across the intervening daily pulls — while cumulative volume rose from $57,492,676 to $58,544,751 (~$1.05M / ~1.8% increase), still the deepest book recorded in the brief's run. Venue-quoted price reported as an observed fact — no forecast, no investment framing, no position on the underlying question ([[prediction-markets]]).
+
