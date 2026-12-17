@@ -220,13 +220,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -291,13 +291,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -346,13 +346,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -401,13 +401,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -480,13 +480,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -559,13 +559,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -614,13 +614,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -669,13 +669,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -724,13 +724,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -803,13 +803,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -858,13 +858,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -913,13 +913,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T00:00:00Z",
+          "value": "2026-12-17T00:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -968,13 +968,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T04:00:00Z",
+          "value": "2026-12-17T04:00:00Z",
           "datatype": "dateTime"
         },
         {
@@ -1151,13 +1151,13 @@
         {
           "pred": "week",
           "label": "week",
-          "value": "2026-W50",
+          "value": "2026-W51",
           "datatype": "string"
         },
         {
           "pred": "updated",
           "label": "updated at",
-          "value": "2026-12-13T04:00:00Z",
+          "value": "2026-12-17T04:00:00Z",
           "datatype": "dateTime"
         },
         {

@@ -550,8 +550,7 @@
       "themes": [
         "energy-supply",
         "geophysical",
-        "humanitarian",
-        "prediction-markets"
+        "humanitarian"
       ],
       "evidence": [
         {
@@ -1877,7 +1876,6 @@
       "themes": [
         "geophysical",
         "humanitarian",
-        "prediction-markets",
         "public-health"
       ],
       "evidence": [
@@ -2837,13 +2835,6 @@
       "rel": "named-in"
     },
     {
-      "source": "entity:new-zealand",
-      "target": "brief:prediction-markets-weekly",
-      "cross_theme": true,
-      "rel": "mentioned-in",
-      "weight": 0
-    },
-    {
       "source": "entity:california",
       "target": "brief:climate-signals-weekly",
       "cross_theme": true,
@@ -4674,13 +4665,6 @@
       "target": "source:displacement-flows",
       "cross_theme": false,
       "rel": "named-in"
-    },
-    {
-      "source": "entity:chile",
-      "target": "brief:prediction-markets-weekly",
-      "cross_theme": true,
-      "rel": "mentioned-in",
-      "weight": 0
     },
     {
       "source": "entity:chile",
