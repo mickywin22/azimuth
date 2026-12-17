@@ -2,8 +2,8 @@
 title: Orbital Watch Weekly
 type: L2-brief
 theme: orbital-watch
-week: 2026-W50
-updated: 2026-12-13T00:00:00Z
+week: 2026-W51
+updated: 2026-12-17T00:00:00Z
 sources: [orbital-satellites]
 license: CC-BY-4.0
 attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for upstream sources
@@ -16,45 +16,46 @@ attribution: azimuth (HemySphere doctrine demonstrator) — see CREDITS.md for u
 > element sets** — a satellite's TLE-derived position, altitude, inclination and velocity are
 > observed public data (CelesTrak, from US Space Command releases) — and never speculates on
 > a satellite's mission or intent beyond the catalogue's own type label. Every claim links to
-> the L1 note it rests on. (This cycle absorbs the 2026-12-11 → 2026-12-13 pulls, read against 2026-12-10: the
-> tracked catalogue **held at 114 objects on 12-11, 12-12 and 12-13 — 0 added, 0 removed on each day, ids identical
-> to 12-10**. US 54 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and military 50 / optical 47 / SAR 17 are unchanged. Only the
+> the L1 note it rests on. (This cycle absorbs the 2026-12-15 → 2026-12-17 pulls, read against 2026-12-13; there is no 2026-12-14 pull: the
+> tracked catalogue **held at 114 objects on 12-15, 12-16 and 12-17 — 0 added, 0 removed on each day, ids identical
+> to 12-13**. US 54 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and military 50 / optical 47 / SAR 17 are unchanged. Only the
 > TLE epochs advanced; **USA 271 still holds its ≈ 330.47 element set as the lagging floor on every pull**. Reported
 > as observed counts and labels only [[orbital-satellites]].)
 
 ## This week at a glance
 
-- The CelesTrak channel tracks **114 catalogued satellites** in the 12-11, 12-12 and 12-13 pulls, **unchanged** from
-  the 114 recorded on 12-10 (itself one down from the 115 held on 12-03 and 12-06 through 12-09); no object was added
-  or removed on any of the three days and the id set is identical to 12-10 ([[orbital-satellites]]).
-- By operator country the 12-13 pull records: **the US at 54 objects**, ahead of **China (30)** and the **EU (19)**,
-  with India (7), Turkey (3) and South Korea (1); the split is identical on 12-11 and 12-12 and equals the 12-10
+- The CelesTrak channel tracks **114 catalogued satellites** in the 12-15, 12-16 and 12-17 pulls, **unchanged** from
+  the 114 recorded on 12-13 and 12-10 (itself one down from the 115 held on 12-03 and 12-06 through 12-09); no object was added
+  or removed on any of the three days and the id set is identical to 12-13. There is no 12-14 pull, so the 12-13 → 12-15
+  step spans two days of ingest ([[orbital-satellites]]).
+- By operator country the 12-17 pull records: **the US at 54 objects**, ahead of **China (30)** and the **EU (19)**,
+  with India (7), Turkey (3) and South Korea (1); the split is identical on 12-15 and 12-16 and equals the 12-13
   reading, the catalogue's own attribution field, as published ([[orbital-satellites]]).
-- By the catalogue's type label the 12-13 pull records **50 military**, **47 optical-imaging** and **17 SAR**,
-  identical on all three new days and on 12-10; the feed's classification, not azimuth's ([[orbital-satellites]]).
-- Element-set epochs (day-of-year, 2026): the newest element set was ≈ 345.69 on 12-11 (PLEIADES NEO 4), ≈ 346.57 on
-  12-12 (COSMO-SKYMED 3) and ≈ 347.57 on 12-13 (SAR-LUPE 2), from ≈ 344.66 (GOKTURK 1A) on 12-10. The oldest element
+- By the catalogue's type label the 12-17 pull records **50 military**, **47 optical-imaging** and **17 SAR**,
+  identical on all three new days and on 12-13; the feed's classification, not azimuth's ([[orbital-satellites]]).
+- Element-set epochs (day-of-year, 2026): the newest element set was ≈ 348.90 on 12-15 (GAOFEN-12 03), ≈ 350.57 on
+  12-16 (SAR-LUPE 2) and ≈ 351.35 on 12-17 (YAOGAN-10), from ≈ 347.57 (SAR-LUPE 2) on 12-13. The oldest element
   set is USA 271 at ≈ 330.47 (≈ 26 November) on every pull, with USA 325 (≈ 334.45) and USA 324 (≈ 334.46) next oldest
-  each day; the fourth-oldest is USA 342 at ≈ 343.53 on 12-11 and 12-12 and TERRASAR-X at ≈ 344.72 on 12-13
-  ([[orbital-satellites]]).
+  each day; the fourth-oldest is USA 342 at ≈ 346.24 on 12-15 and ≈ 349.52 on 12-16 and 12-17 ([[orbital-satellites]]).
 
 ## Reading the week
 
-- The 12-11, 12-12 and 12-13 pulls are **flat cycles**: 114 objects, US 54 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1,
-  military 50 / optical 47 / SAR 17, with no id added or dropped against 12-10. The 12-10 removal of USA 176 (DSP 22)
+- The 12-15, 12-16 and 12-17 pulls are **flat cycles**: 114 objects, US 54 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1,
+  military 50 / optical 47 / SAR 17, with no id added or dropped against 12-13. The 12-10 removal of USA 176 (DSP 22)
   stands as the latest change in the roster; the feed does not say whether the entry was retired, reclassified or
   dropped from the extract, and azimuth infers no launch, decay, mission or intent ([[orbital-satellites]]).
 - The US lead remains, at 54 objects against China (30) and the EU (19), and the military label (50) remains the
   largest type band, ahead of optical (47). These are observed catalogue composition counts, not a capability or
   intent comparison between operators ([[orbital-satellites]]).
-- Epochs show the roster being refreshed unevenly: the newest set advanced by roughly a day per pull, but USA 271
-  carries the same ≈ 330.47 set on every pull from 12-03 to 12-13 (a floor about 17 days behind the 12-13 newest
-  set). USA 342 held ≈ 343.53 on 12-10, 12-11 and 12-12 and had moved to ≈ 346.24 by 12-13. The data records the
+- Epochs show the roster being refreshed unevenly: the newest set advanced by roughly a day or more per pull, but USA 271
+  carries the same ≈ 330.47 set on every pull from 12-03 to 12-17 (a floor about 21 days behind the 12-17 newest
+  set). USA 342 held ≈ 346.24 on 12-15 and had moved to ≈ 349.52 by 12-16. The data records the
   staleness only and gives no reason for it ([[orbital-satellites]]).
-- The ingest ran on each of 12-11, 12-12 and 12-13, so there is no missing day in this window
-  ([[orbital-satellites]]).
+- The ingest ran on each of 12-15, 12-16 and 12-17; no 12-14 pull exists, so 12-14 is a missing day in this
+  window ([[orbital-satellites]]).
 
 ## Changelog
+- 2026-12-17 — daily-ingest synthesis (2026-W51): absorbed the 12-15 → 12-17 pulls, read against 2026-12-13 (no 12-14 pull) — three flat cycles at 114 objects (0 added / 0 removed, ids identical to 12-13); US 54 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and military 50 / optical 47 / SAR 17 unchanged. Newest element set advanced ≈ 348.90 → 350.57 → 351.35 (from ≈ 347.57 on 12-13) while USA 271 stayed the lagging floor at ≈ 330.47 on every pull; USA 342 moved ≈ 346.24 → ≈ 349.52 on 12-16; observed counts only ([[orbital-satellites]]).
 - 2026-12-14 — daily-ingest synthesis (2026-W50): absorbed the 12-11 → 12-13 pulls — three flat cycles at 114 objects (0 added / 0 removed, ids identical to 12-10); US 54 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and military 50 / optical 47 / SAR 17 unchanged. Newest element set advanced ≈ 345.69 → 346.57 → 347.57 (from ≈ 344.66 on 12-10) while USA 271 stayed the lagging floor at ≈ 330.47 on every pull; USA 342 moved ≈ 343.53 → ≈ 346.24 on 12-13; observed counts only ([[orbital-satellites]]).
 - 2026-12-10 — daily-ingest synthesis (2026-W50): absorbed the 12-07 → 12-10 pulls — three flat cycles at 115 objects (ids identical to 12-06), then 12-10 recorded 114: one removed (id 28158, USA 176 (DSP 22), US / military), none added, so US 55 → 54 and military 51 → 50; CN 30 / EU 19 / IN 7 / TR 3 / KR 1 and optical 47 / SAR 17 unchanged. Newest element set advanced ≈ 341.56 → 342.39 → 343.64 → 344.66 (from ≈ 340.38 on 12-06) while USA 271 stayed the lagging floor at ≈ 330.47 on every pull; observed counts only ([[orbital-satellites]]).
 - 2026-12-06 — daily-ingest synthesis (2026-W49): absorbed the 12-04, 12-05 and 12-06 pulls — three flat cycles after the 12-03 step. 115 objects on every pull, 0 added / 0 removed, ids identical to 12-03; US 55 / CN 30 / EU 19 / IN 7 / TR 3 / KR 1, military 51 / optical 47 / SAR 17 unchanged. Newest element set advanced ≈ 338.33 → 339.34 → 340.38 (from ≈ 337.01 on 12-03) while USA 271 stayed the lagging floor at ≈ 330.47 on every pull; observed counts only ([[orbital-satellites]]).
