@@ -161,161 +161,161 @@
       "label": "GIE AGSI+ (Gas Infrastructure Europe)",
       "kind": "source",
       "theme": "energy-supply",
-      "url": "sources/2026-12-17/natural-gas-storage-eu.html"
+      "url": "sources/2026-12-18/natural-gas-storage-eu.html"
     },
     {
       "id": "source:crude-oil-inventories",
       "label": "U.S. EIA (Energy Information Administration)",
       "kind": "source",
       "theme": "energy-supply",
-      "url": "sources/2026-12-17/crude-oil-inventories.html"
+      "url": "sources/2026-12-18/crude-oil-inventories.html"
     },
     {
       "id": "source:fuel-prices",
       "label": "WorldMonitor aggregated fuel-price feed",
       "kind": "source",
       "theme": "energy-supply",
-      "url": "sources/2026-12-17/fuel-prices.html"
+      "url": "sources/2026-12-18/fuel-prices.html"
     },
     {
       "id": "source:energy-prices",
       "label": "WorldMonitor aggregated energy spot/forward feed",
       "kind": "source",
       "theme": "energy-supply",
-      "url": "sources/2026-12-17/energy-prices.html"
+      "url": "sources/2026-12-18/energy-prices.html"
     },
     {
       "id": "source:earthquakes",
       "label": "USGS Earthquake Hazards Program",
       "kind": "source",
       "theme": "geophysical",
-      "url": "sources/2026-12-17/earthquakes.html"
+      "url": "sources/2026-12-18/earthquakes.html"
     },
     {
       "id": "source:climate-anomalies",
       "label": "NOAA / NASA reanalysis regional temperature & precipitation anomalies",
       "kind": "source",
       "theme": "climate-signals",
-      "url": "sources/2026-12-17/climate-anomalies.html"
+      "url": "sources/2026-12-18/climate-anomalies.html"
     },
     {
       "id": "source:co2-monitoring",
       "label": "NOAA Global Monitoring Laboratory (atmospheric CO2 record)",
       "kind": "source",
       "theme": "climate-signals",
-      "url": "sources/2026-12-17/co2-monitoring.html"
+      "url": "sources/2026-12-18/co2-monitoring.html"
     },
     {
       "id": "source:sea-ice-extent",
       "label": "NSIDC / NOAA@NSIDC Sea Ice Index (satellite-passive-microwave sea-ice extent)",
       "kind": "source",
       "theme": "climate-signals",
-      "url": "sources/2026-12-17/sea-ice-extent.html"
+      "url": "sources/2026-12-18/sea-ice-extent.html"
     },
     {
       "id": "source:prediction-markets",
       "label": "Polymarket public odds",
       "kind": "source",
       "theme": "prediction-markets",
-      "url": "sources/2026-12-17/prediction-markets.html"
+      "url": "sources/2026-12-18/prediction-markets.html"
     },
     {
       "id": "source:wildfire-detections",
       "label": "NASA FIRMS (VIIRS active-fire / thermal-anomaly detections)",
       "kind": "source",
       "theme": "environmental-hazards",
-      "url": "sources/2026-12-17/wildfire-detections.html"
+      "url": "sources/2026-12-18/wildfire-detections.html"
     },
     {
       "id": "source:thermal-escalations",
       "label": "NASA FIRMS (VIIRS thermal anomalies, clustered into escalation signals)",
       "kind": "source",
       "theme": "environmental-hazards",
-      "url": "sources/2026-12-17/thermal-escalations.html"
+      "url": "sources/2026-12-18/thermal-escalations.html"
     },
     {
       "id": "source:natural-events",
       "label": "NASA EONET + GDACS (UN-coordinated disaster alerts)",
       "kind": "source",
       "theme": "environmental-hazards",
-      "url": "sources/2026-12-17/natural-events.html"
+      "url": "sources/2026-12-18/natural-events.html"
     },
     {
       "id": "source:radiation-observations",
       "label": "US EPA RadNet + Safecast (ambient radiation measurements)",
       "kind": "source",
       "theme": "environmental-hazards",
-      "url": "sources/2026-12-17/radiation-observations.html"
+      "url": "sources/2026-12-18/radiation-observations.html"
     },
     {
       "id": "source:conflict-events-ucdp",
       "label": "UCDP (Uppsala Conflict Data Program \u2014 Georeferenced Event Dataset)",
       "kind": "source",
       "theme": "conflict-watch",
-      "url": "sources/2026-12-17/conflict-events-ucdp.html"
+      "url": "sources/2026-12-18/conflict-events-ucdp.html"
     },
     {
       "id": "source:cyber-threats",
       "label": "abuse.ch (URLhaus malware URLs + Feodo Tracker C2 indicators)",
       "kind": "source",
       "theme": "cyber-watch",
-      "url": "sources/2026-12-17/cyber-threats.html"
+      "url": "sources/2026-12-18/cyber-threats.html"
     },
     {
       "id": "source:disease-outbreaks",
       "label": "WHO Disease Outbreak News + US CDC Health Alert Network",
       "kind": "source",
       "theme": "public-health",
-      "url": "sources/2026-12-17/disease-outbreaks.html"
+      "url": "sources/2026-12-18/disease-outbreaks.html"
     },
     {
       "id": "source:crypto-quotes",
       "label": "CoinGecko (cryptocurrency spot prices & market data)",
       "kind": "source",
       "theme": "macro-markets",
-      "url": "sources/2026-12-17/crypto-quotes.html"
+      "url": "sources/2026-12-18/crypto-quotes.html"
     },
     {
       "id": "source:world-bank-gdp",
       "label": "World Bank Open Data (GDP, current US$)",
       "kind": "source",
       "theme": "macro-markets",
-      "url": "sources/2026-12-17/world-bank-gdp.html"
+      "url": "sources/2026-12-18/world-bank-gdp.html"
     },
     {
       "id": "source:world-bank-cpi",
       "label": "World Bank Open Data (inflation, consumer prices, annual %)",
       "kind": "source",
       "theme": "macro-markets",
-      "url": "sources/2026-12-17/world-bank-cpi.html"
+      "url": "sources/2026-12-18/world-bank-cpi.html"
     },
     {
       "id": "source:world-bank-unemployment",
       "label": "World Bank Open Data (unemployment, % of labor force, modeled ILO)",
       "kind": "source",
       "theme": "macro-markets",
-      "url": "sources/2026-12-17/world-bank-unemployment.html"
+      "url": "sources/2026-12-18/world-bank-unemployment.html"
     },
     {
       "id": "source:orbital-satellites",
       "label": "CelesTrak TLE element sets (derived from US Space Command public catalog)",
       "kind": "source",
       "theme": "orbital-watch",
-      "url": "sources/2026-12-17/orbital-satellites.html"
+      "url": "sources/2026-12-18/orbital-satellites.html"
     },
     {
       "id": "source:displacement-flows",
       "label": "UNHCR Refugee Data + UN OCHA HAPI (refugee / asylum / IDP counts)",
       "kind": "source",
       "theme": "humanitarian",
-      "url": "sources/2026-12-17/displacement-flows.html"
+      "url": "sources/2026-12-18/displacement-flows.html"
     },
     {
       "id": "source:internet-outages",
       "label": "Cloudflare Radar (internet outages & traffic anomalies)",
       "kind": "source",
       "theme": "infrastructure-watch",
-      "url": "sources/2026-12-17/internet-outages.html"
+      "url": "sources/2026-12-18/internet-outages.html"
     },
     {
       "id": "entity:papua-new-guinea",
@@ -326,6 +326,7 @@
       "themes": [
         "conflict-watch",
         "energy-supply",
+        "environmental-hazards",
         "geophysical",
         "humanitarian"
       ],
@@ -333,25 +334,31 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"Civilians\", \"sourceOriginal\": \"local source\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_ONE_SIDED\"}, {\"country\": \"Papua New Guinea\", \"dateEnd\": 1791158400000, \"dateStart\": 1791158400000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\": 1, \"ha\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026e\": 5.06, \"observedAt\": \"2026-12-08\", \"source\": \"iccc.gov.pg\", \"usdPrice\": 1.1113, \"wowPct\": -0.13}, \"name\": \"Papua New Guinea\"}, {\"code\": \"QA\", \"currency\": \"QAR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.05, \"observedAt\": \"2026-11\u2026"
+        },
+        {
+          "theme": "environmental-hazards",
+          "source": "natural-events",
+          "day": "2026-12-18",
+          "text": "\u2026\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam\", \"closed\": false, \"conePolygon\": [], \"date\": 1774051200000, \"description\":\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20269496, \"longitude\": 154.7383}, \"magnitude\": 4.5, \"occurredAt\": 1797417051788, \"place\": \"198 km SSW of Panguna, Papua New Guinea\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"code\": \"PNG\", \"hostAsylumSeekers\": 3121, \"hostRefugees\": 7727, \"hostTotal\": 10848, \"idps\": 70124, \"name\": \"Papua New Guinea\", \"refugees\": 656, \"stateless\": 0, \"totalDisplaced\": 72135}, {\"asylumSeekers\": 750, \"code\": \"HUN\", \"hostAsylu\u2026"
         }
       ]
@@ -373,31 +380,31 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20261.5362, \"observedAt\": \"2026-12-07\", \"source\": \"gov.uk/desnz\", \"usdPrice\": 1.9734, \"wowPct\": -3.51}, \"name\": \"United Kingdom\"}, {\"code\": \"GT\", \"currency\": \"GTQ\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 9.246, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026efugees\": 598230, \"hostTotal\": 725829, \"idps\": 0, \"location\": {\"latitude\": 55.4, \"longitude\": -3.4}, \"name\": \"United Kingdom of Great Britain and Northern Ireland\", \"refugees\": 320, \"stateless\": 0, \"totalDisplaced\": 841}, {\"asylumSeek\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026182294 | | Japan | JPN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.17253034260247 | | United Kingdom | GBR | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.88306881625999 | | United States |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026| 2025 | 3908963178796.46 | | Japan | JPN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4435162999976.94 | | United Kingdom | GBR | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4008819486936.78 | | United States | USA | GDP (current U\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026nical/vaccinations-and-infections/hepatitis-a-cases-found-in-two-newcastle-primary-schools/\", \"summary\": \"The United Kingdom identified two hepatitis A cases at primary schools in Newcastle.\"}, {\"alertLevel\": \"alert\", \"cases\": 108, \"c\u2026"
         }
       ]
@@ -421,49 +428,43 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ty\", \"sideA\": \"Government of Haiti\", \"sideB\": \"Viv Ansanm\", \"sourceOriginal\": \"Michael George Glen Waltz, the United States Ambassador to the United Nations; statement from Salvadoran Armed Forces\", \"violenceType\": \"UCDP_VIOLENCE_TYP\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ice\": 0.9151, \"observedAt\": \"2026-12-07\", \"source\": \"eia.gov\", \"usdPrice\": 0.9151, \"wowPct\": -1.17}, \"name\": \"United States\"}, {\"code\": \"AT\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.991, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
-          "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026Drought in Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States\", \"closed\": false, \"conePolygon\": [], \"date\": 1776729600000, \"description\": \"Drought in Belize, Costa Rica, C\u2026"
-        },
-        {
-          "theme": "environmental-hazards",
           "source": "radiation-observations",
-          "day": "2026-12-17",
-          "text": "\u2026utingSources\": [\"RADIATION_SOURCE_EPA_RADNET\"], \"convertedFromCpm\": false, \"corroborated\": false, \"country\": \"United States\", \"delta\": -0.9, \"freshness\": \"RADIATION_FRESHNESS_LIVE\", \"id\": \"epa:WA:SEATTLE:1797507660000\", \"location\": {\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026utingSources\": [\"RADIATION_SOURCE_EPA_RADNET\"], \"convertedFromCpm\": false, \"corroborated\": false, \"country\": \"United States\", \"delta\": -0.1, \"freshness\": \"RADIATION_FRESHNESS_LIVE\", \"id\": \"epa:DC:WASHINGTON:1797594360000\", \"location\"\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ugees\": 453326, \"hostTotal\": 3789639, \"idps\": 0, \"location\": {\"latitude\": 37.1, \"longitude\": -95.7}, \"name\": \"United States of America\", \"refugees\": 1338, \"stateless\": 0, \"totalDisplaced\": 5332}, {\"asylumSeekers\": 451, \"code\": \"DEU\",\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026| United Kingdom | GBR | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.88306881625999 | | United States | USA | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2024 | 2.94952520485207 |"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20264435162999976.94 | | United Kingdom | GBR | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4008819486936.78 | | United States | USA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 30769700000000 |"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026d\": \"thinkglobalhealth-oxcmvy-1796601600000\", \"lat\": 39.9669303894044, \"lng\": -97.5560989379883, \"location\": \"United States\", \"publishedAt\": 1796601600000, \"sourceName\": \"ThinkGlobalHealth\", \"sourceUrl\": \"https://www.cidrap.umn.edu/m\u2026"
         }
       ]
@@ -483,13 +484,13 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202638, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.2957, \"wowPct\": 0.8}, \"name\": \"Netherlands\"}, {\"code\": \"PL\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.5937, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"code\": \"NLD\", \"hostAsylumSeekers\": 48411, \"hostRefugees\": 281285, \"hostTotal\": 329696, \"idps\": 0, \"name\": \"Netherlands (Kingdom of the)\", \"refugees\": 110, \"stateless\": 0, \"totalDisplaced\": 265}, {\"asylumSeekers\": 290890, \"code\":\u2026"
         }
       ]
@@ -512,31 +513,37 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ideB\": \"XXX530\", \"sourceOriginal\": \"residents\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_NON_STATE\"}, {\"country\": \"Philippines\", \"dateEnd\": 1792627200000, \"dateStart\": 1792627200000, \"deathsBest\": 2, \"deathsHigh\": 2, \"deathsLow\": 2, \"ha\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026rice\": 67, \"observedAt\": \"2026-12-08\", \"source\": \"doe.gov.ph\", \"usdPrice\": 1.0456, \"wowPct\": -3.67}, \"name\": \"Philippines\"}, {\"code\": \"CO\", \"currency\": \"COP\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 3068.6226, \"observedAt\": \"20\u2026"
+        },
+        {
+          "theme": "environmental-hazards",
+          "source": "natural-events",
+          "day": "2026-12-18",
+          "text": "\u2026gory\": \"drought\", \"categoryTitle\": \"Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam\", \"closed\": false, \"conePolygon\": [], \"date\": 1774051200000, \"description\": \"Drought in B\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026.7919, \"longitude\": 126.5443}, \"magnitude\": 4.9, \"occurredAt\": 1797421896872, \"place\": \"27 km E of Marihatag, Philippines\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202620, \"code\": \"PHL\", \"hostAsylumSeekers\": 942, \"hostRefugees\": 1032, \"hostTotal\": 1974, \"idps\": 43500, \"name\": \"Philippines\", \"refugees\": 761, \"stateless\": 0, \"totalDisplaced\": 51381}, {\"asylumSeekers\": 34280, \"code\": \"SEN\", \"hostAsy\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026itis A\", \"id\": \"thinkglobalhealth-whht7g-1791417600000\", \"lat\": 11.74182987, \"lng\": 122.8787079, \"location\": \"Philippines\", \"publishedAt\": 1791417600000, \"sourceName\": \"ThinkGlobalHealth\", \"sourceUrl\": \"https://newsinfo.inquirer.ne\u2026"
         }
       ]
@@ -556,13 +563,13 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20262.988, \"observedAt\": \"2026-12-08\", \"source\": \"comcom.govt.nz\", \"usdPrice\": 1.5995, \"wowPct\": -7.55}, \"name\": \"New Zealand\"}, {\"code\": \"GB\", \"currency\": \"GBP\", \"diesel\": {\"grade\": \"B7\", \"localPrice\": 1.8744, \"observedAt\": \"2026-12-0\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\": 36, \"code\": \"NZL\", \"hostAsylumSeekers\": 4833, \"hostRefugees\": 2409, \"hostTotal\": 7242, \"idps\": 0, \"name\": \"New Zealand\", \"refugees\": 45, \"stateless\": 0, \"totalDisplaced\": 81}, {\"asylumSeekers\": 2678, \"code\": \"PAN\", \"hostAsylumSe\u2026"
         }
       ]
@@ -582,8 +589,8 @@
         {
           "theme": "climate-signals",
           "source": "climate-anomalies",
-          "day": "2026-12-17",
-          "text": "\u2026ecipDelta\": -3, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -2, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"California\"}, {\"location\": {\"latitude\": 7, \"longitude\": -66}, \"period\": \"2026-12-11 to 2026-12-17\", \"precipDelta\": -0.6,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ecipDelta\": -3, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -2, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"California\"}, {\"location\": {\"latitude\": 7, \"longitude\": -66}, \"period\": \"2026-12-12 to 2026-12-18\", \"precipDelta\": -0.7,\u2026"
         }
       ]
     },
@@ -604,25 +611,25 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"sideB\": \"EPFAS\", \"sourceOriginal\": \"MVON\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_STATE_BASED\"}, {\"country\": \"Indonesia\", \"dateEnd\": 1792713600000, \"dateStart\": 1792713600000, \"deathsBest\": 2, \"deathsHigh\": 2, \"deathsLow\": 2, \"ha\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026l\": \"https://volcano.si.edu/volcano.cfm?vn=267020\", \"startedAt\": 1796688000000, \"title\": \"Karangtang Volcano, Indonesia\"}, {\"category\": \"seaLakeIce\", \"categoryTitle\": \"Sea and Lake Ice\", \"closed\": false, \"date\": 1796342400000, \"d\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026icaragua, El Salvador\"}, {\"alertLevel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam\", \"closed\": false, \"conePolygon\"\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u20262.6408, \"longitude\": 127.1355}, \"magnitude\": 4.6, \"occurredAt\": 1797362588421, \"place\": \"140 km NW of Tobelo, Indonesia\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5\"}, {\"depthKm\":\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026-9.4871, \"longitude\": 121.3981}, \"magnitude\": 5.9, \"occurredAt\": 1797577608168, \"place\": \"76 km SSW of Ende, Indonesia\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20268716, \"code\": \"IDN\", \"hostAsylumSeekers\": 4957, \"hostRefugees\": 7148, \"hostTotal\": 12105, \"idps\": 0, \"name\": \"Indonesia\", \"refugees\": 9178, \"stateless\": 0, \"totalDisplaced\": 17894}, {\"asylumSeekers\": 7748, \"code\": \"SLE\", \"hostAsy\u2026"
         }
       ]
@@ -644,25 +651,19 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026Karnoi Emergency Rooms Coordination Council\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_STATE_BASED\"}, {\"country\": \"Venezuela\", \"dateEnd\": 1793059200000, \"dateStart\": 1793059200000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\": 1, \"ha\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026y\": \"drought\", \"categoryTitle\": \"Drought in Aruba, Brazil, Colombia, French Guiana, Guyana, Panama, Suriname, Venezuela\", \"closed\": false, \"conePolygon\": [], \"date\": 1663718400000, \"description\": \"Drought in Aruba, Brazil, Colomb\u2026"
-        },
-        {
-          "theme": "geophysical",
-          "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u20266, \"longitude\": -66.6947}, \"magnitude\": 4.6, \"occurredAt\": 1796937683250, \"place\": \"19 km ENE of Caraballeda, Venezuela\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr\"}, {\"depthKm\":\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026\"categoryTitle\": \"Drought in Aruba, Bolivia, Brazil, Colombia, French Guiana, Guyana, Panama, Peru, Suriname, Venezuela\", \"closed\": false, \"conePolygon\": [], \"date\": 1663718400000, \"description\": \"Drought in Aruba, Bolivia, Brazi\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026tRefugees\": 14333, \"hostTotal\": 15910, \"idps\": 0, \"location\": {\"latitude\": 6.4, \"longitude\": -66.6}, \"name\": \"Venezuela (Bolivarian Republic of)\", \"refugees\": 439120, \"stateless\": 0, \"totalDisplaced\": 1614623}, {\"asylumSeekers\":\u2026"
         }
       ]
@@ -683,19 +684,19 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026: \"CPP\", \"sourceOriginal\": \"Philippine army\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_STATE_BASED\"}, {\"country\": \"Argentina\", \"dateEnd\": 1766448000000, \"dateStart\": 1766448000000, \"deathsBest\": 3, \"deathsHigh\": 3, \"deathsLow\": 3, \"ha\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202621, \"longitude\": -66.6082}, \"magnitude\": 4.6, \"occurredAt\": 1797317028868, \"place\": \"97 km WSW of Abra Pampa, Argentina\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20264304, \"code\": \"ARG\", \"hostAsylumSeekers\": 3100, \"hostRefugees\": 5225, \"hostTotal\": 8325, \"idps\": 0, \"name\": \"Argentina\", \"refugees\": 499, \"stateless\": 0, \"totalDisplaced\": 4803}, {\"asylumSeekers\": 48, \"code\": \"ARE\", \"hostAsylumS\u2026"
         }
       ]
@@ -716,13 +717,13 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20261.939, \"observedAt\": \"2026-12-14\", \"source\": \"FuelWatch (WA)\", \"usdPrice\": 1.252, \"wowPct\": -1.58}, \"name\": \"Australia (Western Australia)\"}, {\"code\": \"PE\", \"currency\": \"PEN\", \"diesel\": {\"grade\": \"Diesel B5 S-50 (distributor mid\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20260, \"code\": \"AUS\", \"hostAsylumSeekers\": 86448, \"hostRefugees\": 31463, \"hostTotal\": 117911, \"idps\": 0, \"name\": \"Australia\", \"refugees\": 28, \"stateless\": 0, \"totalDisplaced\": 58}, {\"asylumSeekers\": 112198, \"code\": \"ECU\", \"hostAsylum\u2026"
         }
       ]
@@ -740,7 +741,7 @@
         {
           "theme": "energy-supply",
           "source": "energy-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026| value | | --- | --- | | prices | [{\"change\": -2.9, \"commodity\": \"wti\", \"frequency\": \"weekly\", \"name\": \"WTI Crude Oil\", \"price\": 82.89, \"priceAt\": 1796947200000, \"priceBasis\": \"spot\", \"priceSource\": \"EIA\", \"stale\": false, \"unit\u2026"
         }
       ]
@@ -763,31 +764,31 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202643, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.979, \"wowPct\": 0.27}, \"name\": \"Portugal\"}, {\"code\": \"RO\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.9122, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026any, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026tia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026itude\": -29.559}, \"magnitude\": 5, \"occurredAt\": 1797396797389, \"place\": \"150 km ENE of Santa Cruz das Flores, Portugal\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026415, \"code\": \"PRT\", \"hostAsylumSeekers\": 8425, \"hostRefugees\": 71778, \"hostTotal\": 80203, \"idps\": 0, \"name\": \"Portugal\", \"refugees\": 49, \"stateless\": 0, \"totalDisplaced\": 464}, {\"asylumSeekers\": 5, \"code\": \"CYP\", \"hostAsylumSeek\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026easles\", \"id\": \"thinkglobalhealth-x16miv-1795478400000\", \"lat\": 39.6009903, \"lng\": -8.062740326, \"location\": \"Portugal\", \"publishedAt\": 1795478400000, \"sourceName\": \"ThinkGlobalHealth\", \"sourceUrl\": \"https://cnnportugal.iol.pt/s\u2026"
         }
       ]
@@ -807,19 +808,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.6461, \"wowPct\": -0.94}, \"name\": \"Slovakia\"}, {\"code\": \"SI\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.709, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 1766275200000, \"description\": \"Drought in\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 1766275200000, \"description\": \"Drought in\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202668, \"code\": \"SVK\", \"hostAsylumSeekers\": 11, \"hostRefugees\": 148677, \"hostTotal\": 148688, \"idps\": 0, \"name\": \"Slovakia\", \"refugees\": 532, \"stateless\": 0, \"totalDisplaced\": 600}, {\"asylumSeekers\": 182, \"code\": \"SWE\", \"hostAsylumS\u2026"
         }
       ]
@@ -837,7 +838,7 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"source\": \"data.gov.my\", \"usdPrice\": 1.046, \"wowPct\": -1.24}, \"flag\": \"\ud83c\uddf2\ud83c\uddfe\", \"fxRate\": 0.23934897780418396, \"gasoline\": {\"grade\": \"RON95\", \"localPrice\": 3.42, \"observedAt\": \"2026-12-10\", \"source\": \"data.gov.my\", \"usdPrice\": 0.8\u2026"
         }
       ]
@@ -859,31 +860,31 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.0756, \"wowPct\": -0.51}, \"name\": \"Germany\"}, {\"code\": \"GR\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.909, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Por\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ugees\": 2683361, \"hostTotal\": 2948521, \"idps\": 0, \"location\": {\"latitude\": 51.2, \"longitude\": 10.4}, \"name\": \"Germany\", \"refugees\": 290, \"stateless\": 0, \"totalDisplaced\": 741}, {\"asylumSeekers\": 136480, \"code\": \"ETH\", \"hostAsyl\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20265402 | | France | FRA | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.943824761520197 | | Germany | DEU | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.17178770949721 | | India | IND | In\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026| 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3379842729586.78 | | Germany | DEU | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 5118495916654.89 | | India | IND | GDP (current US$) | NY\u2026"
         }
       ]
@@ -903,19 +904,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20269, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.7706, \"wowPct\": 6.82}, \"name\": \"Austria\"}, {\"code\": \"BE\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.1214, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026vador, United States\"}, {\"alertLevel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, Fr\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026, Singapore, Vietnam\"}, {\"alertLevel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, Fr\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"code\": \"AUT\", \"hostAsylumSeekers\": 15259, \"hostRefugees\": 279326, \"hostTotal\": 294585, \"idps\": 0, \"name\": \"Austria\", \"refugees\": 28, \"stateless\": 0, \"totalDisplaced\": 44}, {\"asylumSeekers\": 251265, \"code\": \"NIC\", \"hostAsylum\u2026"
         }
       ]
@@ -936,19 +937,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20266, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.8239, \"wowPct\": 0.24}, \"name\": \"Belgium\"}, {\"code\": \"BG\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.7576, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026vel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026vel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, I\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"code\": \"BEL\", \"hostAsylumSeekers\": 57497, \"hostRefugees\": 187544, \"hostTotal\": 245041, \"idps\": 0, \"name\": \"Belgium\", \"refugees\": 78, \"stateless\": 0, \"totalDisplaced\": 139}, {\"asylumSeekers\": 3309, \"code\": \"SRB\", \"hostAsylumS\u2026"
         }
       ]
@@ -968,19 +969,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.9027, \"wowPct\": -3.82}, \"name\": \"Ireland\"}, {\"code\": \"IT\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.1713, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026m, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Se\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026: 0, \"location\": {\"latitude\": 55.4, \"longitude\": -3.4}, \"name\": \"United Kingdom of Great Britain and Northern Ireland\", \"refugees\": 320, \"stateless\": 0, \"totalDisplaced\": 841}, {\"asylumSeekers\": 107873, \"code\": \"GTM\", \"hostAsyl\u2026"
         }
       ]
@@ -1003,32 +1004,32 @@
         {
           "theme": "climate-signals",
           "source": "climate-anomalies",
-          "day": "2026-12-17",
-          "text": "\u2026Delta\": -0.2, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": -0.2, \"type\": \"ANOMALY_TYPE_COLD\", \"zone\": \"Ukraine\"}, {\"location\": {\"latitude\": 51, \"longitude\": 10}, \"period\": \"2026-12-11 to 2026-12-17\", \"precipDelta\": 0.8,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026pDelta\": -0.3, \"severity\": \"ANOMALY_SEVERITY_NORMAL\", \"tempDelta\": 0.3, \"type\": \"ANOMALY_TYPE_WARM\", \"zone\": \"Ukraine\"}, {\"location\": {\"latitude\": 51, \"longitude\": 10}, \"period\": \"2026-12-12 to 2026-12-18\", \"precipDelta\": 0.2,\u2026"
         },
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
-          "text": "\u20267T12:52:31Z. Verbatim transform; never edit by hand. | field | value | | --- | --- | | events | [{\"country\": \"Ukraine\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 2, \"deathsHigh\": 75, \"deathsLow\": 2, \"h\u2026"
+          "day": "2026-12-18",
+          "text": "\u20268T12:32:00Z. Verbatim transform; never edit by hand. | field | value | | --- | --- | | events | [{\"country\": \"Ukraine\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 2, \"deathsHigh\": 75, \"deathsLow\": 2, \"h\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026htenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 1766275200000, \"description\": \"Drought in Albania, Austria, Bos\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 1766275200000, \"description\": \"Drought in Albania, Austria, Bos\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ugees\": 2352, \"hostTotal\": 2827, \"idps\": 3871000, \"location\": {\"latitude\": 48.4, \"longitude\": 31.2}, \"name\": \"Ukraine\", \"refugees\": 5191571, \"stateless\": 0, \"totalDisplaced\": 9085825}, {\"asylumSeekers\": 274009, \"code\": \"COL\", \"\u2026"
         },
         {
           "theme": "prediction-markets",
           "source": "prediction-markets",
-          "day": "2026-12-17",
-          "text": "\u2026, \"yesPriceChange24h\": -0.015, \"yesPriceChange7d\": -0.08}, {\"category\": \"\", \"closesAt\": 1814414340000, \"id\": \"ukraine-calls-a-referendum-on-peace-deal-with-russia-by-january-31\", \"liquidity\": 28011.4805, \"source\": \"MARKET_SOURC\u2026"
+          "day": "2026-12-18",
+          "text": "\u20265, \"yesPriceChange24h\": -0.04, \"yesPriceChange7d\": -0.16}, {\"category\": \"\", \"closesAt\": 1814414340000, \"id\": \"ukraine-calls-a-referendum-on-peace-deal-with-russia-by-january-31\", \"liquidity\": 30943.44031, \"source\": \"MARKET_SOUR\u2026"
         }
       ]
     },
@@ -1047,19 +1048,19 @@
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026rceUrl\": \"https://volcano.si.edu/volcano.cfm?vn=257100\", \"startedAt\": 1795996800000, \"title\": \"Yasur Volcano, Vanuatu\"}, {\"category\": \"volcanoes\", \"categoryTitle\": \"Volcanoes\", \"closed\": false, \"date\": 1795564800000, \"descripti\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026-15.9244, \"longitude\": 167.218}, \"magnitude\": 5.3, \"occurredAt\": 1797361947705, \"place\": \"24 km NW of Norsup, Vanuatu\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026mSeekers\": 999, \"code\": \"VUT\", \"hostAsylumSeekers\": 0, \"hostRefugees\": 7, \"hostTotal\": 7, \"idps\": 0, \"name\": \"Vanuatu\", \"refugees\": 17, \"stateless\": 0, \"totalDisplaced\": 1016}, {\"asylumSeekers\": 683, \"code\": \"SLB\", \"hostAsylumS\u2026"
         }
       ]
@@ -1080,13 +1081,13 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"sideB\": \"XXX130\", \"sourceOriginal\": \"Extra\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_NON_STATE\"}, {\"country\": \"Myanmar (Burma)\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\"\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ostRefugees\": 0, \"hostTotal\": 0, \"idps\": 3948628, \"location\": {\"latitude\": 19.8, \"longitude\": 96.7}, \"name\": \"Myanmar\", \"refugees\": 1549943, \"stateless\": 0, \"totalDisplaced\": 5570801}, {\"asylumSeekers\": 25637, \"code\": \"YEM\", \"h\u2026"
         }
       ]
@@ -1107,19 +1108,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.7956, \"wowPct\": -0.93}, \"name\": \"Romania\"}, {\"code\": \"SK\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.802, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026rk, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 176627\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ry, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 176627\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202630, \"code\": \"ROU\", \"hostAsylumSeekers\": 253, \"hostRefugees\": 219942, \"hostTotal\": 220195, \"idps\": 0, \"name\": \"Romania\", \"refugees\": 2236, \"stateless\": 0, \"totalDisplaced\": 6166}, {\"asylumSeekers\": 1639, \"code\": \"CRI\", \"hostAsyl\u2026"
         }
       ]
@@ -1139,19 +1140,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.6896, \"wowPct\": -1.54}, \"name\": \"Croatia\"}, {\"code\": \"CY\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.9098, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026ia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, S\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026erzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Por\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026: 45, \"code\": \"HRV\", \"hostAsylumSeekers\": 549, \"hostRefugees\": 31228, \"hostTotal\": 31777, \"idps\": 0, \"name\": \"Croatia\", \"refugees\": 17154, \"stateless\": 0, \"totalDisplaced\": 17199}, {\"asylumSeekers\": 928, \"code\": \"ISR\", \"hostAsy\u2026"
         }
       ]
@@ -1171,19 +1172,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20265, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.6821, \"wowPct\": 0.62}, \"name\": \"Hungary\"}, {\"code\": \"IE\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.9609, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026rzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026a, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Ro\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026: 750, \"code\": \"HUN\", \"hostAsylumSeekers\": 25, \"hostRefugees\": 71845, \"hostTotal\": 71870, \"idps\": 0, \"name\": \"Hungary\", \"refugees\": 2028, \"stateless\": 0, \"totalDisplaced\": 2778}, {\"asylumSeekers\": 9437, \"code\": \"COG\", \"hostAsyl\u2026"
         }
       ]
@@ -1203,19 +1204,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.2083, \"wowPct\": -12.24}, \"name\": \"Denmark\"}, {\"code\": \"EE\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.955, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026n Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Ro\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026n Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202638, \"code\": \"DNK\", \"hostAsylumSeekers\": 2513, \"hostRefugees\": 96924, \"hostTotal\": 99437, \"idps\": 0, \"name\": \"Denmark\", \"refugees\": 19, \"stateless\": 0, \"totalDisplaced\": 57}, {\"asylumSeekers\": 92, \"code\": \"BGR\", \"hostAsylumSeek\u2026"
         }
       ]
@@ -1234,13 +1235,13 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20264, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.2135, \"wowPct\": 3.93}, \"name\": \"Finland\"}, {\"code\": \"FR\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.0104, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202626, \"code\": \"FIN\", \"hostAsylumSeekers\": 2312, \"hostRefugees\": 94609, \"hostTotal\": 96921, \"idps\": 0, \"name\": \"Finland\", \"refugees\": 10, \"stateless\": 0, \"totalDisplaced\": 36}, {\"asylumSeekers\": 546, \"code\": \"ZMB\", \"hostAsylumSee\u2026"
         }
       ]
@@ -1263,37 +1264,37 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20264, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.105, \"wowPct\": -0.76}, \"name\": \"France\"}, {\"code\": \"DE\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.101, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026ia, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ia, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Maced\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026Refugees\": 820691, \"hostTotal\": 897273, \"idps\": 0, \"location\": {\"latitude\": 46.2, \"longitude\": 2.2}, \"name\": \"France\", \"refugees\": 108, \"stateless\": 0, \"totalDisplaced\": 514}, {\"asylumSeekers\": 6900, \"code\": \"KEN\", \"hostAsylum\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026--- | | China | CHN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.0595646916565402 | | France | FRA | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.943824761520197 | | Germany | DEU |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026-- | --- | --- | --- | --- | | China | CHN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3379842729586.78 | | Germany | DEU | GDP (current US$) |\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"FR\", \"disease\": \"Unknown Disease\", \"id\": \"who-2m44on-1793646000000\", \"lat\": 46.61, \"lng\": 2.49, \"location\": \"France\", \"publishedAt\": 1793646000000, \"sourceName\": \"WHO\", \"sourceUrl\": \"https://www.who.int/2026-DON623\", \"summary\u2026"
         }
       ]
@@ -1306,6 +1307,7 @@
       "theme": "shared",
       "themes": [
         "energy-supply",
+        "environmental-hazards",
         "geophysical",
         "humanitarian"
       ],
@@ -1313,19 +1315,25 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.0198, \"wowPct\": -1.02}, \"name\": \"Greece\"}, {\"code\": \"HU\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.8469, \"observedAt\": \"2026-\u2026"
+        },
+        {
+          "theme": "environmental-hazards",
+          "source": "natural-events",
+          "day": "2026-12-18",
+          "text": "\u2026ia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Po\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20262901, \"longitude\": 23.2459}, \"magnitude\": 4.5, \"occurredAt\": 1797348405436, \"place\": \"40 km W of Palai\u00f3chora, Greece\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"code\": \"GRC\", \"hostAsylumSeekers\": 26885, \"hostRefugees\": 142982, \"hostTotal\": 169867, \"idps\": 0, \"name\": \"Greece\", \"refugees\": 83, \"stateless\": 0, \"totalDisplaced\": 178}, {\"asylumSeekers\": 68, \"code\": \"SVK\", \"hostAsylumSee\u2026"
         }
       ]
@@ -1346,19 +1354,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20269, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.4259, \"wowPct\": 3.24}, \"name\": \"Poland\"}, {\"code\": \"PT\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.98, \"observedAt\": \"2026-12\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026ic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\":\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ce, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"code\": \"POL\", \"hostAsylumSeekers\": 17443, \"hostRefugees\": 982261, \"hostTotal\": 999704, \"idps\": 0, \"name\": \"Poland\", \"refugees\": 1241, \"stateless\": 0, \"totalDisplaced\": 1584}, {\"asylumSeekers\": 19869, \"code\": \"MLI\", \"hostAsy\u2026"
         }
       ]
@@ -1377,13 +1385,13 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026l\": {\"grade\": \"Diesel (monthly mean)\", \"localPrice\": 27.26, \"observedAt\": \"2026-10-01\", \"source\": \"Statistics Norway (SSB), table 09654\", \"usdPrice\": 2.7114, \"wowPct\": -1.34}, \"flag\": \"\ud83c\uddf3\ud83c\uddf4\", \"fxRate\": 0.09946338832378387, \"gaso\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20268, \"code\": \"NOR\", \"hostAsylumSeekers\": 5948, \"hostRefugees\": 124789, \"hostTotal\": 130737, \"idps\": 0, \"name\": \"Norway\", \"refugees\": 21, \"stateless\": 0, \"totalDisplaced\": 49}, {\"asylumSeekers\": 728, \"code\": \"BIH\", \"hostAsylumSee\u2026"
         }
       ]
@@ -1406,37 +1414,37 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\", \"sideB\": \"SCEF\", \"sourceOriginal\": \"AAPP\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_STATE_BASED\"}, {\"country\": \"Mexico\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\": 1, \"ha\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\": 23.6973, \"observedAt\": \"2026-12-15\", \"source\": \"cre.gob.mx\", \"usdPrice\": 1.1973, \"wowPct\": 0.18}, \"name\": \"Mexico\"}, {\"code\": \"US\", \"currency\": \"USD\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.3964, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026\": \"drought\", \"categoryTitle\": \"Drought in Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States\", \"closed\": false, \"conePolygon\": [], \"date\": 1776729600000, \"descript\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026tegory\": \"drought\", \"categoryTitle\": \"Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador\", \"closed\": false, \"conePolygon\": [], \"date\": 1778457600000, \"description\": \"Drought\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20264, \"longitude\": -93.887}, \"magnitude\": 5.4, \"occurredAt\": 1797400789675, \"place\": \"91 km SW of El Palmarcito, Mexico\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026e\": \"MEX\", \"hostAsylumSeekers\": 173532, \"hostRefugees\": 152002, \"hostTotal\": 325534, \"idps\": 262411, \"name\": \"Mexico\", \"refugees\": 28051, \"stateless\": 0, \"totalDisplaced\": 488564}, {\"asylumSeekers\": 642, \"code\": \"ITA\", \"hostAs\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026asles\", \"id\": \"thinkglobalhealth-o0w1qm-1794873600000\", \"lat\": 23.95046043, \"lng\": -102.5328903, \"location\": \"Mexico\", \"publishedAt\": 1794873600000, \"sourceName\": \"ThinkGlobalHealth\", \"sourceUrl\": \"https://healthpolicy-watch.n\u2026"
         }
       ]
@@ -1456,13 +1464,13 @@
         {
           "theme": "climate-signals",
           "source": "climate-anomalies",
-          "day": "2026-12-17",
-          "text": "\u2026ipDelta\": 0.8, \"severity\": \"ANOMALY_SEVERITY_MODERATE\", \"tempDelta\": 3, \"type\": \"ANOMALY_TYPE_WARM\", \"zone\": \"Europe\"}, {\"location\": {\"latitude\": 39, \"longitude\": 127}, \"period\": \"2026-12-11 to 2026-12-17\", \"precipDelta\": 2, \"\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026Delta\": 0.2, \"severity\": \"ANOMALY_SEVERITY_MODERATE\", \"tempDelta\": 3.4, \"type\": \"ANOMALY_TYPE_WARM\", \"zone\": \"Europe\"}, {\"location\": {\"latitude\": 39, \"longitude\": 127}, \"period\": \"2026-12-12 to 2026-12-18\", \"precipDelta\": 2, \"\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "natural-gas-storage-eu",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "--- type: \"L1-source\" source: \"GIE AGSI+ (Gas Infrastructure Europe)\" source_key: \"natural-gas-storage-eu\" endpoint: \"/api/economic/v1/get-nat-gas-storage\" retrieved: \"2026-12-1\u2026"
         }
       ]
@@ -1486,37 +1494,37 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"latitude\": 48.238428, \"longitude\": 37.043469}, \"locationName\": \"Pokrovsk direction\", \"sideA\": \"Government of Russia (Soviet Union)\", \"sideB\": \"Government of Ukraine\", \"sourceOriginal\": \"Ukraine (the General Staff of the Armed\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "thermal-escalations",
-          "day": "2026-12-17",
-          "text": "\u2026GH\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": 39.7, \"countryCode\": \"RU\", \"countryName\": \"Russia\", \"firstDetectedAt\": \"2026-12-16T20:42:00.000Z\", \"frpDelta\": 411.7, \"id\": \"ru:66-5-77-0\\|Russia:2026121712\",\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026IGH\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": 6.1, \"countryCode\": \"RU\", \"countryName\": \"Russia\", \"firstDetectedAt\": \"2026-12-17T18:45:00.000Z\", \"frpDelta\": 291.2, \"id\": \"ru:60-5-96-5\\|Russia:2026121812\",\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "wildfire-detections",
-          "day": "2026-12-17",
-          "text": "\u2026: \"active\", \"location\": {\"latitude\": 60.42903, \"longitude\": 96.50657}, \"possibleExplosion\": false, \"region\": \"Russia\", \"satellite\": \"N20\", \"source\": \"firms\"}, {\"brightness\": 343.27, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026\"active\", \"location\": {\"latitude\": 60.14417, \"longitude\": 109.08755}, \"possibleExplosion\": false, \"region\": \"Russia\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 343.11, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u20269.4585, \"longitude\": 163.9458}, \"magnitude\": 4.9, \"occurredAt\": 1797464219391, \"place\": \"55 km ENE of Ossora, Russia\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv\"}, {\"depthKm\":\u2026"
+          "day": "2026-12-18",
+          "text": "\u20269.3649, \"longitude\": 163.9563}, \"magnitude\": 5.2, \"occurredAt\": 1797565523218, \"place\": \"52 km ENE of Ossora, Russia\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "prediction-markets",
           "source": "prediction-markets",
-          "day": "2026-12-17",
-          "text": "\u20267d\": -0.08}, {\"category\": \"\", \"closesAt\": 1814414340000, \"id\": \"ukraine-calls-a-referendum-on-peace-deal-with-russia-by-january-31\", \"liquidity\": 28011.4805, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Ukraine peace refere\u2026"
+          "day": "2026-12-18",
+          "text": "\u20269304, \"yesPrice\": 0.165, \"yesPriceChange24h\": -0.01}, {\"category\": \"\", \"closesAt\": 1798779540000, \"id\": \"will-russia-announce-a-new-forced-mobilization-byptptpt\", \"liquidity\": 65983.23400178, \"source\": \"MARKET_SOURCE_POLYMARKE\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026easles\", \"id\": \"thinkglobalhealth-myj0dx-1795564800000\", \"lat\": 55.22710037, \"lng\": 80.06829834, \"location\": \"Russia\", \"publishedAt\": 1795564800000, \"sourceName\": \"ThinkGlobalHealth\", \"sourceUrl\": \"https://zdrav.nso.ru/news/11\u2026"
         }
       ]
@@ -1537,13 +1545,13 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026Rusos\", \"sourceOriginal\": \"El Sol de Acapulco\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_NON_STATE\"}, {\"country\": \"Turkey\", \"dateEnd\": 1766966400000, \"dateStart\": 1766966400000, \"deathsBest\": 9, \"deathsHigh\": 9, \"deathsLow\": 9, \"ha\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202638.2096, \"longitude\": 38.7375}, \"magnitude\": 4.5, \"occurredAt\": 1797417938117, \"place\": \"22 km NNE of Sincik, Turkey\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij\"}, {\"depthKm\":\u2026"
         }
       ]
@@ -1564,7 +1572,7 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026D\", \"diesel\": {\"grade\": \"Diesel (survey mean)\", \"localPrice\": 29.7438, \"observedAt\": \"2026-12-12\", \"source\": \"Taiwan MOEA Energy Administration oil111\", \"usdPrice\": 0.8984, \"wowPct\": -0.24}, \"flag\": \"\ud83c\uddf9\ud83c\uddfc\", \"fxRate\": 0.030204178\u2026"
         }
       ]
@@ -1588,31 +1596,31 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026sideB\": \"XXX475\", \"sourceOriginal\": \"police\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_STATE_BASED\"}, {\"country\": \"Brazil\", \"dateEnd\": 1793318400000, \"dateStart\": 1793318400000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\": 1, \"ha\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026e\": 6.5684, \"observedAt\": \"2026-12-11\", \"source\": \"gov.br/anp\", \"usdPrice\": 1.1383, \"wowPct\": -2.2}, \"name\": \"Brazil\"}, {\"code\": \"NZ\", \"currency\": \"NZD\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.759, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026a, San Marino, Ukraine\"}, {\"alertLevel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Aruba, Brazil, Colombia, French Guiana, Guyana, Panama, Suriname, Venezuela\", \"closed\": false, \"conePolygon\": [], \"date\": 1\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026rino, Ukraine\"}, {\"alertLevel\": \"Orange\", \"category\": \"drought\", \"categoryTitle\": \"Drought in Aruba, Bolivia, Brazil, Colombia, French Guiana, Guyana, Panama, Peru, Suriname, Venezuela\", \"closed\": false, \"conePolygon\": [], \"da\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"code\": \"BRA\", \"hostAsylumSeekers\": 151856, \"hostRefugees\": 294253, \"hostTotal\": 446109, \"idps\": 0, \"name\": \"Brazil\", \"refugees\": 5612, \"stateless\": 0, \"totalDisplaced\": 68686}, {\"asylumSeekers\": 126, \"code\": \"CZE\", \"hostAsyl\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20262026/10/07/amazonas-tem-dez-casos-confirmados-de-sarampo-na-fronteira-com-peru-e-colombia.ghtml\", \"summary\": \"Brazil's Amazonas region has now confirmed 10 measles cases since September 1, 2026.\"}, {\"alertLevel\": \"watch\", \"cas\u2026"
         }
       ]
@@ -1634,25 +1642,25 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"Al-Shabaab\", \"sourceOriginal\": \"al-Shabab\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_STATE_BASED\"}, {\"country\": \"Sweden\", \"dateEnd\": 1792713600000, \"dateStart\": 1792713600000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\": 1, \"ha\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ocalPrice\": 1.6242, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.744}, \"name\": \"Sweden\"}, {\"code\": \"BR\", \"currency\": \"BRL\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 6.9089, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 1766275200000, \"descri\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026y, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine\", \"closed\": false, \"conePolygon\": [], \"date\": 1766275200000, \"descri\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20262, \"code\": \"SWE\", \"hostAsylumSeekers\": 4566, \"hostRefugees\": 140756, \"hostTotal\": 145322, \"idps\": 0, \"name\": \"Sweden\", \"refugees\": 94, \"stateless\": 0, \"totalDisplaced\": 276}, {\"asylumSeekers\": 2278, \"code\": \"ZAF\", \"hostAsylumS\u2026"
         }
       ]
@@ -1670,7 +1678,7 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026nsform; never edit by hand. | field | value | | --- | --- | | countries | [{\"code\": \"MY\", \"currency\": \"MYR\", \"diesel\": {\"grade\": \"Euro5\", \"localPrice\": 4.37, \"observedAt\": \"2026-12-10\", \"source\": \"data.gov.my\", \"usdPrice\": 1.0\u2026"
         }
       ]
@@ -1688,7 +1696,7 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026.pg\", \"usdPrice\": 1.3485, \"wowPct\": -0.13}, \"flag\": \"\ud83c\uddf5\ud83c\uddec\", \"fxRate\": 0.219620943069458, \"gasoline\": {\"grade\": \"Petrol\", \"localPrice\": 5.06, \"observedAt\": \"2026-12-08\", \"source\": \"iccc.gov.pg\", \"usdPrice\": 1.1113, \"wowPct\": -0.1\u2026"
         }
       ]
@@ -1709,25 +1717,25 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 2.0351, \"wowPct\": -2.48}, \"name\": \"Italy\"}, {\"code\": \"LV\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 1.8962, \"observedAt\": \"2026-\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Ma\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ia, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, S\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202638.9154, \"longitude\": 14.5833}, \"magnitude\": 4.7, \"occurredAt\": 1797168432235, \"place\": \"43 km NNW of Malfa, Italy\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"code\": \"ITA\", \"hostAsylumSeekers\": 237974, \"hostRefugees\": 217579, \"hostTotal\": 455553, \"idps\": 0, \"name\": \"Italy\", \"refugees\": 172, \"stateless\": 0, \"totalDisplaced\": 814}, {\"asylumSeekers\": 63074, \"code\": \"BRA\", \"hostAsylu\u2026"
         }
       ]
@@ -1749,25 +1757,25 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20267, \"observedAt\": \"2026-12-07\", \"source\": \"energy.ec.europa.eu\", \"usdPrice\": 1.5706, \"wowPct\": -3.1}, \"name\": \"Spain\"}, {\"code\": \"SE\", \"currency\": \"EUR\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 2.043, \"observedAt\": \"2026-1\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania,\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of Nor\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"code\": \"ESP\", \"hostAsylumSeekers\": 236669, \"hostRefugees\": 559618, \"hostTotal\": 796287, \"idps\": 0, \"name\": \"Spain\", \"refugees\": 110, \"stateless\": 0, \"totalDisplaced\": 892}, {\"asylumSeekers\": 5641, \"code\": \"AZE\", \"hostAsylum\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"https://www.elpueblodeceuta.es/sec/sanidad/sanidad-declara-tercer-caso-difteria_1_1194793.html\", \"summary\": \"Spain declared its third case of diphtheria in the town of Ceuta in one week. \"}, {\"alertLevel\": \"watch\", \"cases\":\u2026"
         }
       ]
@@ -1783,38 +1791,45 @@
         "geophysical",
         "humanitarian",
         "macro-markets",
+        "prediction-markets",
         "public-health"
       ],
       "evidence": [
         {
           "theme": "environmental-hazards",
           "source": "radiation-observations",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ributingSources\": [\"RADIATION_SOURCE_SAFECAST\"], \"convertedFromCpm\": true, \"corroborated\": false, \"country\": \"Japan\", \"delta\": 5.7, \"freshness\": \"RADIATION_FRESHNESS_HISTORICAL\", \"id\": \"safecast:jp-fukushima:276622389\", \"loca\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u2026tude\": 27.4159, \"longitude\": 138.92}, \"magnitude\": 5.7, \"occurredAt\": 1797382848563, \"place\": \"Bonin Islands, Japan region\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx\"}, {\"de\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ude\": 27.964, \"longitude\": 139.6236}, \"magnitude\": 4.5, \"occurredAt\": 1797526394201, \"place\": \"Bonin Islands, Japan region\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf\"}, {\"de\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u202698, \"code\": \"JPN\", \"hostAsylumSeekers\": 22647, \"hostRefugees\": 42450, \"hostTotal\": 65097, \"idps\": 0, \"name\": \"Japan\", \"refugees\": 54, \"stateless\": 0, \"totalDisplaced\": 152}, {\"asylumSeekers\": 1732, \"code\": \"MWI\", \"hostAsylumS\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026949721 | | India | IND | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.39884954182294 | | Japan | JPN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 3.17253034260247 | | United Kingdom |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026| 2025 | 5118495916654.89 | | India | IND | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3908963178796.46 | | Japan | JPN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 4435162999976.94 | | United Kingdom | GBR | GDP (current\u2026"
+        },
+        {
+          "theme": "prediction-markets",
+          "source": "prediction-markets",
+          "day": "2026-12-18",
+          "text": "\u2026, \"yesPriceChange24h\": -0.005, \"yesPriceChange7d\": -0.14}, {\"category\": \"\", \"closesAt\": 1800662340000, \"id\": \"japan-core-cpi-yoy-in-2026-20260617224131789\", \"liquidity\": 20558.4177, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"titl\u2026"
         }
       ]
     },
@@ -1838,32 +1853,32 @@
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u20265.8443, \"longitude\": 105.3684}, \"magnitude\": 5.4, \"occurredAt\": 1797196400947, \"place\": \"73 km ENE of Dingxi, China\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t\"}, {\"depthKm\":\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026: 35.844, \"longitude\": 105.37}, \"magnitude\": 5.4, \"occurredAt\": 1797196400947, \"place\": \"74 km ENE of Dingxi, China\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026hostRefugees\": 226, \"hostTotal\": 703, \"idps\": 0, \"location\": {\"latitude\": 35.9, \"longitude\": 104.2}, \"name\": \"China\", \"refugees\": 164576, \"stateless\": 0, \"totalDisplaced\": 252872}, {\"asylumSeekers\": 61, \"code\": \"BEL\", \"hostAs\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026hand. | country | iso3 | indicator | indicator_code | date | value | | --- | --- | --- | --- | --- | --- | | China | CHN | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 0.0595646916565402 | | France | FRA |\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026hand. | country | iso3 | indicator | indicator_code | date | value | | --- | --- | --- | --- | --- | --- | | China | CHN | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 19498039388042.6 | | France | FRA | GDP (current US$) | N\u2026"
         },
         {
           "theme": "prediction-markets",
           "source": "prediction-markets",
-          "day": "2026-12-17",
-          "text": "\u2026ty\": 227135.228136202, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Chen Min\u2019er be the next member of China\u2019s Politburo Standing Committee?\", \"url\": \"https://polymarket.com/event/next-member-of-chinas-politburo-standi\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026ty\": 230831.386218393, \"source\": \"MARKET_SOURCE_POLYMARKET\", \"title\": \"Will Chen Min\u2019er be the next member of China\u2019s Politburo Standing Committee?\", \"url\": \"https://polymarket.com/event/next-member-of-chinas-politburo-standi\u2026"
         }
       ]
     },
@@ -1882,19 +1897,19 @@
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u20260.6675, \"longitude\": -71.4399}, \"magnitude\": 4.6, \"occurredAt\": 1797165671745, \"place\": \"24 km WSW of Ovalle, Chile\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609\"}, {\"depthKm\":\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026gitude\": -67.831}, \"magnitude\": 4.5, \"occurredAt\": 1797589762052, \"place\": \"48 km SE of San Pedro de Atacama, Chile\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20263452, \"code\": \"CHL\", \"hostAsylumSeekers\": 8941, \"hostRefugees\": 2778, \"hostTotal\": 11719, \"idps\": 0, \"name\": \"Chile\", \"refugees\": 4668, \"stateless\": 0, \"totalDisplaced\": 28120}, {\"asylumSeekers\": 5807, \"code\": \"ALB\", \"hostAsy\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026luche-se-multiplican-en-atacama-seremi-de-salud-llama-a-vacunar-a-ninos-y-embarazadas/\", \"summary\": \"In 2026, Chile's Atacama region has recorded 79 cases of whooping cough in 2026, up from just seven in 2025.\"}, {\"alertLevel\u2026"
         }
       ]
@@ -1909,7 +1924,6 @@
         "conflict-watch",
         "cyber-watch",
         "environmental-hazards",
-        "geophysical",
         "humanitarian",
         "macro-markets",
         "orbital-watch",
@@ -1919,37 +1933,31 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026XXX70\", \"sourceOriginal\": \"El Sol de Acapulco\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_NON_STATE\"}, {\"country\": \"India\", \"dateEnd\": 1793404800000, \"dateStart\": 1793404800000, \"deathsBest\": 3, \"deathsHigh\": 3, \"deathsLow\": 3, \"ha\u2026"
-        },
-        {
-          "theme": "geophysical",
-          "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u2026.4659, \"longitude\": 94.5294}, \"magnitude\": 4.8, \"occurredAt\": 1796968014753, \"place\": \"16 km ESE of Shi Yomi, India\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026tRefugees\": 237517, \"hostTotal\": 253353, \"idps\": 0, \"location\": {\"latitude\": 20.6, \"longitude\": 79}, \"name\": \"India\", \"refugees\": 29700, \"stateless\": 0, \"totalDisplaced\": 194209}, {\"asylumSeekers\": 88296, \"code\": \"CHN\", \"host\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-cpi",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20260197 | | Germany | DEU | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.17178770949721 | | India | IND | Inflation, consumer prices (annual %) | FP.CPI.TOTL.ZG | 2025 | 2.39884954182294 | | Japan | JPN | In\u2026"
         },
         {
           "theme": "macro-markets",
           "source": "world-bank-gdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20262025 | 3379842729586.78 | | Germany | DEU | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 5118495916654.89 | | India | IND | GDP (current US$) | NY.GDP.MKTP.CD | 2025 | 3908963178796.46 | | Japan | JPN | GDP (current US$) | NY\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ryCode\": \"IN\", \"disease\": \"Nipah\", \"id\": \"who-2m44q7-1782410400000\", \"lat\": 22.93, \"lng\": 79.55, \"location\": \"India\", \"publishedAt\": 1782410400000, \"sourceName\": \"WHO\", \"sourceUrl\": \"https://www.who.int/2026-DON609\", \"summary\u2026"
         }
       ]
@@ -1969,19 +1977,19 @@
         {
           "theme": "environmental-hazards",
           "source": "natural-events",
-          "day": "2026-12-17",
-          "text": "\u2026: \"https://volcano.si.edu/volcano.cfm?vn=243018\", \"startedAt\": 1795132800000, \"title\": \"Pelorus Reef Volcano, Tonga\"}] | | fetchedAt | 1797511141376 | | dataAvailable | true |"
+          "day": "2026-12-18",
+          "text": "\u2026: \"https://volcano.si.edu/volcano.cfm?vn=243018\", \"startedAt\": 1795132800000, \"title\": \"Pelorus Reef Volcano, Tonga\"}] | | fetchedAt | 1797595722352 | | dataAvailable | true |"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026.6923, \"longitude\": -173.1255}, \"magnitude\": 5.2, \"occurredAt\": 1797214163581, \"place\": \"77 km ENE of Hihifo, Tonga\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026Seekers\": 1637, \"code\": \"TON\", \"hostAsylumSeekers\": 0, \"hostRefugees\": 0, \"hostTotal\": 0, \"idps\": 0, \"name\": \"Tonga\", \"refugees\": 66, \"stateless\": 0, \"totalDisplaced\": 1703}, {\"asylumSeekers\": 1553, \"code\": \"TLS\", \"hostAsylum\u2026"
         }
       ]
@@ -1999,7 +2007,7 @@
         {
           "theme": "energy-supply",
           "source": "energy-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026riceBasis\": \"spot\", \"priceSource\": \"EIA\", \"stale\": false, \"unit\": \"$/barrel\"}, {\"change\": -5.7, \"commodity\": \"brent\", \"frequency\": \"weekly\", \"name\": \"Brent Crude Oil\", \"price\": 93.49, \"priceAt\": 1796947200000, \"priceBasis\": \"\u2026"
         }
       ]
@@ -2017,13 +2025,13 @@
         {
           "theme": "energy-supply",
           "source": "crude-oil-inventories",
-          "day": "2026-12-17",
-          "text": "--- type: \"L1-source\" source: \"U.S. EIA (Energy Information Administration)\" source_key: \"crude-oil-inventories\" endpoint: \"/api/economic/v1/get-crude-inventories\" retrieved: \"2026-12-17T12:52:31Z\" license\u2026"
+          "day": "2026-12-18",
+          "text": "--- type: \"L1-source\" source: \"U.S. EIA (Energy Information Administration)\" source_key: \"crude-oil-inventories\" endpoint: \"/api/economic/v1/get-crude-inventories\" retrieved: \"2026-12-18T12:32:00Z\" license\u2026"
         },
         {
           "theme": "energy-supply",
           "source": "energy-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026| value | | --- | --- | | prices | [{\"change\": -2.9, \"commodity\": \"wti\", \"frequency\": \"weekly\", \"name\": \"WTI Crude Oil\", \"price\": 82.89, \"priceAt\": 1796947200000, \"priceBasis\": \"spot\", \"priceSource\": \"EIA\", \"stale\": false, \"\u2026"
         }
       ]
@@ -2044,25 +2052,25 @@
         {
           "theme": "conflict-watch",
           "source": "conflict-events-ucdp",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026artel\", \"sourceOriginal\": \"El Sol de Irapuato\", \"violenceType\": \"UCDP_VIOLENCE_TYPE_NON_STATE\"}, {\"country\": \"Iran\", \"dateEnd\": 1793145600000, \"dateStart\": 1793145600000, \"deathsBest\": 1, \"deathsHigh\": 1, \"deathsLow\": 1, \"ha\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "thermal-escalations",
-          "day": "2026-12-17",
-          "text": "\u2026H\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": -12.1, \"countryCode\": \"IR\", \"countryName\": \"Iran\", \"firstDetectedAt\": \"2026-12-16T21:37:00.000Z\", \"frpDelta\": -178.4, \"id\": \"ir:27-5-52-5\\|Iran:2026121712\", \"\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026GH\", \"context\": \"THERMAL_CONTEXT_CONFLICT_ADJACENT\", \"countDelta\": 18.9, \"countryCode\": \"IR\", \"countryName\": \"Iran\", \"firstDetectedAt\": \"2026-12-17T22:16:00.000Z\", \"frpDelta\": 89.6, \"id\": \"ir:31-0-48-0\\|Iran:2026121812\", \"la\u2026"
         },
         {
           "theme": "environmental-hazards",
           "source": "wildfire-detections",
-          "day": "2026-12-17",
-          "text": "\u2026: \"active\", \"location\": {\"latitude\": 31.27042, \"longitude\": 48.12085}, \"possibleExplosion\": false, \"region\": \"Iran\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 347.15, \"confidence\": \"FIRE_CONFIDENCE_NOMINAL\", \"da\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026: \"active\", \"location\": {\"latitude\": 31.27216, \"longitude\": 48.11904}, \"possibleExplosion\": false, \"region\": \"Iran\", \"satellite\": \"N21\", \"source\": \"firms\"}, {\"brightness\": 367, \"confidence\": \"FIRE_CONFIDENCE_HIGH\", \"dayNight\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026efugees\": 769963, \"hostTotal\": 769963, \"idps\": 0, \"location\": {\"latitude\": 32.4, \"longitude\": 53.7}, \"name\": \"Iran (Islamic Rep. of)\", \"refugees\": 157171, \"stateless\": 0, \"totalDisplaced\": 203835}, {\"asylumSeekers\": 521, \"co\u2026"
         }
       ]
@@ -2082,19 +2090,19 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026e\": 3.78, \"observedAt\": \"2026-12-01\", \"source\": \"fccc.gov.fj\", \"usdPrice\": 1.6416, \"wowPct\": -0.41}, \"name\": \"Fiji\"}, {\"code\": \"PG\", \"currency\": \"PGK\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 6.14, \"observedAt\": \"2026-12\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
-          "text": "\u2026ude\": -24.3212, \"longitude\": 179.7991}, \"magnitude\": 4.5, \"occurredAt\": 1797386619769, \"place\": \"south of the Fiji Islands\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh\"}, {\"d\u2026"
+          "day": "2026-12-18",
+          "text": "\u2026.8146, \"longitude\": 177.2728}, \"magnitude\": 4.8, \"occurredAt\": 1797588803622, \"place\": \"296 km S of Sigatoka, Fiji\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026kers\": 2534, \"code\": \"FJI\", \"hostAsylumSeekers\": 31, \"hostRefugees\": 15, \"hostTotal\": 46, \"idps\": 0, \"name\": \"Fiji\", \"refugees\": 348, \"stateless\": 0, \"totalDisplaced\": 2882}, {\"asylumSeekers\": 615, \"code\": \"BHS\", \"hostAsylum\u2026"
         }
       ]
@@ -2117,25 +2125,31 @@
         {
           "theme": "energy-supply",
           "source": "fuel-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026\"usdPrice\": 1.6795, \"wowPct\": -0.65}, \"flag\": \"\ud83c\uddf5\ud83c\uddea\", \"fxRate\": 0.28755462169647217, \"gasoline\": null, \"name\": \"Peru (distributor)\"}, {\"code\": \"TH\", \"currency\": \"THB\", \"diesel\": {\"grade\": \"Diesel\", \"localPrice\": 38.64, \"observ\u2026"
+        },
+        {
+          "theme": "environmental-hazards",
+          "source": "natural-events",
+          "day": "2026-12-18",
+          "text": "\u2026ry\": \"drought\", \"categoryTitle\": \"Drought in Aruba, Bolivia, Brazil, Colombia, French Guiana, Guyana, Panama, Peru, Suriname, Venezuela\", \"closed\": false, \"conePolygon\": [], \"date\": 1663718400000, \"description\": \"Drought in\u2026"
         },
         {
           "theme": "geophysical",
           "source": "earthquakes",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026ongitude\": -80.2337}, \"magnitude\": 4.5, \"occurredAt\": 1797389033043, \"place\": \"120 km WSW of Santiago de Cao, Peru\", \"source\": \"usgs\", \"sourceUrl\": \"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr\"}, {\"depthKm\":\u2026"
         },
         {
           "theme": "humanitarian",
           "source": "displacement-flows",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u20263, \"code\": \"PER\", \"hostAsylumSeekers\": 563607, \"hostRefugees\": 6790, \"hostTotal\": 570397, \"idps\": 0, \"name\": \"Peru\", \"refugees\": 7772, \"stateless\": 0, \"totalDisplaced\": 108565}, {\"asylumSeekers\": 705, \"code\": \"MOZ\", \"hostAsy\u2026"
         },
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026://g1.globo.com/am/amazonas/noticia/2026/10/07/amazonas-tem-dez-casos-confirmados-de-sarampo-na-fronteira-com-peru-e-colombia.ghtml\", \"summary\": \"Brazil's Amazonas region has now confirmed 10 measles cases since September 1,\u2026"
         }
       ]
@@ -2153,7 +2167,7 @@
         {
           "theme": "energy-supply",
           "source": "energy-prices",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026tim transform; never edit by hand. | field | value | | --- | --- | | prices | [{\"change\": -2.9, \"commodity\": \"wti\", \"frequency\": \"weekly\", \"name\": \"WTI Crude Oil\", \"price\": 82.89, \"priceAt\": 1796947200000, \"priceBasis\": \"sp\u2026"
         }
       ]
@@ -2171,7 +2185,7 @@
         {
           "theme": "public-health",
           "source": "disease-outbreaks",
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "text": "\u2026yCode\": \"US\", \"disease\": \"Measles\", \"id\": \"thinkglobalhealth-oxcmvy-1796601600000\", \"lat\": 39.9669303894044, \"lng\": -97.5560989379883, \"location\": \"United States\", \"publishedAt\": 1796601600000, \"sourceName\": \"ThinkGlobalHea\u2026"
         }
       ]
@@ -2187,6 +2201,18 @@
       ]
     },
     {
+      "id": "event:us7000u6yx",
+      "label": "M5.9 \u00b7 Ende, Indonesia",
+      "kind": "entity",
+      "entity_kind": "event",
+      "theme": "geophysical",
+      "themes": [
+        "geophysical"
+      ],
+      "magnitude": 5.9,
+      "url": "sources/2026-12-18/earthquakes.html"
+    },
+    {
       "id": "event:us7000u6me",
       "label": "M5.7 \u00b7 Rat Islands, Aleutian Islands, Alaska",
       "kind": "entity",
@@ -2196,7 +2222,7 @@
         "geophysical"
       ],
       "magnitude": 5.7,
-      "url": "sources/2026-12-17/earthquakes.html"
+      "url": "sources/2026-12-18/earthquakes.html"
     },
     {
       "id": "event:us7000u6fx",
@@ -2208,7 +2234,7 @@
         "geophysical"
       ],
       "magnitude": 5.7,
-      "url": "sources/2026-12-17/earthquakes.html"
+      "url": "sources/2026-12-18/earthquakes.html"
     },
     {
       "id": "event:us7000u63y",
@@ -2220,7 +2246,7 @@
         "geophysical"
       ],
       "magnitude": 5.7,
-      "url": "sources/2026-12-17/earthquakes.html"
+      "url": "sources/2026-12-18/earthquakes.html"
     },
     {
       "id": "event:us7000u6hb",
@@ -2232,7 +2258,7 @@
         "geophysical"
       ],
       "magnitude": 5.4,
-      "url": "sources/2026-12-17/earthquakes.html"
+      "url": "sources/2026-12-18/earthquakes.html"
     },
     {
       "id": "event:us7000u61t",
@@ -2244,19 +2270,7 @@
         "geophysical"
       ],
       "magnitude": 5.4,
-      "url": "sources/2026-12-17/earthquakes.html"
-    },
-    {
-      "id": "event:us7000u61d",
-      "label": "M5.4 \u00b7 Attu Station, Alaska",
-      "kind": "entity",
-      "entity_kind": "event",
-      "theme": "geophysical",
-      "themes": [
-        "geophysical"
-      ],
-      "magnitude": 5.4,
-      "url": "sources/2026-12-17/earthquakes.html"
+      "url": "sources/2026-12-18/earthquakes.html"
     }
   ],
   "edges": [
@@ -2498,6 +2512,19 @@
     },
     {
       "source": "entity:papua-new-guinea",
+      "target": "brief:environmental-hazards-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 1
+    },
+    {
+      "source": "entity:papua-new-guinea",
+      "target": "source:natural-events",
+      "cross_theme": false,
+      "rel": "named-in"
+    },
+    {
+      "source": "entity:papua-new-guinea",
       "target": "brief:geophysical-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
@@ -2631,13 +2658,7 @@
       "target": "brief:environmental-hazards-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
-      "weight": 2
-    },
-    {
-      "source": "entity:united-states",
-      "target": "source:natural-events",
-      "cross_theme": false,
-      "rel": "named-in"
+      "weight": 1
     },
     {
       "source": "entity:united-states",
@@ -2760,7 +2781,13 @@
       "target": "brief:environmental-hazards-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
-      "weight": 0
+      "weight": 1
+    },
+    {
+      "source": "entity:philippines",
+      "target": "source:natural-events",
+      "cross_theme": false,
+      "rel": "named-in"
     },
     {
       "source": "entity:philippines",
@@ -2951,13 +2978,7 @@
       "target": "brief:geophysical-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
-      "weight": 1
-    },
-    {
-      "source": "entity:venezuela",
-      "target": "source:earthquakes",
-      "cross_theme": false,
-      "rel": "named-in"
+      "weight": 0
     },
     {
       "source": "entity:venezuela",
@@ -3831,6 +3852,19 @@
     {
       "source": "entity:greece",
       "target": "source:fuel-prices",
+      "cross_theme": false,
+      "rel": "named-in"
+    },
+    {
+      "source": "entity:greece",
+      "target": "brief:environmental-hazards-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 1
+    },
+    {
+      "source": "entity:greece",
+      "target": "source:natural-events",
       "cross_theme": false,
       "rel": "named-in"
     },
@@ -4543,6 +4577,19 @@
     },
     {
       "source": "entity:japan",
+      "target": "brief:prediction-markets-weekly",
+      "cross_theme": true,
+      "rel": "mentioned-in",
+      "weight": 1
+    },
+    {
+      "source": "entity:japan",
+      "target": "source:prediction-markets",
+      "cross_theme": false,
+      "rel": "named-in"
+    },
+    {
+      "source": "entity:japan",
       "target": "brief:public-health-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
@@ -4705,19 +4752,6 @@
       "cross_theme": true,
       "rel": "mentioned-in",
       "weight": 0
-    },
-    {
-      "source": "entity:india",
-      "target": "brief:geophysical-weekly",
-      "cross_theme": true,
-      "rel": "mentioned-in",
-      "weight": 1
-    },
-    {
-      "source": "entity:india",
-      "target": "source:earthquakes",
-      "cross_theme": false,
-      "rel": "named-in"
     },
     {
       "source": "entity:india",
@@ -4957,7 +4991,13 @@
       "target": "brief:environmental-hazards-weekly",
       "cross_theme": true,
       "rel": "mentioned-in",
-      "weight": 0
+      "weight": 1
+    },
+    {
+      "source": "entity:peru",
+      "target": "source:natural-events",
+      "cross_theme": false,
+      "rel": "named-in"
     },
     {
       "source": "entity:peru",
@@ -5039,6 +5079,18 @@
       "weight": 0
     },
     {
+      "source": "event:us7000u6yx",
+      "target": "brief:geophysical-weekly",
+      "cross_theme": false,
+      "rel": "reported-in"
+    },
+    {
+      "source": "event:us7000u6yx",
+      "target": "entity:indonesia",
+      "cross_theme": false,
+      "rel": "located-in"
+    },
+    {
       "source": "event:us7000u6me",
       "target": "brief:geophysical-weekly",
       "cross_theme": false,
@@ -5091,12 +5143,6 @@
       "target": "entity:china",
       "cross_theme": false,
       "rel": "located-in"
-    },
-    {
-      "source": "event:us7000u61d",
-      "target": "brief:geophysical-weekly",
-      "cross_theme": false,
-      "rel": "reported-in"
     }
   ]
 }
